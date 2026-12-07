@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T02:51:56.201Z",
+ "updatedAt": "2026-12-07T09:09:20.391Z",
  "naver": false,
  "topics": [
   {
@@ -12,19 +12,19 @@
    "id": "susul",
    "label": "수술비",
    "kind": "담보",
-   "count": 8
+   "count": 9
   },
   {
    "id": "chiryo",
    "label": "치료비",
    "kind": "담보",
-   "count": 10
+   "count": 6
   },
   {
    "id": "silson",
    "label": "실손",
    "kind": "담보",
-   "count": 10
+   "count": 11
   },
   {
    "id": "jeongchaek",
@@ -35,11 +35,28 @@
  ],
  "items": [
   {
+   "title": "5세대 실손·GA 수수료 규제·M&A···보험업계, 내실 다지기 분주",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1XUWV1UXBwVWNxd2ZjaWVCU2Z0X0JQYXpwekhoVGxueXFfYXZvdHdKYjBoM2ZFdThsbnlqcjRuWFB1ckRCQnZxQ01VQ2FoU3FJU1czdUFKanBOU2tMNkxsU3h5SkpGcDdyS2c?oc=5",
+   "press": "서울파이낸스",
+   "summary": "",
+   "others": 2,
+   "topics": [
+    "silson"
+   ],
+   "score": 12,
+   "tier": 3,
+   "publishedAt": "2026-12-07T07:17:57.000Z",
+   "firstSeenAt": "2026-12-07T09:09:20.391Z",
+   "link": "https://www.seoulfn.com/news/articleView.html?idxno=645152",
+   "image": "https://cdn.seoulfn.com/news/photo/202612/645152_450171_1155.png",
+   "desc": "[서울파이낸스 송금종 기자] 올해 보험업계는 실손보험 개편과 GA 수수료 규제, 보험사 M&A로 영업환경과 사업구조가 바뀌었다. 외형 확대와 사업 재편이 이어졌지"
+  },
+  {
    "title": "치매 금융, 진단금은 기본… 간병 가족 생계까지 챙긴다 [마이머니]",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE56d2hWNFB2TDRRZTc2ZjlqSTVqMUlXZjItZWxuTXdlSjNWUE5xb1JxVWtWYU9nUEtOZG9BZzktTXRqQVRKcHduZU1EeDJXVk940gFUQVVfeXFMTXJNVjQ4TGk5bDJ4NU51MUJKOF90ZVVqbHpFalE1cl8zWFpkQTBJMXdtQWJVRHVTN3otUFNsWE0xMXFSQ1VFcDNjSXZRUVc0Ym5lR1ZZ?oc=5",
    "press": "세계일보",
    "summary": "",
-   "others": 2,
+   "others": 1,
    "topics": [
     "ganbyeong"
    ],
@@ -56,7 +73,7 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBzSW5RZnB1cE9lYnk4VW5sM3pJT3pBRExvS3RhZ1JFaUpySGF5WWhfRU9xTFdFTWZOVjJoM2VCQW9MOEM4cjJEcEc2Y0VPVmtGT3RpbU5Ob0xnbFZfZzBGbTJtWVg1SnpRellr0gFvQVVfeXFMTXF1SGdwVkRIRGdvVjMzX2xCVG52OEstbGdIN3JFbnRPekVUUUFQQzhYUmJXSl9IZ2ZZcUY5U05Cak9paF9MWUQ4cVp6cHJ0UFlGbU84V1Z3R0ZocTZrcDJTZzZ4TFV1R0NlTlBFRjlJ?oc=5",
    "press": "한국보험신문",
    "summary": "",
-   "others": 1,
+   "others": 0,
    "topics": [
     "ganbyeong"
    ],
@@ -77,9 +94,9 @@
    "topics": [
     "jeongchaek"
    ],
-   "score": 10,
+   "score": 7,
    "tier": 2,
-   "publishedAt": "2026-12-06T06:04:00.000Z",
+   "publishedAt": "2026-12-06T06:11:01.000Z",
    "firstSeenAt": "2026-12-06T18:21:05.207Z",
    "link": "https://dailymedi.com/news/news_view.php?wr_id=943153",
    "image": "https://dailymedi.com/data/news_file/sns/thumb-3696207864_O4lKdxe6_0db4208f2ed7be35d53f39f74241e7f7a75c2acd_800x400.jpg",
@@ -111,7 +128,7 @@
    "topics": [
     "jeongchaek"
    ],
-   "score": 9,
+   "score": 6,
    "tier": 3,
    "publishedAt": "2026-12-05T07:08:00.000Z",
    "firstSeenAt": "2026-12-06T02:42:12.251Z",
@@ -124,34 +141,17 @@
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1aZmtDYzhOdXJySnNNRmlzdWRvbEV1SjBmVTliYTZMcGh0ajh5S1dTWXJRcENweEMtc3Y5RG9feGlBYW4xYWZlOHBYT011Z3Y3b2tBcDdManpZSWxxaG13VTJFbVp0anQ4MHR3?oc=5",
    "press": "프레시안",
    "summary": "",
-   "others": 1,
+   "others": 0,
    "topics": [
     "silson"
    ],
-   "score": 9,
+   "score": 6,
    "tier": 3,
    "publishedAt": "2026-12-05T05:30:32.000Z",
    "firstSeenAt": "2026-12-05T18:29:36.845Z",
    "link": "https://www.pressian.com/pages/articles/2026120420435227868",
    "image": "https://cdn.pressian.com/_resources/10/2026/12/05/2026120420432092188_x.jpg",
    "desc": "[내가 만드는 복지국가] 금융위원회의 '계약전환 할인·선택형 할인특약'을 지지하며"
-  },
-  {
-   "title": "[여론 속의 여론] \"간병비 건보 적용 찬성\" 84%… \"건보료 더 부담 의향\"은 46% 그쳐",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE84YkNWZmZqQ1p6aGpWVUZqeFpNM0tiS0xKdzdFSlo4RENwN1dueWNoTTBHOXphQTFQbjZsV3FpUFFjTFV2UDA4SlhHVk94NUFlT3ZEeTJYenZHOV9kLVJBTE5uOW9CTC1xX3dySzNn0gFzQVVfeXFMUHpSSExfcllsVnE0M2x2Q01ZT0Zrc2F0eWF6aUkxOC1fcUNCVFB1QzJlSkN6M2M0NDZOTjFORzVIQ2Y4YUs0OFVjeXdva2dxaURNOUpsLVBvOUs5bUg3UWd6ck0xWU1oVzZ5VE5oWEhfaGljMA?oc=5",
-   "press": "한국일보",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "ganbyeong"
-   ],
-   "score": 6,
-   "tier": 1,
-   "publishedAt": "2026-12-04T19:30:00.000Z",
-   "firstSeenAt": "2026-12-07T02:51:56.201Z",
-   "link": "https://www.hankookilbo.com/news/article/A2026120118110005569",
-   "image": "https://newsimg.hankookilbo.com/2026/12/04/c954ae1b-cf27-473c-a215-48fd0ef62778.png",
-   "desc": "① 조사에서 응답자 84%가 요양병원 간병비의 건강보험 적용에 찬성했습니다. ② 가족 간병 경험이 52%로 늘었고 가장 큰 걱정으로 경제적 부담을 가장 많이 꼽았습니다. ③ 간병비 지원 확대를 위해 건강보험료를 더 낼 의향은 46%에 그쳐 재원 합의가 과제로 남았습니다."
   },
   {
    "title": "이과 수술 기구 세트 시장 2035년 전망: 고령화와 만성 이과 질환이 수요 견인 - 뉴스 및 통계",
@@ -180,7 +180,7 @@
     "ganbyeong",
     "susul"
    ],
-   "score": 6,
+   "score": 4,
    "tier": 2,
    "publishedAt": "2026-12-04T04:14:35.000Z",
    "firstSeenAt": "2026-12-04T10:47:51.734Z",
@@ -193,7 +193,7 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fZnVyWDU4S1huM2h2UURiMmZJQUpRcnBDYUNYR2ZxbmtFT3VZbjdFVXFSQlpkSlZtV3NkaDRkYWdVUkZ1djZOQ3I2VHpjRVN6QjZiWG9KZVhNajZBbXB3QV9FNjJXeF9CZDk3V1JuZw?oc=5",
    "press": "보험저널",
    "summary": "",
-   "others": 1,
+   "others": 0,
    "topics": [
     "ganbyeong"
    ],
@@ -291,23 +291,6 @@
    "desc": "초고령사회 대한민국에서 간병비 부담은 더 이상 남의 일이 아니다. 초등학생 시절 끼니를 챙겨주고 놀아주시던 외할머니는 이제 치매 증상으로 대부분의 시간을 누워서 보내신다. 종종 간병인의 도움을 받으시는데, ‘견물생심’이라고 간병보험의 고액 보장 내용을 알고 나니 보험금이 눈앞에 아른거렸"
   },
   {
-   "title": "\"800개 요양병원 간병 소외\" 대통령에게 호소",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE84aGtvYmVraGE3YUNPUTZIOGpFcUNXMG9SWWdZd2lFWVBZUndjUGxhd1VEcHFybkZrMFJnUG84ZUQyTG01ZzJWWFNGcWJkSVVjR3kxYWZoOFpaZVlIX1JOdUotV3NTekFhLVdheQ?oc=5",
-   "press": "의료&복지뉴스",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "ganbyeong"
-   ],
-   "score": 4,
-   "tier": 3,
-   "publishedAt": "2026-12-01T13:05:00.000Z",
-   "firstSeenAt": "2026-12-06T18:21:05.207Z",
-   "link": "https://www.mediwelfare.com/news/articleView.html?idxno=4984",
-   "image": "http://www.mediwelfare.com/news/thumbnail/202612/4984_6985_838_v150.jpg",
-   "desc": "요양병원 대표가 이재명 대통령에게 정부가 추진 중인 요양병원 간병비 급여화 정책의 문제점을 직접 전달하고 개선을 건의했다.대한요양병원협회 이윤환 부회장(경도요양병원 이사장)은 1일 이재명 대통령이 참석한 대구경북 발전 시민간담회에서 발언권을 얻어 \"안동에서 20년 가까이 요양병원을 운영"
-  },
-  {
    "title": "백내장 수술 수가 인하 추진에…'비싼 비급여 렌즈' 부메랑 우려",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04QXBlRmJnZ1N4NXpHb044Y3ByYzFoN0pINjAta05SNHB6UWczSmozcVNLcHdkSGdvMVhxTUxGb2dqZ0FwZjNxQUlYTFJ6dw?oc=5",
    "press": "매일경제",
@@ -329,7 +312,7 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FVmNsNjJLT0Jid3Q5cGJvN2hrQk5oeThhZFJzQjJQZTdUV2FVUWNHMVZpMzJONGl3TnVNWTRFbEpkbWJJdHlfVjVLa0tveXA2X3JoVnR3?oc=5",
    "press": "중앙일보",
    "summary": "",
-   "others": 0,
+   "others": 1,
    "topics": [
     "chiryo"
    ],
@@ -340,23 +323,6 @@
    "link": "https://www.joongang.co.kr/article/25483152",
    "image": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202611/30/a015d075-a29c-46bf-8a44-e8b5bc477973.jpg",
    "desc": "다음 달부터 희귀·중증 난치질환자의 건강보험 본인부담률이 10%에서 7%로 낮아진다. 중증 당뇨병 환자의 치료 부담도 줄어들고 고가의 항암 신약에도 건강보험이 적용된다. 보건복지부는 이러한 내용을 담은 국민건강보험법 시행령과 관련 고시 등을 개정하고 12월 1일부터 시행한다고 30일 밝"
-  },
-  {
-   "title": "요양병원 간병 시범사업 ‘병원형·병동형’ 투트랙 분리 운영",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBodWkwRC1lZE9DQVBqZ2U4VWxQUzROTnJ4eHJFUFhWVlJEdnA5bmRpSElNd0Niemw0TmVqajJ5eHRFczZ4cWg2WEdwdUpRLVlwMFNld2VlamozNFBzdV9lT3lYZ3RwblJVUFE?oc=5",
-   "press": "의학신문",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "ganbyeong"
-   ],
-   "score": 4,
-   "tier": 2,
-   "publishedAt": "2026-11-29T21:18:32.000Z",
-   "firstSeenAt": "2026-12-07T02:51:56.201Z",
-   "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017604",
-   "image": "https://cdn.bosa.co.kr/news/photo/202611/3017604_418448_1624.png",
-   "desc": "[의학신문·일간보사=이상만 기자] 요양병원의 간병서비스 시범사업이 오는 2027년 하반기부터 ‘병원형·병동형’ 투트랙으로 분리 운영된다. 참여 대상 기관은 202"
   },
   {
    "title": "간병 급여화 모형 '판갈이'…고도환자군 확대 등 평가기준 대폭 개선되나",
@@ -411,11 +377,46 @@
    "desc": ""
   },
   {
+   "title": "치매·간병보험 판매 늘리기 전력",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uOHVlOXlTR3ZXX2lXNG1RS2dTMWtxaWFMaGhLNlVOSlB4VEYxSFdEajlFOVptdmVKMW1meFdvR2RzVzFobEFmc1NHbVBXaGZla0IxZzhJVkY4OEc1c2xtd3M4ckMtOHZPVEJR?oc=5",
+   "press": "보험신보",
+   "summary": "",
+   "others": 4,
+   "topics": [
+    "ganbyeong"
+   ],
+   "score": 4,
+   "tier": 2,
+   "publishedAt": "2026-11-29T15:00:00.000Z",
+   "firstSeenAt": "2026-12-07T09:09:20.391Z",
+   "link": "https://www.insweek.co.kr/news/articleView.html?idxno=73177",
+   "image": "https://cdn.insweek.co.kr/news/photo/202611/73177_35499_3821.gif",
+   "desc": "[보험신보 오윤환 기자] 생명보험사들이 치매·간병보험 판매 확대를 위해 가입 유형을 다양화하고 심사기준과 보장한도를 조정하고 있다. 미래에셋생명은 간병인사용입원일"
+  },
+  {
+   "title": "과잉보상 논란 간병인보험 … 쓴 만큼 받는 '실손형' 전환",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IUjJ5ai1ITXJ3QUIwX3M5UzdrRzgwX19RMmJyaUdKMUVkclAtME5iXzBMSDNvZHlzX1dwYkkzR2FjY2tKOTlqZ3llbE10aVgtbmlyaA?oc=5",
+   "press": "매일경제",
+   "summary": "",
+   "others": 3,
+   "topics": [
+    "ganbyeong",
+    "silson"
+   ],
+   "score": 4,
+   "tier": 1,
+   "publishedAt": "2026-11-29T08:47:37.000Z",
+   "firstSeenAt": "2026-12-07T09:09:20.391Z",
+   "link": "https://www.mk.co.kr/news/economy/12221184",
+   "image": "https://pimg.mk.co.kr/news/cms/202611/30/20261130_01170101000001_S00.jpg",
+   "desc": "금융당국·보험업계 TF 구성건보적용 시범사업 전 손질보험사별 보장 표준화 추진"
+  },
+  {
    "title": "간병인에 12만원 주고 보험금 20만원 타 … '간병비 테크' 제동",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE16eWtPOHpjc0MwNGcxVzc0RDV1dEhnWEhCTzhoT1AxNHVlMlFqMkhMMEVWdDZJMnY0SUxVQW02d2xEblZQSG0tTmV4OVhxT1o2ZjhsTA?oc=5",
    "press": "매일경제",
    "summary": "",
-   "others": 2,
+   "others": 1,
    "topics": [
     "ganbyeong"
    ],
@@ -428,11 +429,28 @@
    "desc": "당국, 정액→실손형 전환 추진보험회사들 고액 지급 경쟁에71세 이상 가입 4년새 24배 쑥일부 특약 손해율 300~400%정부 간병비 건보 적용 추진 속선제적으로 '도덕적 해이' 예방"
   },
   {
+   "title": "수술비 0원...내년부터 몸 아플 때 달라지는 것",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE53dVM0blBqZ3cxX2VhS1p3cGFFSlRTdUk4YnJqYm5hYmY5NGRBbGtzeDBlQXoyY3ZrakxSWm1TVGNBUElOSW5acHBKRGJrMjhzb2lOZkxn?oc=5",
+   "press": "위키트리",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "susul"
+   ],
+   "score": 2,
+   "tier": 3,
+   "publishedAt": "2026-11-29T03:16:00.000Z",
+   "firstSeenAt": "2026-12-07T09:09:20.391Z",
+   "link": "https://www.wikitree.co.kr/articles/1178725",
+   "image": "https://cdnweb01.wikitree.co.kr/webdata/editor/202611/29/202611291211092007.jpg",
+   "desc": "맹장·제왕절개 수술비 최대 47만원 인하, 환자 부담 대폭 줄어든다,6년 만에 수술비 개편…복강경 수술·자궁적출술 비용 대폭 인하"
+  },
+  {
    "title": "의사가 권한 비급여 항암제, 환자 4명 중 1명은 약값 부담에 포기",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GcmxleUFQdWg4cUoyUzVST1NFYU54UkpZQ2E4aXVQNWtCbTRzb3h2ZmRlTml4TV9rVDl3Zk81cDJ5WllVWW9uMW5sSkZ1VDlFaWMtR0l3N252bEtsSDVpZG8wSkFtTThDOE00eXFJVnE?oc=5",
    "press": "캔서앤서",
    "summary": "",
-   "others": 2,
+   "others": 1,
    "topics": [
     "chiryo"
    ],
@@ -445,28 +463,11 @@
    "desc": "의사가 비급여 항암제를 권했지만 약값을 감당하기 어려워 다른 치료를 선택한 암 환자가 4명 중 1명이라는 조사 결과가 발표됐다. 대한종양내과학회 보험정책위원회가 비급여(건강보험에서 약값 지원을 받지 못하는) 항암제를 권유받은 암 환자 132명을 조사한 결과, 25%는 비용 부담 때문에 "
   },
   {
-   "title": "보험기간 중 암으로 진단확정 되었으나 계약전 알릴의무 위반으로 보험계약이 해지된 이후 표적항암치료를 받았으나 표적항암치료보험금을 지급받은 사례",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0T1JsT1dNclQ0emhhbTF5YUllVVp2N0lIbXg5TlpoYklXN3hxazBNaVRqdDlfcjZmUGhYOGNVRDZnM2JncERQU3MzNy1uMDBBcEtVY1VucWUySDBENTZJNDB1c0VnRFU5?oc=5",
-   "press": "이즈보험",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 4,
-   "tier": 3,
-   "publishedAt": "2026-11-26T08:00:00.000Z",
-   "firstSeenAt": "2026-12-07T02:51:56.201Z",
-   "link": "https://dazabi.com/insurance_magazine/article.php?id=6532",
-   "image": "https://dazabi.com/img/isinsu_meta.png",
-   "desc": "보험기간 중 암 진단이 확정된 신청인이 계약 해지 뒤 같은 암을 치료하기 위해 표적항암치료를 받았습니다. 금감원 분쟁조정 실무담당자는 해당 약관에서 진단과 후속 치료가 하나의 보험사고에 해당한다고 판단했고, 보험사는 이 의견을 받아들여 지급했습니다."
-  },
-  {
    "title": "항암신약 급여까지 평균 46개월…현장 \"암 환자 치료 기회 넓혀야\"",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pdFp0NHpSWVVYVUhTcDlKUUs3eHE2Y3ZjZi1UZmxyN2NLX3VmYkhmMnZhWW4yejN6US1LcnV5QUtPdmdhWVRhZnRSWTdobDdnQTA1U1JQRzlzWThT?oc=5",
    "press": "뉴스1",
    "summary": "",
-   "others": 2,
+   "others": 1,
    "topics": [
     "chiryo"
    ],
@@ -477,23 +478,6 @@
    "link": "https://www.news1.kr/bio/welfare-medical/6366071",
    "image": "",
    "desc": ""
-  },
-  {
-   "title": "피부에 발생한 양성종양을 적출하는 수술을 받았는데 수술보험금을 지급받지 못한 사례",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9hMVRhYzVIamdla3RlNjUxcnJBNnVsMVBDa3RxZHh6WDg4QWZBLTJtcXctcGJoUDdtRmZnU3ZNNU5hRjdTdzI4OWtLOUFkZWQ3N2NQYW1BaHZqVVVLZmVFeVpKMzYyOUts?oc=5",
-   "press": "이즈보험",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 2,
-   "tier": 3,
-   "publishedAt": "2026-11-26T08:00:00.000Z",
-   "firstSeenAt": "2026-12-07T02:51:56.201Z",
-   "link": "https://dazabi.com/insurance_magazine/article.php?id=6539",
-   "image": "https://dazabi.com/img/isinsu_meta.png",
-   "desc": "신청인이 받은 두피 양성종양 적출술은 해당 약관 수술분류표의 피부이식술에 해당하지 않았고, 의료기록으로 근골 수술도 확인되지 않았습니다. 금감원 분쟁조정 실무담당자는 질병수술보험금을 지급하지 않은 처리가 부당하다고 보기 어렵다고 판단했습니다."
   },
   {
    "title": "린파자 급여, BRCA 넘어 HRD 양성 난소암까지 확대···“검사 비급여는 과제”",
@@ -513,28 +497,11 @@
    "desc": "한국아스트라제네카의 PARP 억제제 ‘린파자(성분명 올라파립)’와 베바시주맙 병용 유지요법이 BRCA 변이 여부를 넘어 상동재조합결핍(HRD) 양성 난소암 환자로"
   },
   {
-   "title": "DB생명, 10년간 암 진단 없으면 치료비 2배…암보험 출시",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTZjBMVnBSMGdNeGpDZU1ZX0tjQWZFdzFFVEZURTEwb1YxMkdPdFFGTngxRGRVQ2dYV3pjeWZrZkRjanUxX3NnbFpuMnR5NG1hU0dHd3ptd2VvVHlFSHZPbWpPamwxS3VPLXI1VzlaZzJfZw?oc=5",
-   "press": "중앙이코노미뉴스",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 2,
-   "tier": 3,
-   "publishedAt": "2026-11-26T00:56:25.000Z",
-   "firstSeenAt": "2026-12-06T02:42:12.251Z",
-   "link": "https://www.joongangenews.com/news/articleView.html?idxno=566732",
-   "image": "https://cdn.joongangenews.com/news/photo/202611/566732_374632_4750.jpg",
-   "desc": "[중앙이코노미뉴스 정재혁] DB생명은 암 진단부터 치료·회복까지 대비하면서 기본 사망 보장도 담은 '(무)백년친구 더블업 암치료 보장보험(해약환급금 일부지급형)'"
-  },
-  {
    "title": "혈액암 신약 급여 사각지대 여전...소아 백혈병·희귀질환 치료 접근성 제한",
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1eEhvVFpNb2p1R0NXeGw1SDFWTlMtRFVZTThVNG16ZDJEaWZIdGxPUGNtUDdDSTFDY01BNEZsU3hDbF9FRzJRSUJtcnh4MlRiRldsNWpYWEpVajdQY09fdHRMZGhRS1pXQVE?oc=5",
    "press": "의학신문",
    "summary": "",
-   "others": 3,
+   "others": 2,
    "topics": [
     "chiryo"
    ],
@@ -564,11 +531,28 @@
    "desc": "고령화로 인해 무릎 인공관절 수술이 급증하는 가운데, 적절한 치료 시기의 중요성과 전문적인 수술 계획 및 재활 과정의 필요성을 다룹니다. 환자의 상태를 고려한 의료진의 협진과 개인 맞춤형 재활 프로그램 운영이 치료 결과와 일상 회복에 결정적인 역할을 한다는 점을 설명합니다."
   },
   {
+   "title": "간병인보험 모니터링 집중 상품규제로 이어지나 촉각",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBSOUNENEsyNklBUlUyRlFqd2o0VzF5NG1OeF9vemV5NWVSa2U2TW4wWVdNaFNBYUNKUWM5ODVtQ2o0cEh5dVZ4OUQ0czlWSnBKdUpvT0FJQ3VvVEZtcGd4NVJWMlBqYVRjM1Nz?oc=5",
+   "press": "보험신보",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "ganbyeong"
+   ],
+   "score": 4,
+   "tier": 2,
+   "publishedAt": "2026-11-23T08:00:00.000Z",
+   "firstSeenAt": "2026-12-07T09:09:20.391Z",
+   "link": "https://www.insweek.co.kr/news/articleView.html?idxno=73049",
+   "image": "https://cdn.insweek.co.kr/news/photo/202611/73049_35400_5829.jpg",
+   "desc": "[보험신보 정두영 기자] 금융감독원이 간병인보험을 대상으로 모니터링을 강화하고 있다. 이의 일환으로 최근 보험사 대상으로 간병인 사용 입원의 실제손해액 산출을 위"
+  },
+  {
    "title": "'도수치료 비보장'에도 5세대 실손보험 전환이 실익, 1·2세대 가입자는 '그래도 불안'",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yOEhmU3J3QlgyeUNRZ2RTQ0FqWmxzSXAtcEk3SEFTUDBDNEI2d1VtYzNJaGotZFN1ZHk4UzByMkpPT1VvaW5fa19SYnNQSDlkRTY1ekd1RDZPRHVtby1GZ3pQWUFRX2tkUGVKZGI5eUtnR2M?oc=5",
    "press": "비즈니스포스트",
    "summary": "",
-   "others": 1,
+   "others": 0,
    "topics": [
     "silson"
    ],
@@ -585,7 +569,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0tUXB5LVBXNTEzdi1zZW9VWHZnMEMyZTFUN0pkVWVVT2FOaTJhMHNNNFBzQlkzSzlpR2g4OThveHZkNE9OM3p0bGhfRGlvLXhLV3RLMTlFUTkzVTRZVXBXUnpCRy1uUlBqVFR1TGR3?oc=5",
    "press": "아시아투데이",
    "summary": "",
-   "others": 1,
+   "others": 0,
    "topics": [
     "silson",
     "jeongchaek"
@@ -599,28 +583,11 @@
    "desc": "기존 실손보험 가입자가 5세대 실손보험으로 갈아타면 3년간 보험료를 50% 할인받을 수 있다. 금융당국이 초기 실손보험 가입자 약 1630만명의 전환을 유도하기 위해 내놓은 조치다. 다만 보험료가 저렴해지는 만큼 보장 범위도 줄어드는 데다, 기존 가입자의 전환 비중도.."
   },
   {
-   "title": "[보험·카드 라운지] 매장 운영비부터 암 치료비·투자 시드머니까지…생활 속 혜택 넓히는 금융권",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5jWDJFQXlXdmF5WHVhZHJ4aDhJRTVZa0tlTjhyLVJxNnVTVHdqc2JheHRUckdjRUR0WXVHbGsyaWRQOTJZTXYzdVBjZ0Jsd2RzaVh5d2puQ1YxdDR5SXFmcjBFS3lycWFxb19EVkN0ay0?oc=5",
-   "press": "신아일보",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 2,
-   "tier": 3,
-   "publishedAt": "2026-11-21T08:00:00.000Z",
-   "firstSeenAt": "2026-12-06T18:21:05.207Z",
-   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5085932",
-   "image": "https://cdn.shinailbo.co.kr/news/photo/202611/5085932_2083413_3927.png",
-   "desc": "금융권이 소비자와 소상공인 일상적인 비용 부담을 덜어주는 상품과 서비스를 잇달아 선보이고 있다.매장 운영에 필요한 식자재·마케팅 비용부터 암 치료비와 카드 결제"
-  },
-  {
    "title": "5세대 실손보험 전환 따져보니…3년 559만원 절약하지만, 보장 달라져",
    "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaU2xLX1VCS0pzRDNnbDA2QTd0WWc1XzFVckdTMzdKc1FvUEZNcXNBSXNxUHZBRzFVaFhpb2N3NXotWjZRV19CM2xUNEUzVmtxTFNvdkhxSHgwVjBn?oc=5",
    "press": "뉴스핌",
    "summary": "",
-   "others": 3,
+   "others": 1,
    "topics": [
     "silson"
    ],
@@ -633,28 +600,11 @@
    "desc": "[서울=뉴스핌] 이윤애 기자 = 실손보험 가입자들의 고민이 시작됐다. 오는 23일부터 1·2세대 가입자는 5세대 실손보험으로 갈아타 보험료를 할인받거나, 기존 계약을 유지하면서 일부 보장을 빼 보험료를 낮출 수 있다. 보험료는 얼마나 줄어들까. 내게는 어떤"
   },
   {
-   "title": "“5세대 실손 띄우려 할인까지”...실손보험 전환책 ‘현장 냉담’",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBMbGlHZmNjejhoVTNEUDBQUVNaOF9ZcExhMi1SUmplYzVEczFISVcxS1ZlNXc0UDFOSTgzeUZjVTdab1h0UUxwRk1qNG5zcThaUnR2bDRsb1NhMVE?oc=5",
-   "press": "에너지경제신문",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "silson"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-11-20T01:06:48.000Z",
-   "firstSeenAt": "2026-12-07T02:51:56.201Z",
-   "link": "https://m.ekn.kr/view.php?key=20261120026102246",
-   "image": "https://www.ekn.kr/mnt/file/202611/news-p.v1.20261120.7d473175cb0b4d9293c6f3a2fe77b578_R.jpg",
-   "desc": "금융당국이 실손의료보험 세대교체를 위해 추가 할인책까지 내놨지만 시장의 반응을 바꿀 수 있을지는 미지수다. 5세대 상품의 자발적 전환율이 10%대 초반에 머무는 상황에서 보험료를.."
-  },
-  {
    "title": "5세대 실손 갈아타면 보험료 최대 87% 줄어든다…전환 특약 시행",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03WVFtVWNEX0VIY3pJOVZNNm1VU2ZZZ1gtRWgxMC1RQlVJNTF1OUJDMnR2MHlCTlRKYkpWbmREOWNxdkxLOEpabVZtdi14SG9ZLVB0Zlc3bjNmd1FEMGtEUHFBM05zRDZabUplOFJRNWrSAXRBVV95cUxNTWx3aUFUaENuRGdoRHQ2SmE4dXItTjRWSV80SUZqa1BDTWRUaDN1bXRzYkRSRFlwQm1hZ1lDeEZsS2YtaUtCX0NiXzNBRDdkWjFFWGcxbXE0Q1Z4U3Roa3U1TGJDNkFZQ1hUYnNJb0JwalpMcA?oc=5",
    "press": "연합인포맥스",
    "summary": "",
-   "others": 17,
+   "others": 9,
    "topics": [
     "silson"
    ],
@@ -684,11 +634,28 @@
    "desc": "[알파경제 = 김지현 기자] 신진창 금융위원회 부위원장이 오는 23일부터 1·2세대 실손의료보험 가입자를 대상으로 보험료 할인 제도를 시행한다고 밝혔다. 가입자는"
   },
   {
+   "title": "5세대 실손 전환 23일부터 할인…‘실손24’서 미청구 보험금도 찾는다",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA5WUU3SFVIaHFaY0xOajQyM0JVRG5Ucmp4Y3Axck1KMnNLdGpmNklSRHVLXzluLXJ1S2tOZTdkSTFsQk9qQWc0dHlldjEzaHV2WEZ2ZG9xVk5ObFJteXZnRkV2RGstcGVKOVRhdlM2ZUrSAXRBVV95cUxPVUt5MkJfNXZlNThnWkJtUl9yYVVQNWhtQXRkVjNBU0lmMzlPTHRPdGFLSVR1T2RyLS1XUEhubFZ6RUdHYUpmTmk2akctRzBRWEV2eFJabE5XcHhJczRqelZrX1JsY1JXT2JMVWZMNTNuT2V2NQ?oc=5",
+   "press": "주간한국",
+   "summary": "",
+   "others": 2,
+   "topics": [
+    "silson"
+   ],
+   "score": 6,
+   "tier": 3,
+   "publishedAt": "2026-11-19T08:00:00.000Z",
+   "firstSeenAt": "2026-12-07T09:09:20.391Z",
+   "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7194774",
+   "image": "https://cdn.weekly.hankooki.com/news/thumbnail/202611/7194774_255600_2526_v150.jpg",
+   "desc": "[주간한국 손재하 기자] ‘실손24’ 애플리케이션(앱)에서 미청구 실손보험금을 내년 1분기부터 찾을 수 있게 된다. 옛 실손의료보험(실손보험)으로 불리는 1·2세대의 계약자는 오는 23일부터 5세대로 갈아탈 때 할인 제도를 적용받을 수 있게 된다.금융위원회(금융위)는 11일 서울 종로구"
+  },
+  {
    "title": "\"도수치료도 안 되는데 누가 갈아타요\"…외면받는 5세대 실손보험, 전환율 10%대 그쳐",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YY19qQnVGeXkyOEhLR1BLdTJKRDBDTTBXaEtTdWhFWHd0MTZxbENVRXRFVURxYXNkdkJLUUhQWFFsMFJQQ2diT1hsT0VUdjlxNnF0bGVIVHVWSVRHdnh6T1VScnNYS0UzcjIxR0JubWdRaEE?oc=5",
    "press": "소비자가 만드는 신문",
    "summary": "",
-   "others": 9,
+   "others": 5,
    "topics": [
     "silson"
    ],
@@ -705,7 +672,7 @@
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yb3RDM1MwR24xQmw4a3ZZam9XYnM4NUVaN25PazgwUVZYeDRlTDlEQWVkd1A4R3UwVnk1V2U0aEJwaHh3bDlGQjRRZzNCZVowWC1iM0lfdlHSAVRBVV95cUxOdEJpNlB3RldSMUtyTVQxUnR5Yy1OMDU2MVByYWlPSFI2MUJJUmlTYUJtMjlCbFI4UnN2LW9UNjktRHNlSHhDR0lwa2ozUTlSdzJnVXk?oc=5",
    "press": "세계일보",
    "summary": "",
-   "others": 1,
+   "others": 0,
    "topics": [
     "silson"
    ],
@@ -733,23 +700,6 @@
    "link": "https://www.insweek.co.kr/news/articleView.html?idxno=72801",
    "image": "https://cdn.insweek.co.kr/news/photo/202610/72801_35110_5922.jpg",
    "desc": "교통사고로 목과 허리를 다쳐 두 달 가까이 치료를 받고 있는 피해자가 있다. 여전히 통증이 남아 있어 치료를 계속하고 싶은데 보험사로부터 “8주를 넘겨 치료하려면"
-  },
-  {
-   "title": "보험시장 대수술…'3년간 반값' 5세대 실손 개편과 종신보험의 노후자금 전환 가속",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ORXlKd2VGQ0xSaHRqeTBqRkx0Z182aTFLbzBITURwNjJBZElkYlFmRzJ4eUQ3czkyNFdkc09EUEg0SVgyZE9mNmh3MUg2cE9RN21ZSVJXTk9POFVQdGxReFFTN294MHAxZC12ONIBcEFVX3lxTE5CX2xJOE81SWtISDh2RFhWWV9hTU9VOFVVMTc3czA2T2pCQlJHM1dpcWhEVFZHTXhqUXpkQk1lbVdmRThrQWc5dkpHak9BOEZianV1MWt1YTVyMHBnekpYR2JpdzdpQVdfd3lIUjlmNEs?oc=5",
-   "press": "한국미디어창업뉴스",
-   "summary": "",
-   "others": 38,
-   "topics": [
-    "silson"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-11-14T08:00:00.000Z",
-   "firstSeenAt": "2026-12-05T18:29:36.845Z",
-   "link": "http://www.kmedia-news.com/news/articleView.html?idxno=13041",
-   "image": "https://cdn.kmedia-news.com/news/thumbnail/202611/13041_18296_73_v150.jpg",
-   "desc": "[한국미디어창업뉴스 = 이시은 수석기자] 국내 가계 금융의 핵심 축을 이루는 실손의료보험과 종신보험 시장이 대대적인 구조적 전환기를 맞이하고 있다.금융당국이 과잉 비급여 진료 억제와 공·사보험 재정 건전성 강화를 위해 '3년간 보험료 반값'이라는 파격적 유인책을 내건 5세대 실손보험 전"
   },
   {
    "title": "물리치료사 100여명 거리로 \"도수치료 관리급여·비급여 관리법안 철회하라\"",
