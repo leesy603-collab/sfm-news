@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T06:06:15.434Z",
+ "updatedAt": "2026-12-09T12:06:29.838Z",
  "naver": false,
  "topics": [
   {
@@ -12,7 +12,7 @@
    "id": "susul",
    "label": "수술비",
    "kind": "담보",
-   "count": 6
+   "count": 5
   },
   {
    "id": "chiryo",
@@ -34,6 +34,110 @@
   }
  ],
  "items": [
+  {
+   "title": "등골 휘는 간병비, 내년부터 20%만 낸다…장기 입원 땐 비용 증가",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1GVlBMdEc1eVhEZS1LWnc4WHlkYkRiMHpRYU4xRU1fNnJ0Uzgta0xhMWFTODJaS0lJczVZS1dWUEFDLVFfZDNNLVdtZWpKcjNaNjlzZFRRdWFFSFFUanRsU1ZsYmtIUC1fVjZMalNDWkdVYjDSAXNBVV95cUxNRlZQTHRHNXlYRGUtS1p3OFh5ZGJEYjB6UWFOMUVNXzZydFM4LWtMYTFhUzgyWktJSXM1WUtXVlBBQy1RX2QzTS1XbWVqSnIzWjY5c2RUUXVhRUhRVGp0bFNWbGJrSFAtX1Y2TGpTQ1pHVWIw?oc=5",
+   "press": "한국일보",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "ganbyeong"
+   ],
+   "score": 12,
+   "tier": 1,
+   "publishedAt": "2026-12-09T09:02:00.000Z",
+   "firstSeenAt": "2026-12-09T12:06:29.838Z",
+   "link": "https://www.hankookilbo.com/news/article/amp/A2026120913580002268",
+   "image": "https://newsimg.hankookilbo.com/2026/12/09/b234a78f-5364-4a72-abbd-e234c47385ff.png",
+   "desc": "① 정부는 2027년 상반기부터 요양병원 간병비의 20~30%만 환자가 내고 나머지는 건강보험이 부담하는 방안을 추진했습니다. ② 정부는 간병인 1명이 맡는 환자 수에 따라 간병수가를 4단계로 나누고 여기에 간병관리료를 더해 급여 기준을 마련했습니다. ③ 정부는 120일을 넘겨 오래 입"
+  },
+  {
+   "title": "\"이대로는 참여 못 한다\" … 요양병원협회 반발에 복지부 '간병수가' 재검토",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWXJQTl83Vlp2Ynl1alBONklhUkw5VHYta0VhR2gtMjdaWVIydzhNQjZad1doWHZoc2NrT1hmcnpWYXI2bTNoRVRyMDRPRUsxQVFfcUMybTVPUVM5bFRBLWtJSmM5bmxEUFlKcWpEUHhHR2N4bGVhMUxuX3lwUjF5LdIBgAFBVV95cUxQWXJQTl83Vlp2Ynl1alBONklhUkw5VHYta0VhR2gtMjdaWVIydzhNQjZad1doWHZoc2NrT1hmcnpWYXI2bTNoRVRyMDRPRUsxQVFfcUMybTVPUVM5bFRBLWtJSmM5bmxEUFlKcWpEUHhHR2N4bGVhMUxuX3lwUjF5LQ?oc=5",
+   "press": "뉴데일리 경제",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "ganbyeong"
+   ],
+   "score": 12,
+   "tier": 3,
+   "publishedAt": "2026-12-09T08:30:09.000Z",
+   "firstSeenAt": "2026-12-09T12:06:29.838Z",
+   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/09/2026120950327.amp.html",
+   "image": "https://image.newdaily.co.kr/site/data/img/2026/12/09/2026120950327_0.jpg?u=20261209173009",
+   "desc": "정부가 이르면 내년 2분기 요양병원 간병비 급여화를 추진하는 가운데 요양병원협회가 정부안에 공개적으로 반발하고 나섰다. 장기입원에 따른 간병료 감산과 환자분류체계 개편, 인건비 부담 등을 이유로 현 조건에서는 시범사업에 참여할 수 없다는 입장이다.환자단체도 정부가 검토 중인 본인부담률 "
+  },
+  {
+   "title": "간병급여화에 요양병원계 강력 반발...복지부, 별도 지원으로 달래기 나서",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1TXzVCXzg3VU83SV8xTk1SZEtleUNZb3otNGV2VnJrMGVqRUdOZjV4U19zamItNjYtZHY5QWdkZDMyUkNQSkdVRFVQWUNNd25Bb1NSSTBKOU5DQ0xVeDBOOWNoUld2Um0zRWc?oc=5",
+   "press": "의학신문",
+   "summary": "",
+   "others": 1,
+   "topics": [
+    "ganbyeong",
+    "jeongchaek"
+   ],
+   "score": 12,
+   "tier": 2,
+   "publishedAt": "2026-12-09T07:57:44.000Z",
+   "firstSeenAt": "2026-12-09T12:06:29.838Z",
+   "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018528",
+   "image": "https://cdn.bosa.co.kr/news/photo/202612/3018528_419329_5618.jpg",
+   "desc": "[의학신문·일간보사=이재원 기자] 정부의 요양병원 간병급여화 시범사업 추진계획을 놓고 요양병원계가 장기입원에 따른 간병료 감산과 환자 본인부담률 인상, 의료고도"
+  },
+  {
+   "title": "기존 보험 그대로, 보장은 더 얹는다…건강보험시장 ‘추가 보장’ 경쟁, 수술비 최대 2배·간병 365일(영상+)",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfempMU3ZSeU1LNWlrQ0E3WjVOOWU0U0ZBZVRhanJmMHFzdGlfaE1nUUw5bnNoTHIxOEtqbldFZllyc1VvMjd0RWhWOGdGQlk0d2FuLXNVdWs5b3pIZ3laUzBCUVZ2WFhZUnBiWWYxTQ?oc=5",
+   "press": "보험저널",
+   "summary": "",
+   "others": 3,
+   "topics": [
+    "ganbyeong",
+    "susul"
+   ],
+   "score": 12,
+   "tier": 2,
+   "publishedAt": "2026-12-09T07:54:04.000Z",
+   "firstSeenAt": "2026-12-04T10:47:51.734Z",
+   "link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34258",
+   "image": "https://cdn.insjournal.co.kr/news/thumbnail/202612/34258_37050_5233_v150.jpg",
+   "desc": "건강보험 시장에서 기존 계약을 유지하면서 필요한 보장을 추가하는 방식이 다양해지고 있다. 반복수술 시 보험금을 최대 2배까지 늘리거나, 요양병원 간병인사용일당을 연간 최대 365일까지 보장하고, 뇌·심장질환 병력이 있는 가입자의 암보장을 별도로 심사하는 상품들이 대표적이다.보험사마다"
+  },
+  {
+   "title": "요양병원 간병 급여 윤곽…장기입원·인력난에 반발 목소리도(종합)",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5pc1R3Y2xtdUhKQ1FxY01QQW9GakxkNFdEem5zdU5ETXN2OW5BXzFyM25GQzlrdGNyQXFSa2NkSUxMajYySVo4Y2J5ajB5NFc4OFlqVVhmSFlPa0RUMWhoatIBeEFVX3lxTE5qczNRdDNhTERncmg3aER6Zm9FTVF2bS03ZE94c3RqNFF3WU9tdEc5UldMdjJJNDFNN2lwQ2R5c05nb3ZQZ3Q1alBhaDd2UElyZnh2V2x4R2RoMjdEZ3FGXzlMZkpGd3hEZndKVExlRmtvT2VZRHdJcg?oc=5",
+   "press": "뉴시스",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "ganbyeong"
+   ],
+   "score": 12,
+   "tier": 1,
+   "publishedAt": "2026-12-09T07:22:47.000Z",
+   "firstSeenAt": "2026-12-09T12:06:29.838Z",
+   "link": "https://www.newsis.com/view/NISX20261209_0003902293",
+   "image": "https://img1.newsis.com/2026/06/04/NISI20260604_0002153165_web.jpg",
+   "desc": "[서울=뉴시스] 구무서 기자 = 국민 간병 부담을 줄이기 위한 요양병원 간병비 급여화 사업이 윤곽을 드러냈다. 의료 필요도, 간병 부담 등을 중심으로 대상자를 단계적으로 넓혀 나가고 환자의 본인부담금은 35만원에서 79만원 수준이 될 전망이다. 단 장기입원시 차감과 간병인력 수급 문제 "
+  },
+  {
+   "title": "요양병원 간병비 내년부터 건보 적용···환자 부담 월 36만~79만원, 장기입원 땐 최대 70%",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IbndPM19EaXpYVEd2bGZZUnN3X18xejhuQ3pOaS1teV84eWVHSUlSMmlqTmdwbXEwczU5d19RR3VLT2dkT3JQbjdPZVlfeFEtUmhPaUpKcHFXN202NFc0?oc=5",
+   "press": "경향신문",
+   "summary": "",
+   "others": 13,
+   "topics": [
+    "ganbyeong"
+   ],
+   "score": 14,
+   "tier": 1,
+   "publishedAt": "2026-12-09T07:21:00.000Z",
+   "firstSeenAt": "2026-12-09T12:06:29.838Z",
+   "link": "https://www.khan.co.kr/article/202612091621001/amp",
+   "image": "https://img.khan.co.kr/news/2026/12/09/news-p.v1.20261209.5a9b5f27ba694eb5adcf3f1f50b3f921_P1.jpg",
+   "desc": "요양병원에 입원한 중증 환자를 중심으로 간병 비용에 건강보험을 적용하는 시범사업이 내년 상반기 시작된다. 입원 121일째부터는 본인부담률이 단계적으로 올라 361일 이상 입원하면 환자가 최대 70%를 부담하게 된다. 보건복지부는 9일 '요양병원 간병서비스 제도화 시범사업 추진계획' 공청"
+  },
   {
    "title": "요양병원 간병비 시범사업…입원 120일 넘으면 본인부담 최고 70%",
    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1IU2dsMXBqckhoVEIzODFsR3hqTUI3S3pzYjFmMlkzbTVnWWNZelNSWDdybFZRSXk1bEdjYXUwN0pCZzBvMTRpZlhBQQ?oc=5",
@@ -69,23 +173,6 @@
    "desc": "2027년 요양병원 간병비 급여화 시범사업이 시행되면 환자가 부담하는 월 간병비가 약 35만~79만원 수준으로 낮아질 전망이다. 보건복지부가 9일 공개한 추진계획에는 간병서비스에 건강보험을 적용하고 기본 본인부담률을 20~30%로 설정하는 방안이 포함됐다. 간병인 배치 수준과 본인부담률"
   },
   {
-   "title": "간병비 월 수백만원 시대 끝날까?…내년 요양병원 건보 적용",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45WVdjR3hmT1YyalU3UHRvMnZUdUVlazNQUTdBYktVY096M2tSckpvZWFsX2g0b2h6MU1EVlFMUG9USExTb1RscHNFYzY0THpVaDEzV2MzR0dCMEk?oc=5",
-   "press": "경기일보",
-   "summary": "",
-   "others": 2,
-   "topics": [
-    "ganbyeong"
-   ],
-   "score": 14,
-   "tier": 3,
-   "publishedAt": "2026-12-09T04:52:13.000Z",
-   "firstSeenAt": "2026-12-09T06:06:15.434Z",
-   "link": "https://www.kyeonggi.com/article/20261209580239",
-   "image": "https://ypzxxdrj8709.edge.naverncp.com/data2/content/image/2026/12/09/.cache/512/20261209580224.jpg",
-   "desc": "내년 상반기부터 요양병원 간병비에 건강보험이 시범 적용돼 환자 본인부담률이 20∼30% 수준으로 낮아진다. 다만 장기 입원에 따른 재정 부담을 줄이기 위해 입원 기간이 120일을 넘어가면 병원에 지급하는 간병료는 줄이고, 환자 본인부담률은 최대 70%까지 단계적으로 올"
-  },
-  {
    "title": "요양병원 335곳 간병급여 추진…일당 수가 최대 8만8천원",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4TVZBb3diR0ZxVjFLdmpXRDVpRVkwQ0wtdU1YcGZiVmtrekxDS2hRYW92dzhJamN2YnV6UTRmb2szcy1EOEpKckhuX0lIUk03bmRIWVJkMkZEVHdjaXJ4TUF3amRpRW93QnVIZUFOcmM?oc=5",
    "press": "메디칼타임즈",
@@ -103,28 +190,11 @@
    "desc": "[메디칼타임즈=김민건 기자]정부가 내년 상반기 요양병원 335곳을 대상으로 간병서비스에 건강보험을 적용하는 시범사업을 추진한다. 간병인 배치 수준에 따라 하루 5만9441원에서 8만8066원의 간병수가를 지급하고, 환자 본인부담률은 20~30%로 설정하는 방안을 검토 중이다.다만 입원 "
   },
   {
-   "title": "요양병원 입원 넉달 넘어가면 간병료 차감…환자 부담 증가",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9iQ0tmc2psWGpVX3ZFWE45c3pwR0ViVjNLWm4tMlZCMEhYZ0JmbXo2SFdQZS00RTY5OUx0anJGS0lfaGZyRk8tMVNVX1diMUJSbFJ4SGlyMUpBalnSAWBBVV95cUxOVExaSkVkdjVmeFdxTnRENTUzenNzT1M1R3ptNnczS3hBdTVfZ2pqQ05EdUhBT3Q1YVVZLUxsamx3VEI2UEJZQllzbjZDRmRrd21qM1k5MC1Ta0Nib1ZfMF8?oc=5",
-   "press": "연합뉴스",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "ganbyeong"
-   ],
-   "score": 12,
-   "tier": 1,
-   "publishedAt": "2026-12-09T04:30:01.000Z",
-   "firstSeenAt": "2026-12-09T06:06:15.434Z",
-   "link": "https://www.yna.co.kr/view/AKR20261209065200530",
-   "image": "https://img8.yna.co.kr/photo/cms/2019/10/07/39/PCM20191007000039990_P4.jpg",
-   "desc": "(서울=연합뉴스) 성서호 기자 = 정부가 내년부터 요양병원 간병비에 건강보험을 적용하기로 한 가운데 요양병원 입원 기간이 넉 달을 초과하면 병원..."
-  },
-  {
    "title": "요양병원 간병 급여화, 부모님 간병비 얼마나 줄까",
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE93czdUZ1Vld2tuXzlneW5vcVN3eVExNWxQbXgyZHVPM1J0VnF0aW9oNktZX0JLdWdISjB1TmV6eEVYV1ZBa2NRX2NkMWdOQVlfaExiWk1WTTNDZw?oc=5",
    "press": "이투데이",
    "summary": "",
-   "others": 1,
+   "others": 3,
    "topics": [
     "ganbyeong",
     "jeongchaek"
@@ -136,41 +206,6 @@
    "link": "https://bravo.etoday.co.kr/view/atc_view/20703",
    "image": "https://img.etoday.co.kr/pto_db/2026/12/20261209111139_2430796_1200_675.png",
    "desc": "복지부, 9일 요양병원 간병서비스 제도화 시범사업 추진계획 발표2027년 상반기 중증 환자부터 적용, 120일 넘게 입원하면 부담 다시 늘어(이미지=AI"
-  },
-  {
-   "title": "요양병원 간병급여화, 내년 335곳서 시작...장기입원시 간병료 감산·본인부담 상승",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNeWg5Mnoxb3R3V3U1VVFPUWI4NVktYUdhSXhiV2d4OVAzR0dySnJ1MnhJOVVnc0tubWl6bmJPN2F5ckNQRmFpcTNmbTNEUVNLam5Sb0t3dFhib2pUR3BCM3dseGlmYWtJenc?oc=5",
-   "press": "의학신문",
-   "summary": "",
-   "others": 1,
-   "topics": [
-    "ganbyeong",
-    "jeongchaek"
-   ],
-   "score": 12,
-   "tier": 2,
-   "publishedAt": "2026-12-09T04:30:00.000Z",
-   "firstSeenAt": "2026-12-09T06:06:15.434Z",
-   "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3018443",
-   "image": "https://cdn.bosa.co.kr/news/photo/202612/3018443_419260_472.jpg",
-   "desc": "[의학신문·일간보사=이재원 기자] 정부가 내년 상반기 요양병원 335개소를 대상으로 간병급여화 시범사업을 시행하고, 2030년까지 참여기관을 550개소 이상으로"
-  },
-  {
-   "title": "요양병원 간병급여 시범사업안…月 본인부담 36만~79만원",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxTjhFZmstYmRacVBvWGw5Zms3OXhDWS11eUwxeDBidG1BaHhuWDV4alZpV2FOSUFlVElYa2loel9RVkZxR0R6b3NkQXEtUTdLd0NPVlBEWkpIQ3ltU256d3V4MWpuMGRxcHfSAW9BVV95cUxQTTl2aW1VeGFWdkNBMFFmSkplbnhwdUJCdWM0X0pfMC1VS053OURBXzNWMDRpZ180TmNYdWRfOEhTcmtsT3hIZzdneERxTXVLSFZ2cEdheG51MDU4N2FtSVVxR1lmOGVQOU82TjRVWlE?oc=5",
-   "press": "머니투데이",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "ganbyeong"
-   ],
-   "score": 12,
-   "tier": 1,
-   "publishedAt": "2026-12-09T04:30:00.000Z",
-   "firstSeenAt": "2026-12-09T06:06:15.434Z",
-   "link": "https://www.mt.co.kr/thebio/2026/12/09/2026120910405850198",
-   "image": "https://thumb.mt.co.kr/cdn-cgi/image/w=1200,h=736,fit=cover,bg=white,f=auto,quality=high,sharpen=2,g=face/21/2026/12/2026120910405850198_1.jpg",
-   "desc": "공청회 자료에 제시된 본인부담률 20~30%를 적용하면 환자 1인당 간병비 부담은 30일 기준 약 36만~79만원으로 추산된다. 복지부는 9일 서울 중구 상연재 별관에서 '요양병원 간병서비스 제도화 시범사업 추진계획' 공청회를 열고 참여기관과 대상 환자 선정 기준, 간병수가와 본인부담 "
   },
   {
    "title": "팩트체크 ❙ 자동차보험 개편, 경상환자 합의금 폐지되나",
@@ -198,7 +233,7 @@
    "topics": [
     "jeongchaek"
    ],
-   "score": 10,
+   "score": 7,
    "tier": 3,
    "publishedAt": "2026-12-08T10:01:37.000Z",
    "firstSeenAt": "2026-12-09T06:06:15.434Z",
@@ -215,7 +250,7 @@
    "topics": [
     "jeongchaek"
    ],
-   "score": 10,
+   "score": 7,
    "tier": 3,
    "publishedAt": "2026-12-08T09:09:27.000Z",
    "firstSeenAt": "2026-12-08T11:25:18.822Z",
@@ -232,31 +267,13 @@
    "topics": [
     "silson"
    ],
-   "score": 12,
+   "score": 9,
    "tier": 1,
    "publishedAt": "2026-12-08T07:40:00.000Z",
    "firstSeenAt": "2026-12-08T11:25:18.822Z",
    "link": "https://www.mt.co.kr/finance/2026/12/08/2026120815063458292",
    "image": "https://thumb.mt.co.kr/cdn-cgi/image/f=avif/21/2026/12/2026120815063458292_1.jpg",
    "desc": "병의원 치료비를 보장하는 실손보험료가 내년에도 평균 8% 이상 오를 것으로 관측되면서 보험가입자의 부담이 가중될 전망이다. 보험사들은 현실적으로 두자릿수의 보험료 인상이 불가피하다고 주장한다."
-  },
-  {
-   "title": "기존 보험 그대로, 보장은 더 얹는다…건강보험시장 ‘추가 보장’ 경쟁, 수술비 최대 2배·간병 365일(영상+)",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfempMU3ZSeU1LNWlrQ0E3WjVOOWU0U0ZBZVRhanJmMHFzdGlfaE1nUUw5bnNoTHIxOEtqbldFZllyc1VvMjd0RWhWOGdGQlk0d2FuLXNVdWs5b3pIZ3laUzBCUVZ2WFhZUnBiWWYxTQ?oc=5",
-   "press": "보험저널",
-   "summary": "",
-   "others": 3,
-   "topics": [
-    "ganbyeong",
-    "susul"
-   ],
-   "score": 12,
-   "tier": 2,
-   "publishedAt": "2026-12-08T06:07:23.000Z",
-   "firstSeenAt": "2026-12-04T10:47:51.734Z",
-   "link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34258",
-   "image": "https://cdn.insjournal.co.kr/news/thumbnail/202612/34258_37050_5233_v150.jpg",
-   "desc": "건강보험 시장에서 기존 계약을 유지하면서 필요한 보장을 추가하는 방식이 다양해지고 있다. 반복수술 시 보험금을 최대 2배까지 늘리거나, 요양병원 간병인사용일당을 연간 최대 365일까지 보장하고, 뇌·심장질환 병력이 있는 가입자의 암보장을 별도로 심사하는 상품들이 대표적이다.보험사마다"
   },
   {
    "title": "백내장 수술시 렌즈 종류보다 눈 상태·동반질환 먼저 확인해야",
@@ -270,24 +287,10 @@
    "score": 7,
    "tier": 2,
    "publishedAt": "2026-12-08T05:20:55.000Z",
-   "firstSeenAt": "2026-12-09T06:06:15.434Z"
-  },
-  {
-   "title": "“월 3천원대 암·혈전, 2만원대 간병”…한화손보, 12월 ‘가격 파괴’ 카드 꺼냈다",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1vYTZSMzFKYzdWeEZiUElJcW9sZmx3LWlnaTZocHN6VHJ1XzlxNWdWbU5tNFliWmVDUTNNRmhXZ05mQlJDc1phTlVQZXJMalVCV0I2X2t2YWU3OXNEU1BCcmRScjVXYTVrQk1tam9DMA?oc=5",
-   "press": "보험저널",
-   "summary": "",
-   "others": 2,
-   "topics": [
-    "ganbyeong"
-   ],
-   "score": 7,
-   "tier": 2,
-   "publishedAt": "2026-12-08T01:03:00.000Z",
-   "firstSeenAt": "2026-12-08T07:15:57.221Z",
-   "link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34225",
-   "image": "https://cdn.insjournal.co.kr/news/thumbnail/202612/34225_37008_5933_v150.jpg",
-   "desc": "한화손해보험이 소액으로 고액 치료비를 보강하는 ‘3천원의 선물’과 2만원대 간병보험, 반값 수준의 암·순환계 주요치료비를 전면에 내세웠다. 치료비 보장금액은 키우고 가입자의 월 보험료 부담은 낮추는 가격 경쟁력 승부다.핵심은 월 2000~3000원대 치료비 담보를 추가해 암과 뇌·심장"
+   "firstSeenAt": "2026-12-09T06:06:15.434Z",
+   "link": "https://www.bokuennews.com/news/article.html?no=288364",
+   "image": "https://www.bokuennews.com/data/photos/cdn/20261250/art_1796706844.jpg",
+   "desc": "강남아이플러스안과 최용석 대표원장 /사진 제공=강남아이플러스안과 백내장 수술은 혼탁해진 수정체를 제거하고 인공수정체를 넣는 방식으로, 국민건강보험공단 '2025년 주요 수술 통계연.."
   },
   {
    "title": "5세대 실손·GA 수수료 규제·M&A···보험업계, 내실 다지기 분주",
@@ -298,7 +301,7 @@
    "topics": [
     "silson"
    ],
-   "score": 9,
+   "score": 6,
    "tier": 3,
    "publishedAt": "2026-12-07T07:17:57.000Z",
    "firstSeenAt": "2026-12-07T09:09:20.391Z",
@@ -359,23 +362,6 @@
    "desc": "국내 백내장 수술 수가 114만원이미 미·영 30~40% 수준 그쳐\"의료기관 연 최대 660억 손해\""
   },
   {
-   "title": "1일부터 희귀·난치질환 본인부담률 10→7%…고가 항암 신약엔 건보 적용",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FVmNsNjJLT0Jid3Q5cGJvN2hrQk5oeThhZFJzQjJQZTdUV2FVUWNHMVZpMzJONGl3TnVNWTRFbEpkbWJJdHlfVjVLa0tveXA2X3JoVnR3?oc=5",
-   "press": "중앙일보",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 2,
-   "tier": 1,
-   "publishedAt": "2026-11-30T03:00:00.000Z",
-   "firstSeenAt": "2026-12-05T03:02:53.639Z",
-   "link": "https://www.joongang.co.kr/article/25483152",
-   "image": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202611/30/a015d075-a29c-46bf-8a44-e8b5bc477973.jpg",
-   "desc": "다음 달부터 희귀·중증 난치질환자의 건강보험 본인부담률이 10%에서 7%로 낮아진다. 중증 당뇨병 환자의 치료 부담도 줄어들고 고가의 항암 신약에도 건강보험이 적용된다. 보건복지부는 이러한 내용을 담은 국민건강보험법 시행령과 관련 고시 등을 개정하고 12월 1일부터 시행한다고 30일 밝"
-  },
-  {
    "title": "약은 급여인데 검사는 비급여… 정밀암 환자 울리는 '진단 장벽'",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DTUxNS2pVNXVmblNBd05LRDNTOUtUUzgzc3ZkMGN2ZlJudE1xRDhGVlM5aVAwUHVwellPamNIWTE4eTlKX0FiQkloLWJqMHJTdHNFSTZITFFoemtYNmo0dlBKUWJXZF9EeUw0?oc=5",
    "press": "히트뉴스",
@@ -393,6 +379,23 @@
    "desc": "유전자 변이 발견이 암 환자의 생존율과 예후에 직접적인 영향을 미치면서 정밀 유전체 검사의 중요성도 확대되고 있다. 다만 유전체 분석 기술인 차세대염기서열분석(NGS)의 본인부담률로 인해 진입장벽이 높다는 지적도 나온다.지난 18일 진행된 '린파자(성분 올라파립)+베바시주맙' 병용요법의"
   },
   {
+   "title": "1일부터 희귀·난치질환 본인부담률 10→7%…고가 항암 신약엔 건보 적용",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9FVmNsNjJLT0Jid3Q5cGJvN2hrQk5oeThhZFJzQjJQZTdUV2FVUWNHMVZpMzJONGl3TnVNWTRFbEpkbWJJdHlfVjVLa0tveXA2X3JoVnR3?oc=5",
+   "press": "중앙일보",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "chiryo"
+   ],
+   "score": 2,
+   "tier": 1,
+   "publishedAt": "2026-11-29T08:00:00.000Z",
+   "firstSeenAt": "2026-12-05T03:02:53.639Z",
+   "link": "https://www.joongang.co.kr/article/25483152",
+   "image": "https://pds.joongang.co.kr/news/component/htmlphoto_mmdata/202611/30/a015d075-a29c-46bf-8a44-e8b5bc477973.jpg",
+   "desc": "다음 달부터 희귀·중증 난치질환자의 건강보험 본인부담률이 10%에서 7%로 낮아진다. 중증 당뇨병 환자의 치료 부담도 줄어들고 고가의 항암 신약에도 건강보험이 적용된다. 보건복지부는 이러한 내용을 담은 국민건강보험법 시행령과 관련 고시 등을 개정하고 12월 1일부터 시행한다고 30일 밝"
+  },
+  {
    "title": "내년부터 도수치료 추가 24회 허용…맹장·제왕절개 수술비 부담도 준다",
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tc29ISGVZWW0zSzM4VW9hQ1Fzcy1VNWI5REhXc0swQkEzTnJaeVVUZmx6a05xLTI0VGZHOExjVklFaHhuWFBwRVNCVlpxSWlWenhVRjZuLUI2T0hpREhrX0NVVWhjQQ?oc=5",
    "press": "한겨레",
@@ -404,7 +407,10 @@
    "score": 4,
    "tier": 1,
    "publishedAt": "2026-11-28T08:00:00.000Z",
-   "firstSeenAt": "2026-12-09T06:06:15.434Z"
+   "firstSeenAt": "2026-12-09T06:06:15.434Z",
+   "link": "https://www.hani.co.kr/arti/society/health/1289460.html",
+   "image": "https://flexible.img.hani.co.kr/flexible/normal/640/419/imgdb/original/2026/1127/20261127502040.webp",
+   "desc": "내년부터 도수치료를 받던 환자가 새로 수술을 받거나 골절상을 입어 추가 치료가 필요한 경우 연간 최대 24회의 도수치료를 추가로 받을 수 있게 된다. 맹장 수술과 제왕절개분만의 환자 부담도 각각 35만원, 16만원가량 줄어든다. 보건복지부는 27일 오후 제21차 건강보"
   },
   {
    "title": "의사가 권한 비급여 항암제, 환자 4명 중 1명은 약값 부담에 포기",
@@ -441,23 +447,6 @@
    "desc": "보험기간 중 암 진단이 확정된 신청인이 계약 해지 뒤 같은 암을 치료하기 위해 표적항암치료를 받았습니다. 금감원 분쟁조정 실무담당자는 해당 약관에서 진단과 후속 치료가 하나의 보험사고에 해당한다고 판단했고, 보험사는 이 의견을 받아들여 지급했습니다."
   },
   {
-   "title": "항암신약 급여까지 평균 46개월…현장 \"암 환자 치료 기회 넓혀야\"",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5pdFp0NHpSWVVYVUhTcDlKUUs3eHE2Y3ZjZi1UZmxyN2NLX3VmYkhmMnZhWW4yejN6US1LcnV5QUtPdmdhWVRhZnRSWTdobDdnQTA1U1JQRzlzWThT?oc=5",
-   "press": "뉴스1",
-   "summary": "",
-   "others": 1,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 2,
-   "tier": 1,
-   "publishedAt": "2026-11-26T08:00:00.000Z",
-   "firstSeenAt": "2026-12-06T08:20:23.092Z",
-   "link": "https://www.news1.kr/bio/welfare-medical/6366071",
-   "image": "",
-   "desc": ""
-  },
-  {
    "title": "DB생명, 10년간 암 진단 없으면 치료비 2배…암보험 출시",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTZjBMVnBSMGdNeGpDZU1ZX0tjQWZFdzFFVEZURTEwb1YxMkdPdFFGTngxRGRVQ2dYV3pjeWZrZkRjanUxX3NnbFpuMnR5NG1hU0dHd3ptd2VvVHlFSHZPbWpPamwxS3VPLXI1VzlaZzJfZw?oc=5",
    "press": "중앙이코노미뉴스",
@@ -492,18 +481,21 @@
    "desc": "한국아스트라제네카의 PARP 억제제 ‘린파자(성분명 올라파립)’와 베바시주맙 병용 유지요법이 BRCA 변이 여부를 넘어 상동재조합결핍(HRD) 양성 난소암 환자로"
   },
   {
-   "title": "혈액암 신약 급여 사각지대 여전...소아 백혈병·희귀질환 치료 접근성 제한",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB1eEhvVFpNb2p1R0NXeGw1SDFWTlMtRFVZTThVNG16ZDJEaWZIdGxPUGNtUDdDSTFDY01BNEZsU3hDbF9FRzJRSUJtcnh4MlRiRldsNWpYWEpVajdQY09fdHRMZGhRS1pXQVE?oc=5",
-   "press": "의학신문",
+   "title": "항암신약 급여까지 평균 46개월…“환자 접근성 개선 시급”",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MVmstWGRNU1Z2cUxLcjUxcDg4TEN4aDJlSGlYVlVMaHdoRVA4NnlPNlRpVDdaUHJrbXBWVEFzVVl4UkoyczJQSkxEOHoySXFtZVdyS0E2SUhIdUR5OG1wOVRBT2R1Ukhh?oc=5",
+   "press": "헬스이슈앤뉴스",
    "summary": "",
-   "others": 1,
+   "others": 0,
    "topics": [
     "chiryo"
    ],
    "score": 2,
-   "tier": 2,
-   "publishedAt": "2026-11-24T08:00:00.000Z",
-   "firstSeenAt": "2026-12-09T06:06:15.434Z"
+   "tier": 3,
+   "publishedAt": "2026-11-25T08:35:00.000Z",
+   "firstSeenAt": "2026-12-09T12:06:29.838Z",
+   "link": "https://www.hin.company/news/articleView.html?idxno=46110",
+   "image": "https://cdn.hin.company/news/photo/202611/46110_46338_5816.jpg",
+   "desc": "항암신약이 해외에서 허가된 뒤 국내 건강보험 급여까지 평균 46개월이 걸리는 것으로 나타났다. 종양내과 의료진 전원은 약제비 부담이나 비급여 문제로 환자에게 적절"
   },
   {
    "title": "“더 오래 편하게 걷기 위해… 인공관절 수술 ‘골든타임’ 놓치지 말아야”",
@@ -613,7 +605,7 @@
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiaEJDcUxFWkhQVXNhU2djMERtUWloZkpDUC1rTlNoRzc1c2FFTGt4LU00cmt6cWltbWhHRndxM0NNWEdib1A0b0czVVNPN1lGUWJvR0pBRk5ZRnZodnd5bk02TTJjV2NlUkVvbHdn?oc=5",
    "press": "알파경제",
    "summary": "",
-   "others": 17,
+   "others": 16,
    "topics": [
     "silson"
    ],
@@ -643,9 +635,9 @@
    "desc": "의료 이용이 많지 않은 1·2세대 초기 실손보험 가입자가 5세대 실손보험으로 전환할 시 계약 전환 및 선택형 할인 특약으로 최대 87%까지 보험료가 줄어든다.금융위원회는 19일 신진창 부위원장 주재로 실손보험 점검 회의를 열어 이러한 내용을 담은 계약 전환·선택형 할인 제도 시행 준비 "
   },
   {
-   "title": "금융위, 5세대 실손보험 전환 할인 도입…미청구 보험금 찾기 서비스도",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBsb2ZOVEt0RDZmQnFFM05WX0swN0tBcjVHQXB5QzNfZG5TS3c0NmNKQnpCbVZtRlRpNDdxSDE5dzg4dm1CYzRaS2FldXV3YTFoRlBPbTdwWU9DSm5EWlF3eHdTME00eWVPa1E?oc=5",
-   "press": "뉴스포스트",
+   "title": "3년간 미청구 실손보험금 최대 1조원 찾는다…5세대 전환하면 3년간 보험료 반값",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EMGtER1VVdlMzblNjTFhrZ3hJV1otdmVtaUZaNl9iTjlJWDQ1UWRuY2NHZVFVN1pjQnYycGl0MDVIV2JpNUJHNkFwVE50ZGpadmRuLVFCT2JVR1JT?oc=5",
+   "press": "뉴스핌",
    "summary": "",
    "others": 9,
    "topics": [
@@ -654,21 +646,27 @@
    "score": 6,
    "tier": 3,
    "publishedAt": "2026-11-19T08:00:00.000Z",
-   "firstSeenAt": "2026-12-09T06:06:15.434Z"
+   "firstSeenAt": "2026-12-09T12:06:29.838Z",
+   "link": "https://www.newspim.com/news/view/20261119001037",
+   "image": "https://img.newspim.com/news/2019/02/27/1902270237463740_425_tc.jpg",
+   "desc": "[서울=뉴스핌] 이윤애 기자 = 최근 3년간 청구되지 않은 실손보험금 최대 1조원을 찾아 가입자에게 안내하고, 실손24를 통해 청구할 수 있는 서비스가 내년 1분기 도입된다.5세대 실손보험 전환 할인 제도도 23일부터 시행된다. 60대 여성 기준 월 보험료를 최대 90"
   },
   {
    "title": "잠자는 실손보험금 1조원 깨운다…5세대 전환 할인도 23일 시작",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXcXRkM1NSa2FLQXk0M3Mta25WUVhwWjgtUWVYM3VBOG45Z0FyVXN2c1Zoa08yUzJKdVJGRFBtN2Y1OEtuV3djMQ?oc=5",
    "press": "미디어이슈",
    "summary": "",
-   "others": 9,
+   "others": 11,
    "topics": [
     "silson"
    ],
    "score": 6,
    "tier": 3,
    "publishedAt": "2026-11-19T05:19:00.000Z",
-   "firstSeenAt": "2026-12-09T06:06:15.434Z"
+   "firstSeenAt": "2026-12-09T06:06:15.434Z",
+   "link": "http://www.mediaissue.net/3626387",
+   "image": "",
+   "desc": ""
   },
   {
    "title": "\"도수치료도 안 되는데 누가 갈아타요\"…외면받는 5세대 실손보험, 전환율 10%대 그쳐",
@@ -722,21 +720,18 @@
    "desc": "도수치료 관리급여 시행으로 환자들의 치료 선택권이 제한되고 물리치료사들의 고용 불안이 커지고 있다며 물리치료사 100여명이 거리로 나선다. 비급여 진료 전반에 대"
   },
   {
-   "title": "AI 발전에 따른 백내장 수술의 미래",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51bnZaRy16bWpQeGtUZ1pkNlNPeWEyc2FFWTA5YlBIRmxPRzg0MVJOUFJVZ3hWMnAyNzM2X3JFSEhhR0hKeTR5MklZbkc4RVhxV3RseEQwX1hySkNockV3OF83WlBreWhTaTc5bFpEc3c?oc=5",
-   "press": "원주투데이",
+   "title": "암진단비 보험금, 보상주체 놓고 2차전",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5OR2RPZHNuc0k3QzJuRnloXzhXX21wM0VKQXVSTVlYcVE5WE1GVkdDdS05VHJRdUFOc1BaZVMwQ05OUG5SaWI5NHJUS3huSGxRMHdta3ZyV1VGWHVhX09wRjltRWhWeHNrZkdB0gFwQVVfeXFMTS1oeE9mZmVlZ0JDSnZ4R0RPc1BCcThwazJORWxnVElRek9nQlJib0tRSGQ1T0tlMzl4cnRFTS1sbmZZLU9OQlFYTFE4cEl4RmQ1UTd2NEpLeWwzXzNKakY3RlNWbFJzTG1LZGE1a1o5dA?oc=5",
+   "press": "머니투데이",
    "summary": "",
-   "others": 0,
+   "others": 1,
    "topics": [
-    "susul"
+    "chiryo"
    ],
    "score": 2,
-   "tier": 3,
-   "publishedAt": "2026-11-09T08:00:00.000Z",
-   "firstSeenAt": "2026-12-03T21:09:30.656Z",
-   "link": "https://www.wonjutoday.co.kr/news/articleView.html?idxno=213475",
-   "image": "https://cdn.wonjutoday.co.kr/news/photo/202611/213475_112941_2956.jpg",
-   "desc": "우리나라에서 가장 많이 하는 수술이 백내장 수술이다. 국민건강보험공단 통계에 따르면 2025년 69만여 건으로 35개 주요 수술 중 건수가 가장 많았다. 백내장"
+   "tier": 1,
+   "publishedAt": "2026-11-10T08:00:00.000Z",
+   "firstSeenAt": "2026-12-09T12:06:29.838Z"
   }
  ]
 }
