@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T09:40:19.246Z",
+ "updatedAt": "2026-12-14T14:59:15.924Z",
  "naver": false,
  "topics": [
   {
@@ -12,7 +12,7 @@
    "id": "susul",
    "label": "수술비",
    "kind": "담보",
-   "count": 9
+   "count": 6
   },
   {
    "id": "chiryo",
@@ -135,23 +135,6 @@
    "link": "https://www.newsmp.com/news/articleView.html?idxno=259893",
    "image": "http://www.newsmp.com/news/thumbnail/202612/259893_301502_5454_v150.jpg",
    "desc": "[의약뉴스] 12일 출범한 더 서울의사포럼(공동대표 오동호ㆍ이태연ㆍ좌훈정)이 관리급여와 실손보험 개편, 수가협상 구조, 초고령사회 지역의료 등 의료계 주요 현안을 두고 쓴소리를 쏟아냈다.더 서울의사포럼은 12일 대한의사협회 대강당에서 개최한 창립식을 통해 정책 활동을 시작했다.이 자리에"
-  },
-  {
-   "title": "2035년 티타늄 추체간 유합 케이지 시장: 고령화와 최소침습 척추 수술 확산이 성장 견인 - 뉴스 및 통계",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNVlMwSU1zOEszbFNGQy1vRjRzX04zbk5pd1pzeVBJX2ZOYXhWRWVYaERxUUFnTTZ2UjBuN1lEbTRSa2d3M3poaTNiNVBCb2s3N0xlSEs0c3Zremk0LXhuMTF0UHRJYm0wTkhQQWNUQk9sUFJiUjJTSm83NVU1LWtoZ09PM3dnbDhfU0gwTDFqRVpoQWpVdG8xY0FZVUpQTTFEZUVtU1dNYU1nUm85VEJ6czltOEdiOF9GNDFTQThIUk5vVmhwb1lOUWZTaC1CbzRYVl9VbTBFS2ZlZ21fZFdaeVFYaVAyWDQ?oc=5",
-   "press": "IndexBox",
-   "summary": "",
-   "others": 1,
-   "topics": [
-    "susul"
-   ],
-   "score": 12,
-   "tier": 3,
-   "publishedAt": "2026-12-13T12:26:16.000Z",
-   "firstSeenAt": "2026-12-14T09:40:19.246Z",
-   "link": "https://www.indexbox.io/ko/blog/titanium-interbody-fusion-cages-market-forecast-to-2035-driven-by-aging-population-and-minimally-invasive-spine-surgery/",
-   "image": "https://www.indexbox.io/landing/img/blog/custom-report-v2-localized/ko/titanium-interbody-fusion-cages-market-forecast-to-2035-driven-by-aging-population-and-minimally-invasive-spine-surgery-ddede7f5566b85cf.webp",
-   "desc": "글로벌 티타늄 추체간 유합 케이지 시장이 2035년까지 연평균 6~8% 성장할 전망이다. 고령화와 최소침습 척추 수술 확산이 성장을 이끌고 있다."
   },
   {
    "title": "“관리급여·수가협상 개선하고 일차의료 지역완결형 의료전달체계로 전환해야”",
@@ -449,11 +432,28 @@
    "desc": "건강보험 시장에서 기존 계약을 유지하면서 필요한 보장을 추가하는 방식이 다양해지고 있다. 반복수술 시 보험금을 최대 2배까지 늘리거나, 요양병원 간병인사용일당을 연간 최대 365일까지 보장하고, 뇌·심장질환 병력이 있는 가입자의 암보장을 별도로 심사하는 상품들이 대표적이다.보험사마다"
   },
   {
+   "title": "팩트체크 ❙ 5세대 실손보험 전환, 반값 할인의 진실",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tVnNSVmZrZmpKTWNnbjQ0NHhXNDdXR3YtMmpqMU54VlIxS09FVG1Jc05CZl9NN3RUUlhMc2FtMl9FNVU0VkZGNE1ENUdHanREZElwYy15Y3l1cFEzUEJlYzMtWGttRUQxaVE?oc=5",
+   "press": "뉴스앤넷",
+   "summary": "",
+   "others": 21,
+   "topics": [
+    "silson"
+   ],
+   "score": 6,
+   "tier": 3,
+   "publishedAt": "2026-12-07T00:05:45.000Z",
+   "firstSeenAt": "2026-12-14T14:59:15.924Z",
+   "link": "https://www.newsnnet.com/news/articleView.html?idxno=31302",
+   "image": "https://cdn.newsnnet.com/news/photo/202612/31302_53169_343.png",
+   "desc": "1·2세대 실손의료보험 가입자가 5세대 실손보험으로 전환하면 3년간 보험료를 50% 할인받을 수 있다. 기존 계약을 유지하면서 일부 비급여 보장을 제외하거나 자기"
+  },
+  {
    "title": "백내장 수술 수가 인하 추진에…'비싼 비급여 렌즈' 부메랑 우려",
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04QXBlRmJnZ1N4NXpHb044Y3ByYzFoN0pINjAta05SNHB6UWczSmozcVNLcHdkSGdvMVhxTUxGb2dqZ0FwZjNxQUlYTFJ6dw?oc=5",
    "press": "매일경제",
    "summary": "",
-   "others": 2,
+   "others": 3,
    "topics": [
     "susul"
    ],
@@ -539,7 +539,7 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QZWF3Y0tKUUxGUHJiQXVaTXlXR2VJeWJ1VUpLTGtuNnI4ek13RDlqVWVYSFl6UzVLT29VNGw3Um9teG1TUWtodDRDVFZSd2pvQlhCeDU4Ti1KdmY1NmpkN0YxSno0eUF4Ymc?oc=5",
    "press": "의학신문",
    "summary": "",
-   "others": 2,
+   "others": 0,
    "topics": [
     "susul"
    ],
@@ -550,23 +550,6 @@
    "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017588",
    "image": "https://cdn.bosa.co.kr/news/photo/202611/3017588_418423_3824.png",
    "desc": "[의학신문·일간보사=이재원 기자] 정부가 백내장 수술(수정체 수술) 포괄수가를 10% 인하한다. 안과계가 수가 인하의 근거가 된 의료비용분석의 대표성과 신뢰성에"
-  },
-  {
-   "title": "[분석] 백내장 수술 4건 중 3건은 의원…포괄수가 개편, 환자 부담은 왜 따로 봐야 하나",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hbDJOVllzX0txa3c3UW13REEzN3JibWtpcFExUDJRRHhUVXVFdXA2TmFPVXFsdjR5aXF2NkZvVjB0dDl6TTVlMmNzZUNPbC00c3RYM3I0YnRDUkQybEtZZU02RC0?oc=5",
-   "press": "메디포뉴스",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "susul"
-   ],
-   "score": 2,
-   "tier": 3,
-   "publishedAt": "2026-11-27T21:04:44.000Z",
-   "firstSeenAt": "2026-12-12T11:28:47.815Z",
-   "link": "https://www.medifonews.com/news/article.html?no=219488",
-   "image": "https://www.medifonews.com/data/photos/20261148/art_17958134503521_a85dcf.jpg",
-   "desc": "내년 1월 시행될 7개 질병군 포괄수가 개편에는 백내장 수술이 속한 수정체 수술도 포함된다. 국민건강보험공단 통계에서 백내장 수술 4건 중 3건은 의원에서 이뤄졌다. 다만 포괄수가가 조정된다고 해서 환자가 내는 총액이 같은 비율로 바뀌는 것은 아니다. 수술이 어떻게 청구되는지, 어떤 비"
   },
   {
    "title": "내년부터 맹장 수술비 35만원 줄어든다 … 제왕절개 본인부담 '0원'",
@@ -672,38 +655,21 @@
    "desc": "보험기간 중 암 진단이 확정된 신청인이 계약 해지 뒤 같은 암을 치료하기 위해 표적항암치료를 받았습니다. 금감원 분쟁조정 실무담당자는 해당 약관에서 진단과 후속 치료가 하나의 보험사고에 해당한다고 판단했고, 보험사는 이 의견을 받아들여 지급했습니다."
   },
   {
-   "title": "\"경제적 부담에 치료 포기 없도록\"···종양내과학회, 항암제 접근성 개선 촉구",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE96b3RDdEloY2VYbVVCNFdtbzA5TEpkSHRqU1hXakQ5dE5ZdVJ6aWF5bnFockhfWnRPcVMzV2FBdHRvVTFVNGp5dEIwWDVhc05sbzRZYzlSY1BvWWJHcFNmTUVxT0t1U0F0ekE?oc=5",
-   "press": "서울파이낸스",
+   "title": "항암신약은 나왔지만 치료는 못 한다… 의료진 100% \"비용 탓에 처방 못 해\"",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rRThLM1BmRWhkNFVBRGhrc3B3YzhwT2pSNXEzOExTYVJ6ZV9qeXRlUEpPc0dQRHdwU3ZqVDVBX0xRU2lNVktaQ0VteXB2by1EeGFSM3BaM09TWmIzenhvdDBjejdJSWFxaUwyWA?oc=5",
+   "press": "메디컬투데이",
    "summary": "",
-   "others": 4,
+   "others": 3,
    "topics": [
     "chiryo"
    ],
-   "score": 4,
+   "score": 2,
    "tier": 3,
-   "publishedAt": "2026-11-25T06:30:13.000Z",
-   "firstSeenAt": "2026-12-13T13:57:16.582Z",
-   "link": "https://www.seoulfn.com/news/articleView.html?idxno=643888",
-   "image": "https://cdn.seoulfn.com/news/photo/202611/643888_448544_312.jpg",
-   "desc": "[서울파이낸스 권서현 기자] 항암 치료에 대한 사회적 인식은 과거보다 개선됐지만, 환자가 체감하는 경제적 부담은 여전히 큰 것으로 나타났다. 특히 고가 항암제와"
-  },
-  {
-   "title": "\"더 오래 편하게 걷기 위해… 인공관절 수술 '골든타임' 놓치지 말아야\"",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE93WE9vc0hPWHJHdFlmcVFhSFNiVXhWc0ZocmRUTHo1R0MtSE55SWx2bG9jUlJfM00tR1E0eUxWN3RxVEhveDBROHJrZmtOVGVUNjhDRjlVTm8zVWRFOTVQZ1ctdGRKNkdyZm5mV2VwYThHRWRIWGZPQTJ3MWJ4T3M?oc=5",
-   "press": "헬스조선",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "susul"
-   ],
-   "score": 4,
-   "tier": 3,
-   "publishedAt": "2026-11-24T08:00:00.000Z",
-   "firstSeenAt": "2026-12-10T09:56:23.688Z",
-   "link": "https://health.chosun.com/site/data/html_dir/2026/11/23/2026112301756.html",
-   "image": "https://health.chosun.com/site/data/img_dir/2026/11/23/2026112301753_0.jpg",
-   "desc": "헬스 특진실_서울예스병원 관절센터. 국내 무릎 인공관절 수술 건수, 최근 4년 동안 약 19% 증가세. 통증 줄었다고 계속 치료 미루면 관절·연골 손상 악화 위험. 환자 전신 건강 상태 면밀히 평가해 수술 여부·시기 결정. 회복 위한 입원·외래 재활 프로그램 운영… 단…"
+   "publishedAt": "2026-11-26T08:00:00.000Z",
+   "firstSeenAt": "2026-12-14T14:59:15.924Z",
+   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=627734",
+   "image": "https://cdn.mdtoday.co.kr/news/photo/202611/627734_337616_4041.jpg",
+   "desc": "[mdtoday = 김주성 기자] 항암신약의 개발과 치료 기술 발전에도 불구하고 높은 약값과 건강보험 급여 적용 지연으로 환자들이 필요한 치료를 받지 못하는 사례"
   },
   {
    "title": "'도수치료 비보장'에도 5세대 실손보험 전환이 실익, 1·2세대 가입자는 '그래도 불안'",
@@ -741,45 +707,11 @@
    "desc": "기존 실손보험 가입자가 5세대 실손보험으로 갈아타면 3년간 보험료를 50% 할인받을 수 있다. 금융당국이 초기 실손보험 가입자 약 1630만명의 전환을 유도하기 위해 내놓은 조치다. 다만 보험료가 저렴해지는 만큼 보장 범위도 줄어드는 데다, 기존 가입자의 전환 비중도.."
   },
   {
-   "title": "5세대 실손보험 전환 따져보니…3년 559만원 절약하지만, 보장 달라져",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaU2xLX1VCS0pzRDNnbDA2QTd0WWc1XzFVckdTMzdKc1FvUEZNcXNBSXNxUHZBRzFVaFhpb2N3NXotWjZRV19CM2xUNEUzVmtxTFNvdkhxSHgwVjBn?oc=5",
-   "press": "뉴스핌",
-   "summary": "",
-   "others": 3,
-   "topics": [
-    "silson"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-11-21T08:00:00.000Z",
-   "firstSeenAt": "2026-12-13T09:15:57.960Z",
-   "link": "https://www.newspim.com/news/view/20261120000619",
-   "image": "https://img.newspim.com/news/2026/11/20/2611201235328160_t1.jpg",
-   "desc": "[서울=뉴스핌] 이윤애 기자 = 실손보험 가입자들의 고민이 시작됐다. 오는 23일부터 1·2세대 가입자는 5세대 실손보험으로 갈아타 보험료를 할인받거나, 기존 계약을 유지하면서 일부 보장을 빼 보험료를 낮출 수 있다. 보험료는 얼마나 줄어들까. 내게는 어떤"
-  },
-  {
-   "title": "1·2세대 실손보험 가입자의 5세대 전환 때 '3년간 보험료 반값' 제도 도입",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBjYVpJUmZUdllCSFZMdU5hbVktUGhUeEhMM0JhSy1IYnpFdUVvUG1WWjJjRkhaOTJKTEY1RWkwam9WUk1FNDdVRFBFeGUwcFlKQk5vcFpGd2FjeVo2WXVHLXp3R05QcVJrMVBVSmtjTU5JV0E?oc=5",
-   "press": "비즈니스포스트",
-   "summary": "",
-   "others": 23,
-   "topics": [
-    "silson"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-11-19T08:00:00.000Z",
-   "firstSeenAt": "2026-12-13T09:15:57.960Z",
-   "link": "https://www.businesspost.co.kr/BP?command=article_view&num=452400",
-   "image": "",
-   "desc": ""
-  },
-  {
    "title": "5세대 실손 갈아타면 보험료 최대 87% 줄어든다…전환 특약 시행",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03WVFtVWNEX0VIY3pJOVZNNm1VU2ZZZ1gtRWgxMC1RQlVJNTF1OUJDMnR2MHlCTlRKYkpWbmREOWNxdkxLOEpabVZtdi14SG9ZLVB0Zlc3bjNmd1FEMGtEUHFBM05zRDZabUplOFJRNWrSAXRBVV95cUxNTWx3aUFUaENuRGdoRHQ2SmE4dXItTjRWSV80SUZqa1BDTWRUaDN1bXRzYkRSRFlwQm1hZ1lDeEZsS2YtaUtCX0NiXzNBRDdkWjFFWGcxbXE0Q1Z4U3Roa3U1TGJDNkFZQ1hUYnNJb0JwalpMcA?oc=5",
    "press": "연합인포맥스",
    "summary": "",
-   "others": 15,
+   "others": 17,
    "topics": [
     "silson"
    ],
@@ -790,6 +722,40 @@
    "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4445542",
    "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202611/4445542_357919_14_v150.jpg",
    "desc": "의료 이용이 많지 않은 1·2세대 초기 실손보험 가입자가 5세대 실손보험으로 전환할 시 계약 전환 및 선택형 할인 특약으로 최대 87%까지 보험료가 줄어든다.금융위원회는 19일 신진창 부위원장 주재로 실손보험 점검 회의를 열어 이러한 내용을 담은 계약 전환·선택형 할인 제도 시행 준비 "
+  },
+  {
+   "title": "신진창, 1·2세대 실손보험료 부담 낮춘다…5세대 전환 시 3년간 50% 할인",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBiaEJDcUxFWkhQVXNhU2djMERtUWloZkpDUC1rTlNoRzc1c2FFTGt4LU00cmt6cWltbWhHRndxM0NNWEdib1A0b0czVVNPN1lGUWJvR0pBRk5ZRnZodnd5bk02TTJjV2NlUkVvbHdn?oc=5",
+   "press": "알파경제",
+   "summary": "",
+   "others": 2,
+   "topics": [
+    "silson"
+   ],
+   "score": 6,
+   "tier": 3,
+   "publishedAt": "2026-11-19T08:00:00.000Z",
+   "firstSeenAt": "2026-12-14T14:59:15.924Z",
+   "link": "https://www.alphabiz.co.kr/news/articleView.html?idxno=199100",
+   "image": "https://cdn.alphabiz.co.kr/news/photo/202611/199100_162199_3147.jpg",
+   "desc": "[알파경제 = 김지현 기자] 신진창 금융위원회 부위원장이 오는 23일부터 1·2세대 실손의료보험 가입자를 대상으로 보험료 할인 제도를 시행한다고 밝혔다. 가입자는"
+  },
+  {
+   "title": "3년간 미청구 실손보험금 최대 1조원 찾는다…5세대 전환하면 3년간 보험료 반값",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EMGtER1VVdlMzblNjTFhrZ3hJV1otdmVtaUZaNl9iTjlJWDQ1UWRuY2NHZVFVN1pjQnYycGl0MDVIV2JpNUJHNkFwVE50ZGpadmRuLVFCT2JVR1JT?oc=5",
+   "press": "뉴스핌",
+   "summary": "",
+   "others": 9,
+   "topics": [
+    "silson"
+   ],
+   "score": 6,
+   "tier": 3,
+   "publishedAt": "2026-11-19T08:00:00.000Z",
+   "firstSeenAt": "2026-12-14T14:59:15.924Z",
+   "link": "https://www.newspim.com/news/view/20261119001037",
+   "image": "https://img.newspim.com/news/2019/02/27/1902270237463740_425_tc.jpg",
+   "desc": "[서울=뉴스핌] 이윤애 기자 = 최근 3년간 청구되지 않은 실손보험금 최대 1조원을 찾아 가입자에게 안내하고, 실손24를 통해 청구할 수 있는 서비스가 내년 1분기 도입된다.5세대 실손보험 전환 할인 제도도 23일부터 시행된다. 60대 여성 기준 월 보험료를 최대 90"
   },
   {
    "title": "5세대 실손 전환 23일부터 할인…‘실손24’서 미청구 보험금도 찾는다",
@@ -809,35 +775,21 @@
    "desc": "[주간한국 손재하 기자] ‘실손24’ 애플리케이션(앱)에서 미청구 실손보험금을 내년 1분기부터 찾을 수 있게 된다. 옛 실손의료보험(실손보험)으로 불리는 1·2세대의 계약자는 오는 23일부터 5세대로 갈아탈 때 할인 제도를 적용받을 수 있게 된다.금융위원회(금융위)는 11일 서울 종로구"
   },
   {
-   "title": "잠자는 실손보험금 1조원 깨운다…5세대 전환 할인도 23일 시작",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBXcXRkM1NSa2FLQXk0M3Mta25WUVhwWjgtUWVYM3VBOG45Z0FyVXN2c1Zoa08yUzJKdVJGRFBtN2Y1OEtuV3djMQ?oc=5",
-   "press": "미디어이슈",
+   "title": "5세대 실손 보험료 약 30% 인하…세대별 자기부담률·재가입 주기 비교",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE40N0FqZHBXUElYQjM1WDctMUFlY2R6bG00Xzl1eHJjaXVDdnhPbEtsRzhWRHJLMHNKb0dBeHZ6VVlSc1owUWJCb0xENkhjYXNIUm5Lbkp2elpydGJpSzVld0VYWTB4NldOeWRr?oc=5",
+   "press": "https://www.diarypoint.com/",
    "summary": "",
-   "others": 8,
+   "others": 0,
    "topics": [
     "silson"
    ],
-   "score": 6,
+   "score": 8,
    "tier": 3,
-   "publishedAt": "2026-11-19T05:19:00.000Z",
-   "firstSeenAt": "2026-12-09T06:06:15.434Z",
-   "link": "http://www.mediaissue.net/3626387",
-   "image": "",
-   "desc": ""
-  },
-  {
-   "title": "\"도수치료도 안 되는데 누가 갈아타요\"…외면받는 5세대 실손보험, 전환율 10%대 그쳐",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YY19qQnVGeXkyOEhLR1BLdTJKRDBDTTBXaEtTdWhFWHd0MTZxbENVRXRFVURxYXNkdkJLUUhQWFFsMFJQQ2diT1hsT0VUdjlxNnF0bGVIVHVWSVRHdnh6T1VScnNYS0UzcjIxR0JubWdRaEE?oc=5",
-   "press": "소비자가 만드는 신문",
-   "summary": "",
-   "others": 8,
-   "topics": [
-    "silson"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-11-18T08:00:00.000Z",
-   "firstSeenAt": "2026-12-14T09:40:19.246Z"
+   "publishedAt": "2026-11-17T08:00:00.000Z",
+   "firstSeenAt": "2026-12-14T14:59:15.924Z",
+   "link": "https://www.diarypoint.com/news/articleView.html?idxno=7301",
+   "image": "https://www.diarypoint.com/media/5c57b7a2-ddb9-47af-8953-d6482eee488e.jpg",
+   "desc": "2026년 5월 6일 출시된 5세대 실손의료보험은 4세대보다 보험료를 약 30% 낮추고 중증·비중증 비급여 보장을 분리했다. 가입 여부와 보험사별 보험료는 내보험찾아줌과 보험다모아에서 본인인증을 거쳐 무료로 조회할 수 있다."
   }
  ]
 }
