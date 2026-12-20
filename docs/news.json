@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T23:59:05.574Z",
+ "updatedAt": "2026-12-20T05:45:24.475Z",
  "naver": false,
  "topics": [
   {
@@ -30,7 +30,7 @@
    "id": "jeongchaek",
    "label": "정책",
    "kind": "제도",
-   "count": 10
+   "count": 11
   }
  ],
  "items": [
@@ -60,30 +60,13 @@
    "topics": [
     "chiryo"
    ],
-   "score": 10,
+   "score": 7,
    "tier": 3,
    "publishedAt": "2026-12-19T03:00:00.000Z",
    "firstSeenAt": "2026-12-19T12:50:49.501Z",
    "link": "https://youthdaily.co.kr/news/article.html?no=231304",
    "image": "https://www.youthdaily.co.kr/data/photos/20261251/art_17974085755247_defa1d.jpg",
    "desc": "【 청년일보 】 국가암지식정보센터의 2023년 암 발생 통계에 따르면 2030세대의 암 환자는 적지 않은 규모이다. 2023년 모든 악성암 발생 환자 28만8천613명 중 20~29세가 5천221명을, 30~39세가 1만5천32명을 차지했다. 뿐만 아니라 환자의 수도 빠르게 늘고 있다."
-  },
-  {
-   "title": "면역항암제 '옵디보' 급여 확대…간암·식도암 치료 문턱 낮아진다 : 병원·제약",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBsUU9WQURNTHBrMzIzN3otMlJJakVTX2VieWlNQjNHQVVXNlg3d3ZiS1VoTUk1ajR2VGN2Sll0NXh1RHB4c01pOU55MTBBb0JQbTdHMw?oc=5",
-   "press": "의약일보",
-   "summary": "",
-   "others": 2,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 13,
-   "tier": 3,
-   "publishedAt": "2026-12-18T23:12:00.000Z",
-   "firstSeenAt": "2026-12-19T23:59:05.574Z",
-   "link": "https://www.medicaldaily.co.kr/post/127901",
-   "image": "",
-   "desc": ""
   },
   {
    "title": "경상환자 향후치료비 제한…손보사 손해율 개선 촉각",
@@ -118,23 +101,6 @@
    "link": "https://theguru.co.kr/news/article.html?no=111136",
    "image": "https://www.theguru.co.kr/data/photos/20261251/art_17973984973794_e3edc5.jpg",
    "desc": "[더구루=변수지 기자] 국내 손해보험사들이 장기 간병비부터 입원치료비, 반려동물의 고액 검사비까지 보장 범위를 넓히고 있다. 인구 고령화와 반려동물 의료비 증가에 맞춰 기존 보험상품의 보장 기간과 항목을 확대하며 상품 차별화에 나섰다. 19일 보험업계에 따르면 DB손해보험은 지난 14일"
-  },
-  {
-   "title": "평생 전통 지켜온 국가무형유산 전승자들, 암 치료비 지원받는다",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9kMF9lUjIzQ09LdFlWa3BCcWNKdjBxdDhZelduZnhnbkJjRDcyRGk2N3JQWTN5YURxRGktMVhWbzZfU3JDa1lNSHBxR3daSzVJNHpjWGRqN3hGRVFsTWVuUlB3UjJ6T1FtVGgw?oc=5",
-   "press": "주간조선",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 7,
-   "tier": 3,
-   "publishedAt": "2026-12-18T14:00:48.000Z",
-   "firstSeenAt": "2026-12-19T00:52:20.947Z",
-   "link": "https://weekly.chosun.com/news/articleView.html?idxno=60821",
-   "image": "https://cdn.weekly.chosun.com/news/photo/202612/60821_90926_441.jpg",
-   "desc": "암 투병 중인 국가무형유산 전승자 10명이 1인당 최대 300만원의 암 치료비 또는 간병비를 지원받는다.대한암협회(회장 이민혁)는 국가유산청(청장 허민)과 협력해"
   },
   {
    "title": "체력단련장(헬스장) 이용 표준약관 개정",
@@ -179,7 +145,7 @@
    "topics": [
     "chiryo"
    ],
-   "score": 7,
+   "score": 4,
    "tier": 1,
    "publishedAt": "2026-12-18T03:23:00.000Z",
    "firstSeenAt": "2026-12-19T12:50:49.501Z",
@@ -196,7 +162,7 @@
    "topics": [
     "susul"
    ],
-   "score": 9,
+   "score": 6,
    "tier": 3,
    "publishedAt": "2026-12-18T03:15:46.000Z",
    "firstSeenAt": "2026-12-18T05:59:16.468Z",
@@ -213,7 +179,7 @@
    "topics": [
     "jeongchaek"
    ],
-   "score": 7,
+   "score": 4,
    "tier": 2,
    "publishedAt": "2026-12-18T00:28:09.000Z",
    "firstSeenAt": "2026-12-19T00:52:20.947Z",
@@ -230,7 +196,7 @@
    "topics": [
     "ganbyeong"
    ],
-   "score": 11,
+   "score": 8,
    "tier": 3,
    "publishedAt": "2026-12-18T00:11:22.000Z",
    "firstSeenAt": "2026-12-19T12:50:49.501Z",
@@ -324,9 +290,27 @@
    "desc": "(서울=연합뉴스) 김예나 기자 = 국가유산청은 올해 암 질환으로 투병 중인 국가무형유산 전승자 10명에게 치료비를 지원한다고 17일 밝혔다."
   },
   {
+   "title": "골종양 3D프린팅 인공뼈, 전량 비급여·설계비 0원…장비 고장엔 수술도 지연",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9FRGdlQ1gweFZta3N1YnQ2YlJySlh5YVhIREJPbEo0cmFNUklrR1NSUXNzeGJZbTZmdzRnVW5ZR3BEdnNLTlkyLWY3TXozZw?oc=5",
+   "press": "전자신문",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "susul",
+    "chiryo"
+   ],
+   "score": 4,
+   "tier": 1,
+   "publishedAt": "2026-12-17T07:00:00.000Z",
+   "firstSeenAt": "2026-12-20T05:45:24.475Z",
+   "link": "https://www.etnews.com/20261217000273",
+   "image": "https://img.etnews.com/news/article/2026/12/15/news-p.v1.20261215.725dbdd694be4797a28043c8fdd901b1_Z1.png",
+   "desc": "골종양 환자 대형 뼈 재건에 쓰이는 3D프린팅 맞춤형 임플란트 수술이 비급여로 관리돼 환자 부담이 최대 수천만원에 달하는 것으로 나타났다. 의료진도 기존 수술 수가 외에는 보상받지 못해 제도 정비가 시급하다는 지적이 나온다. 또 맞춤형 임플란트 공급 기업이 단 한 곳 뿐이어서 공급망 보"
+  },
+  {
    "title": "[김주성의 금융현미경] 간병보험 보장 축소 논의… 실손형전환 무엇이 달라질까?",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVcU5KOHpNaHNwOGlWWkxwX2doN0tZdXZGSFB6UG03MlIxbFlvQ1dIaEJvdlpJNk1fWE9QYkFnZHZ5MFg2MFdaWEc5Q0VQcDg4ZGM4?oc=5",
-   "press": "패트론타임스",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Bd3d0SUF3aFgySjh0Sk8xZGI1TGFBZUpaRmtuSjZSTkRaS1NkNnpOSGs3VXU5UFJwRUU2YzRZajJFNjNweDF2R3lB?oc=5",
+   "press": "얼리어답터뉴스",
    "summary": "",
    "others": 0,
    "topics": [
@@ -336,18 +320,18 @@
    ],
    "score": 4,
    "tier": 3,
-   "publishedAt": "2026-12-16T05:29:26.000Z",
-   "firstSeenAt": "2026-12-19T12:50:49.501Z",
-   "link": "https://www.patrontimes.co.kr/news/588018",
-   "image": "https://img.ehom.kr/news/2026/12/16/60d2885676d8d6066a8f5d69f333aba6142301.png",
-   "desc": "금융당국과 업계가 간병인 일당의 실손형 전환을 논의했습니다"
+   "publishedAt": "2026-12-16T05:29:25.000Z",
+   "firstSeenAt": "2026-12-20T05:45:24.475Z",
+   "link": "https://www.eanews.kr/news/1084094",
+   "image": "https://img.ehom.kr/news/2026/12/16/60d2885676d8d6066a8f5d69f333aba6142301_thumb.png",
+   "desc": ""
   },
   {
    "title": "수술용 격리 가운 시장 전망: 수술 건수 증가로 2035년까지 연평균 5~7% 성장 - 뉴스 및 통계",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOHcwU0YwMjNEQkFFbnZNbkFNSzdIRlUyS3ZwZkFoYjIwX2U4anVYc0VTRFdTQVpkMDdqSl9qa08zY3hCYktUUUJHXzc4OFZ5UXRVY1BwNmM2cE9uMEMxOUJTVENjZGF2QjB2c090aTRNejJkS01xWjF2NkdaM3N4SnkyWFFsWHBUeHR4Rl9WbjZHMTBUVWFqT204T0RMMm04eXhaZUxfU21SZE1XS0lv?oc=5",
    "press": "IndexBox",
    "summary": "",
-   "others": 1,
+   "others": 0,
    "topics": [
     "susul"
    ],
@@ -381,7 +365,7 @@
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzZHRFaHNDTGhoUTE3WU5jTmYtSlNWNV9fVURPQUNGQnp5b21QWFYzNGRDQmNibnl2Mk5pSVRPV3pBYlF1ZVNzbjJfckhzaHlq?oc=5",
    "press": "한국리서치 정기조사 여론속의 여론",
    "summary": "",
-   "others": 0,
+   "others": 1,
    "topics": [
     "ganbyeong"
    ],
@@ -660,7 +644,7 @@
    "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04QXBlRmJnZ1N4NXpHb044Y3ByYzFoN0pINjAta05SNHB6UWczSmozcVNLcHdkSGdvMVhxTUxGb2dqZ0FwZjNxQUlYTFJ6dw?oc=5",
    "press": "매일경제",
    "summary": "",
-   "others": 1,
+   "others": 2,
    "topics": [
     "susul"
    ],
@@ -725,23 +709,6 @@
    "desc": "금융감독원이 5세대 실손보험 계약전환 할인제도를 악용한 부당승환 영업을 신규 소비자 위험요인으로 지목하고 집중 감시에 나선다. 아울러 법인보험대리점(GA) 소속 설계사의 보험사기와 급증하는 보험 분쟁민원, GA 등 보안 취약 업권을 노린 사이버 위협을 내년에도 집중 관리해야 할 핵심"
   },
   {
-   "title": "백내장 수술 포괄수가 결국 10% 인하...안과계 반발에도 정부안 관철",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5QZWF3Y0tKUUxGUHJiQXVaTXlXR2VJeWJ1VUpLTGtuNnI4ek13RDlqVWVYSFl6UzVLT29VNGw3Um9teG1TUWtodDRDVFZSd2pvQlhCeDU4Ti1KdmY1NmpkN0YxSno0eUF4Ymc?oc=5",
-   "press": "의학신문",
-   "summary": "",
-   "others": 2,
-   "topics": [
-    "susul"
-   ],
-   "score": 2,
-   "tier": 2,
-   "publishedAt": "2026-11-28T08:00:00.000Z",
-   "firstSeenAt": "2026-12-19T00:52:20.947Z",
-   "link": "https://www.bosa.co.kr/news/articleView.html?idxno=3017588",
-   "image": "https://cdn.bosa.co.kr/news/photo/202611/3017588_418423_3824.png",
-   "desc": "[의학신문·일간보사=이재원 기자] 정부가 백내장 수술(수정체 수술) 포괄수가를 10% 인하한다. 안과계가 수가 인하의 근거가 된 의료비용분석의 대표성과 신뢰성에"
-  },
-  {
    "title": "의사가 권한 비급여 항암제, 환자 4명 중 1명은 약값 부담에 포기",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GcmxleUFQdWg4cUoyUzVST1NFYU54UkpZQ2E4aXVQNWtCbTRzb3h2ZmRlTml4TV9rVDl3Zk81cDJ5WllVWW9uMW5sSkZ1VDlFaWMtR0l3N252bEtsSDVpZG8wSkFtTThDOE00eXFJVnE?oc=5",
    "press": "캔서앤서",
@@ -791,6 +758,24 @@
    "link": "https://m.medigatenews.com/news/670953958",
    "image": "https://www.medigatenews.com/file/news/546085",
    "desc": "25일 대한종양내과학회가 ‘암 치료, 이제 치료와 삶을 함께 말할 때’를 주제로 기자간담회를 개최했다. [메디게이트뉴스 조운 기자] 암환자 절반 이상이 치료 과정에서 경제적 부담을 느끼고, 종양내과 의료진도 비용 문제로 환자에게 적절한 항암제를 처방하지 못하는 것으로 나타났다. 신약 개"
+  },
+  {
+   "title": "항암제 급여화 평균 46개월…\"종양내과, 비용부담에 처방 못한 경험 100%\"",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xMjVFbGRvZ2xrd1dSaGZ1dXpfTml1dHZwRFRHdVlJNDhnbFB1NktKckFBaWFLbVZJY0RoUWZhc1ZuMEktWHRUSk1sUXZzRFhUX2xEekRnRmNlQWI3YWhPbW93YXFhbFRvaWVDbTN3TQ?oc=5",
+   "press": "뉴스더보이스헬스케어",
+   "summary": "",
+   "others": 1,
+   "topics": [
+    "chiryo",
+    "jeongchaek"
+   ],
+   "score": 4,
+   "tier": 2,
+   "publishedAt": "2026-11-26T08:00:00.000Z",
+   "firstSeenAt": "2026-12-20T05:45:24.475Z",
+   "link": "https://www.newsthevoice.com/news/articleView.html?idxno=48205",
+   "image": "http://www.newsthevoice.com/news/thumbnail/202611/48205_67523_1952_v150.jpg",
+   "desc": "암 환자의 치료와 삶의 질 향상을 위한 종양내과 의사들의 노력이 주목된다. 신약 치료제 건강보험 급여 지연에 따른 암 환자들의 불안감과 경제적 부담을 개선해야 한다는 지적이다.대한종양내과학회는 25일 오후 서울성모병원 성의교정에서 '암 치료, 이제 치료와 삶을 함께 말할 때'를 주제로 "
   },
   {
    "title": "\"더 오래 편하게 걷기 위해… 인공관절 수술 '골든타임' 놓치지 말아야\"",
