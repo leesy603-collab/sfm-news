@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T14:29:08.871Z",
+ "updatedAt": "2026-12-25T01:44:44.476Z",
  "naver": false,
  "topics": [
   {
@@ -35,6 +35,40 @@
  ],
  "items": [
   {
+   "title": "한방병원 마케팅, 8주룰 이후에도 교통사고 광고만 늘리면 될까요?",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5TTF96Y2sxMXdZa1FNVXoxZTRSWEJYNXpwZkVTQWpLRTRfWWlaYVJidXNfT0xGV0hBdktzdWN2TFE2Q1BhTjk2eEtHa3RveHc?oc=5",
+   "press": "아이보스",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "jeongchaek"
+   ],
+   "score": 10,
+   "tier": 3,
+   "publishedAt": "2026-12-25T01:26:07.000Z",
+   "firstSeenAt": "2026-12-25T01:44:44.476Z",
+   "link": "https://www.i-boss.co.kr/ab-74668-6243",
+   "image": "",
+   "desc": ""
+  },
+  {
+   "title": "20년 뒤의 ‘보호자’들, 최대 걱정은 ‘간병하다 일·삶 잃는 것’",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mR3plWnZ0Q2V4NVlWaF8zckd1dEhFUWZvLVpSWVlPTDBiX2N4cUdhU1Bsd2cwaUxGVXBLUl9DVnU5OWlLRmstLTN1TFJsa2pTaGVQemxwM0x3Z9IBX0FVX3lxTE9kZ0tILWxDQnpidUlRb1llMlZBT3l0dkNEQVEyckNMZ2RzSE9memJWcTAzRl9feF9GcXp0LUM0SmNsT2I2ZVZ3OGlaa1NNVE9UMmliQTM2cFR3UTNfWHl3?oc=5",
+   "press": "경향신문",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "ganbyeong"
+   ],
+   "score": 10,
+   "tier": 1,
+   "publishedAt": "2026-12-24T12:10:00.000Z",
+   "firstSeenAt": "2026-12-25T01:44:44.476Z",
+   "link": "https://www.khan.co.kr/article/202612242110015",
+   "image": "https://img.khan.co.kr/news/2026/12/24/l_2026122501000796200074351.jpg",
+   "desc": "한국인 10명 중 7~8명은 현재 한국 의료에 만족하지만, 20년 뒤에도 지금보다 나은 의료서비스를 받을 수 있을 것으로 기대하는 국민은 4명이 채 되지 않는 것으로 나타났다. 미래에 늘어나는 의료비를 감당하기 위해서는 보험료를 올리거나 재원을 확충해야 한다는 응답이 건강보험의 보장 범"
+  },
+  {
    "title": "수술용 블레이드 카트리지 시장 전망: 수술 건수 증가로 2035년까지 수요 확대 - 뉴스 및 통계",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNU3hkTmI0cXBfOV9SbjFPRjBXVk5rZ0JzaEItR05BSXpTbDNWZ2FVNHFRUnVXcHBUNE5NVmZqMV9uNlptMnhlZzQ0LVhsTWtUTXZKNWFXMHZtVGVZc0RoZ3BVSWxuSGN2ajdUaHJyQkxCT29hTDZtZHBBWGVfWGp5SXMzNEh4REV5RFgzcjhDMXdfS01pQ0RGNUlXRFRiM3NGVFhwY3FiNi03clpTc3p1em93RWJyQTRSX1U3MGRXV0dSS3h4b2dqb2FVZk0?oc=5",
    "press": "IndexBox",
@@ -52,15 +86,32 @@
    "desc": "수술 건수 증가와 일회용 카트리지의 반복 구매에 힘입어 글로벌 수술용 블레이드 카트리지 수요가 2026~2035년 확대될 전망이다."
   },
   {
+   "title": "\"풍선효과·과잉진료 끝내자\"…비급여 관리법 제·개정 총력",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE16VU43RkRLb2xhQlVzcXlOczY3RFVkU1BONWZFQmVvWEpVSkxyVDlzNHg3YkhUMFVuZXI3SklSbmlCRU1ETjFNcjBSUmhrY0tR?oc=5",
+   "press": "데일리팜",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "jeongchaek"
+   ],
+   "score": 10,
+   "tier": 2,
+   "publishedAt": "2026-12-24T03:00:45.000Z",
+   "firstSeenAt": "2026-12-25T01:44:44.476Z",
+   "link": "https://dailypharm.com/user/news/346006",
+   "image": "https://vod.dailypharm.com/new_dailypharm/news/thumbnail/2026/12/23/7dc19364-b2a2-4b77-b891-ef04dadb160c.jpg",
+   "desc": "정부의 시행령·고시 개정 중심 비급여 관리 정책이 현장에 안착하기 시작하면서 이제 공은 국회 입법과 근본적인 제도 구조 개편으로 넘어갔다. 개별 항목 중심의 사후 관리만으로는 연간 25조 원 규모로 불어난 비급여 시장의 왜곡을 막기 어렵다는 지적 속 국회도 비급여항목 관리법 제정과 초과"
+  },
+  {
    "title": "실손보험료 5년 만에 최대폭 인상…5세대 전환 속도 붙을까",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9DZWVLeDIzMzA1VDE1dXlvRG5uRWlfeUczckY3RWFaNi1WYTZ4dWRTZXpQRmJOMWg2Tmx6eWtHSEV5bjNqRm5QZVJNdEcyRU1uNkx0UnBUZXN6LTNTcFNhc3ptbFBuemJw?oc=5",
    "press": "보험매일",
    "summary": "",
-   "others": 8,
+   "others": 6,
    "topics": [
     "silson"
    ],
-   "score": 14,
+   "score": 11,
    "tier": 2,
    "publishedAt": "2026-12-24T01:37:09.000Z",
    "firstSeenAt": "2026-12-24T06:52:03.383Z",
@@ -141,7 +192,7 @@
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4za1NPeWJTSnVNTjZjMnlmUTBEVjdqbmFyTmdGRFJiaHZwMmtIaWQ4S0dmTzR2VllGZk5Qd0RrTmpmUU9UaFloQ1pnYktMNkp1U3dkQTdCVnYyMWxza19odXhKYVc0cjZO?oc=5",
    "press": "보험매일",
    "summary": "",
-   "others": 16,
+   "others": 18,
    "topics": [
     "silson"
    ],
@@ -152,6 +203,23 @@
    "link": "https://www.fins.co.kr/news/articleView.html?idxno=111096",
    "image": "https://cdn.fins.co.kr/news/thumbnail/202612/111096_27503_4113_v150.jpg",
    "desc": "내년 실손의료보험 보험료 인상의 무게중심이 3·4세대에서 1·2세대로 이동한다.올해 두 자릿수 인상률을 기록했던 3·4세대 실손보험은 내년 인상폭이 크게 축소되는 반면 상대적으로 인상폭이 작았던 1·2세대 실손보험은 보험료 상승세가 가팔라진다.특히 전체 실손보험 계약의 절반 이상을 차지"
+  },
+  {
+   "title": "금감원 \"실손보험료 부담되면 계약전환 적극 검토\"...업계 장기적 손해율 안정화 기대감↑",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5KWDlPc3huQkZ3eW80cHpTbGk5eE9lUjZzcy0wMGQtUXZTeUJaV2NDZ3VJaVZiTHdkS3NHRHZ1SU9hOXZrd3J2c1lIVFdPV0JiSm1UQ2dkTlAyS21oenBFdUNoUG9OS2dC?oc=5",
+   "press": "녹색경제신문",
+   "summary": "",
+   "others": 2,
+   "topics": [
+    "silson"
+   ],
+   "score": 7,
+   "tier": 3,
+   "publishedAt": "2026-12-23T05:38:00.000Z",
+   "firstSeenAt": "2026-12-25T01:44:44.476Z",
+   "link": "https://www.greened.kr/news/articleView.html?idxno=358454",
+   "image": "https://www.greened.kr/news/photo/202612/358454_411130_3353.jpg",
+   "desc": "[녹색경제신문 = 윤덕제 기자]내년 실손보험료가 8~9% 높아질 것으로 전망되면서 보험료 부담을 줄일 수 있는 계약전환할인제도가 눈길을 끈다. 1세대 실손보험을 가입한 60대 여성의 경우 5세대 전환할인 시 최대 87.8%의 할인 혜택을 받을 수 있어서다. 일각에서는 실손보험 손해율 악"
   },
   {
    "title": "내년 1월 보험료 인상, 담보별 차등 커진다…치료비·간병·수술비 요율 인상 폭 클 듯",
@@ -189,23 +257,6 @@
    "desc": "생명보험 표준약관은 10년간 네 차례 개정됐다. 용어 정비, 청약철회 기간 확대, 보험금 지급 내용의 앞 배치 등 개정별 변화를 정리한다."
   },
   {
-   "title": "月 17만7000원→2만2000원…5세대 실손보험 할인 받으려면",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAzMExnYV94SE5XRHE1WHU0NU9ScHAwVmoyMGlDV21sRzE1OVVQT2tTMUU5Szl6SWh0SEx3MV9LVW1EdW5DNU5zSXVUWmpmZGp2WlNpVXNXblpnNkVpVTRnSExSM3JfNGVzVmMwRWxHVmNQZzTSAXdBVV95cUxNYjI4bmplbHQ1WlRPZTdWbm1DeVpVTE8zOHlkNmx6OTdGMXNWTnJoWXpkb0NZRU5NZDJNLVJoNnF2QkNrTVFfa2xrNlhmUGpMSjVZZWd3endlQm1ja3owdHZDbjZDMEthdTV3MkRIcjZFRDVqelFYNA?oc=5",
-   "press": "핀포인트뉴스",
-   "summary": "",
-   "others": 1,
-   "topics": [
-    "silson"
-   ],
-   "score": 9,
-   "tier": 3,
-   "publishedAt": "2026-12-23T00:38:12.000Z",
-   "firstSeenAt": "2026-12-24T06:52:03.383Z",
-   "link": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=516840",
-   "image": "https://cdn.pinpointnews.co.kr/news/thumbnail/202612/516840_500921_4546_v150.jpg",
-   "desc": "1세대 실손보험에 가입해 매달 17만원 넘게 보험료를 내는 60대 여성이 5세대로 갈아타면 월 15만5천원씩, 연간 186만원가량을 아낄 수 있다는 금융감독원의 분석이 나왔다. 보험료가 저렴한 5세대 상품에 3년간 50% 할인까지 적용되면서다. 다만 비중증 비급여 진료를 자주 받는 가입"
-  },
-  {
    "title": "[FPI] 한화생명 실속가득 2종, 나란히 BB…H통합 72.7점·H치매간병 70.3점",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1UVElCMElPZ3pmdndkTlZrYjBvN0g1WE1HeUFlM19Dc0dyekYxZk5ZSDU2UVROVTJJd3puN05SdE8xeHJqX2hxWDRyN01ZQXd2aktJc0h0eEhjUUlWMi15RHBxdklJVEs2R3VpMXNxc9IBdEFVX3lxTFAzT3VnY081T3p2SjBMaEMwUVM1SGFQSHBnVWtDZG5MejdIVklaNHRONXNFb1pRZXJBVm9FTDVRY3BDTC1KNGN1eVZuYTNZUHBScUF6SW5ubDhFTDlBSEVTTWQ2U1JVMUJYdGxQekhoTkJDajNx?oc=5",
    "press": "핀테크투데이",
@@ -214,7 +265,7 @@
    "topics": [
     "ganbyeong"
    ],
-   "score": 9,
+   "score": 6,
    "tier": 3,
    "publishedAt": "2026-12-22T22:55:41.000Z",
    "firstSeenAt": "2026-12-24T01:50:51.903Z",
@@ -231,7 +282,7 @@
    "topics": [
     "jeongchaek"
    ],
-   "score": 7,
+   "score": 4,
    "tier": 3,
    "publishedAt": "2026-12-22T19:30:00.000Z",
    "firstSeenAt": "2026-12-23T01:43:00.718Z",
@@ -240,25 +291,8 @@
    "desc": "[포인트데일리 성정현 기자] 교통사고 경상환자의 8주 이후 추가 치료 여부를 심사하는 '8주룰'이 진료과별 형평성 논란에 휩싸였다.의과와 한의과 심사위원의 승인율이 3배 이상 벌어진 것으로 나타나면서 심사 기준의 일관성과 객관성을 확보해야 한다는 목소리가 커지고 있다.22일 국회 국토교"
   },
   {
-   "title": "엔허투 'HER2 저발현' 허가 2년 반에도 비급여…복지부, 선별급여 등 제도 개선 추진",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE92WWt4NHctSkU4NmtqOWtiOW1CYmo5NW1BUnhScC16MWNVdVFOU2N2YTQ2RnNrWEQtUDRRY2U0dWtUdV9SX3RFRFdqYkdORmZ6QmdlcEZqVQ?oc=5",
-   "press": "MEDI:GATE NEWS",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "jeongchaek"
-   ],
-   "score": 7,
-   "tier": 2,
-   "publishedAt": "2026-12-22T16:24:00.000Z",
-   "firstSeenAt": "2026-12-23T06:41:17.268Z",
-   "link": "https://www.medigatenews.com/news/1907482701",
-   "image": "https://www.medigatenews.com/file/news/553447",
-   "desc": "22일 국회에서 '전이성 유방암 미충족 수요 극복을 위한 정책토론회'가 개최됐다. [메디게이트뉴스 이지원 기자] 전이성 유방암의 맞춤형 치료가 발전하면서 환자의 치료 선택지는 확대되고 있지만 국내 급여제도가 이를 따라가지 못하고 있다는 지적이 나왔다. 의료계와 환자단체는 전면적인 급여 "
-  },
-  {
    "title": "고칠수록 망가지는 실손…4세대 인상 폭탄에 5세대 전환도 '빨간불'",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zMGl0RVVNbE9ZcjBnRVVqRk9icVljblRIdGJyeF9WOFBYd3Z4ZGxueHREZ3BkSkR6MmhoalNpeUI3cHNEUXdUTjRnRlBsc3FP?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0VU5MOXVHRDllTlBNWExZdVVjVXNncnVPYWlVb2tjUHY5Q0RZQVJid2pobl83M0hUZzJvNXBDRjYyNkxKXzgwTS05VmR4TGNQcFpCTWFxZDdvcDlSTTR5UC1R?oc=5",
    "press": "톱데일리",
    "summary": "",
    "others": 3,
@@ -268,8 +302,8 @@
    "score": 8,
    "tier": 3,
    "publishedAt": "2026-12-22T07:27:00.000Z",
-   "firstSeenAt": "2026-12-22T17:17:36.054Z",
-   "link": "https://www.topdaily.kr/articles/113571",
+   "firstSeenAt": "2026-12-25T01:44:44.476Z",
+   "link": "https://www.topdaily.kr/articles/113571?ref_sec=a_hl",
    "image": "https://assets.repress.co.kr/photos/d18ba3b7c6aa4e326a2658c5f8cb357e/thumb.png",
    "desc": "3·4세대 손해율 구버전 추월…5년간 누적 적자 10조원 돌파 내년 평균 8~9% 인상 유력…5세대 자발적 전환 7.16% 그쳐 우량 가입자만 이탈 시 ‘역선택’ 심화…제도 개편 악순환 우려"
   },
@@ -346,7 +380,7 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PNndiLXJHekpXeU41SGRkcTI2OWFKODZMeXBkckFHYnBNcjJoTzdXakRDRFhxMzFDSmYtaUlNcGF3ZzhrNmoyRXYxTWFEeFFEZ2gyS0gzTEl0NEw1ZDZzRktHSzhaRndPcXVYU1JIMzDSAXRBVV95cUxOeS1kM1l0TElxUWtoNXo2NWt4aGZtU2k1UGNMUW1lTG5Qa25Xc1NQci1mVm9EOEphT0N5eDJfX0ZWN0U0eF9QTlBJbGoyaXFET0FoZ29WcFVxRzhzTUVTaUsxTld5dGdFSnY3YnVKVURiUDZpNw?oc=5",
    "press": "연합인포맥스",
    "summary": "",
-   "others": 3,
+   "others": 5,
    "topics": [
     "silson"
    ],
@@ -367,47 +401,13 @@
    "topics": [
     "chiryo"
    ],
-   "score": 6,
+   "score": 4,
    "tier": 3,
    "publishedAt": "2026-12-22T01:38:00.000Z",
    "firstSeenAt": "2026-12-23T14:28:21.342Z",
    "link": "https://www.newspim.com/news/view/20261222000539",
    "image": "https://img.newspim.com/news/2026/12/22/2612221038224480_t1.jpg",
    "desc": "[베이징=뉴스핌] 최헌규 베이징 특파원= 중국이 한 차례 투약에 100만 위안(약 2억 원)에 달하는 초고가 항암 치료의 문턱을 낮추기 위해 관련 의료서비스에 의료보험을 적용하기로 했다.22일 중국 중앙TV(CCTV)에 따르면 중국 국가의료보장국은 이날 첨단 항암 치료"
-  },
-  {
-   "title": "암보험·3대질병보험·유병자보험·간병비보험·치아보험, 가입 전 비교할 사항은?",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1DR0gxVnhLcDZQa05raFFFNHY4T1BfWVFLLUxkd2RZakNfUjNiSnlJOVhTX3FTVjBGaGdLRzNtdXRlRkJTSWFxTEdEbXhwcWN1eUtvNjNYV2JhckdUUVVZV0RB?oc=5",
-   "press": "K-Classic News",
-   "summary": "",
-   "others": 1,
-   "topics": [
-    "ganbyeong"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-12-22T01:10:09.000Z",
-   "firstSeenAt": "2026-12-24T01:50:51.903Z",
-   "link": "https://kclassicnews.com/news/article.html?no=236604",
-   "image": "https://www.kclassicnews.com/data/photos/portnews/202612/20261222093552-64477.jpg",
-   "desc": "K-Classic News 기자 | 고령화가 빠르게 진행되면서 암과 뇌·심장질환 등 중대질환은 물론 입원 중 간병비, 만성질환자의 보험 가입, 치과 치료비 등 다양한 의료비 부담에 대한 관심이 높아지고 있다. 국가데이터처의 '2026 고령자 통계'에 따르면 2026년 65세 이상 인구는"
-  },
-  {
-   "title": "실손·차보험료 또 인상?!…도수치료·'8주룰' 효과 나오기 전 \"시기상조\"",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44VkdCUHRUY2JBQ3p6b1ZzN0N3dU5BOFZ5QXo1Nk5NM3dnZS1jaXA1NGpWdkZDdW5sNmZRcDBqazFjTGZXVjhUMDFzWWRkdC04NW42bjhyeF9EcHc0MVo3YWtMb3RrSnhTY1dabA?oc=5",
-   "press": "데일리경제",
-   "summary": "",
-   "others": 2,
-   "topics": [
-    "jeongchaek"
-   ],
-   "score": 4,
-   "tier": 3,
-   "publishedAt": "2026-12-22T00:05:23.000Z",
-   "firstSeenAt": "2026-12-22T02:51:19.292Z",
-   "link": "https://www.kdpress.co.kr/news/articleView.html?idxno=210441",
-   "image": "https://cdn.kdpress.co.kr/news/photo/202612/210441_135917_4151.jpg",
-   "desc": "내년도 실손의료보험과 자동차보험료가 또다시 오를 전망인 가운데, 개편된 과잉 진료 방지 제도의 효과가 아직 드러나지도 않은 상태에서 인상을 추진하는 것은 시기상조"
   },
   {
    "title": "요양병원 간병급여화 '의료중도' 사각지대·비용 역전 우려",
@@ -552,7 +552,7 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZNWJBS3gtVDRZWm82OThWS0JldEJNTmpzSVBCYjZCMG42YzVZMnE2SUlIUXdNMkw4ajRuQmtSSmZJTzI5MHdxOUk2VzdOV3hsMzRpMzdscVBkYUo1SG5pelllajZrSURGZUw1REpheUIxQQ?oc=5",
    "press": "의협신문",
    "summary": "",
-   "others": 12,
+   "others": 13,
    "topics": [
     "ganbyeong",
     "jeongchaek"
@@ -727,7 +727,7 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE02bTZJblVVMmhTY1JiTnk3SmVyTng2aFZaVHVLQUFtVG90MDhOOFpieUJzSTkzUjZtVGFuS0RQU2h4WG0tUnhrM21PeWlfeVdZZnhFMDhoalVoUlhKaXJGLUw2X085OEVsNVlOd2QwZw?oc=5",
    "press": "보험저널",
    "summary": "",
-   "others": 2,
+   "others": 3,
    "topics": [
     "ganbyeong",
     "chiryo"
@@ -762,7 +762,7 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5GcmxleUFQdWg4cUoyUzVST1NFYU54UkpZQ2E4aXVQNWtCbTRzb3h2ZmRlTml4TV9rVDl3Zk81cDJ5WllVWW9uMW5sSkZ1VDlFaWMtR0l3N252bEtsSDVpZG8wSkFtTThDOE00eXFJVnE?oc=5",
    "press": "캔서앤서",
    "summary": "",
-   "others": 0,
+   "others": 1,
    "topics": [
     "chiryo"
    ],
@@ -796,7 +796,7 @@
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxSldVRnNHV0dmYlpZWUpvWm03NHlCeUN0cGxUajBlZ1hRQUVrOEl5YTcyZVhmRHRzOXVFRHNXX1hzMlJWd3hxSE52TDJCSmw2Q1Ew?oc=5",
    "press": "MEDI:GATE NEWS",
    "summary": "",
-   "others": 1,
+   "others": 2,
    "topics": [
     "chiryo"
    ],
@@ -813,7 +813,7 @@
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1xMjVFbGRvZ2xrd1dSaGZ1dXpfTml1dHZwRFRHdVlJNDhnbFB1NktKckFBaWFLbVZJY0RoUWZhc1ZuMEktWHRUSk1sUXZzRFhUX2xEekRnRmNlQWI3YWhPbW93YXFhbFRvaWVDbTN3TQ?oc=5",
    "press": "뉴스더보이스헬스케어",
    "summary": "",
-   "others": 0,
+   "others": 1,
    "topics": [
     "chiryo",
     "jeongchaek"
@@ -838,7 +838,10 @@
    "score": 4,
    "tier": 3,
    "publishedAt": "2026-11-26T08:00:00.000Z",
-   "firstSeenAt": "2026-12-24T06:52:03.383Z"
+   "firstSeenAt": "2026-12-24T06:52:03.383Z",
+   "link": "https://dazabi.com/insurance_magazine/article.php?id=6532",
+   "image": "https://dazabi.com/img/isinsu_meta.png",
+   "desc": "보험기간 중 암 진단이 확정된 신청인이 계약 해지 뒤 같은 암을 치료하기 위해 표적항암치료를 받았습니다. 금감원 분쟁조정 실무담당자는 해당 약관에서 진단과 후속 치료가 하나의 보험사고에 해당한다고 판단했고, 보험사는 이 의견을 받아들여 지급했습니다."
   }
  ]
 }
