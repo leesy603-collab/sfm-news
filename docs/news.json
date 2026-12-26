@@ -1,12 +1,12 @@
 {
- "updatedAt": "2026-12-26T01:42:56.534Z",
+ "updatedAt": "2026-12-26T06:50:12.834Z",
  "naver": false,
  "topics": [
   {
    "id": "ganbyeong",
    "label": "간병",
    "kind": "담보",
-   "count": 17
+   "count": 18
   },
   {
    "id": "susul",
@@ -18,7 +18,7 @@
    "id": "chiryo",
    "label": "치료비",
    "kind": "담보",
-   "count": 10
+   "count": 11
   },
   {
    "id": "silson",
@@ -34,6 +34,40 @@
   }
  ],
  "items": [
+  {
+   "title": "[전문가 칼럼] 난소암 진단에도 CI보험금 지급 유예한 이유는?",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzVVhwWkpXR0VNa2M3ZlRSTXVJeUNpUGJhVVNabUpENEJfYVNmN1ByTmNyUENxeEZJVXdDNzBiWVE2b1Vyb0hMS0VhRnFwejNIMzZZQy1YRnZXSGNzRTllMA?oc=5",
+   "press": "조세금융신문",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "chiryo"
+   ],
+   "score": 10,
+   "tier": 3,
+   "publishedAt": "2026-12-26T05:00:00.000Z",
+   "firstSeenAt": "2026-12-26T06:50:12.834Z",
+   "link": "https://tfmedia.co.kr/mobile/article.html?no=210117",
+   "image": "https://www.tfmedia.co.kr/data/design/logo/default_image_share_20250318142437.jpg",
+   "desc": "(조세금융신문=한규홍 손해사정사) 난소의 악성 신생물은 흔히 난소암이라 부르며, 진단서에는 C56 코드가 부여된다. 난소암을 별도로 제외하는 보험이 아니라면 일반적인 암보험의 보상 범위에 포함되는 질병이다. 그러나 질병코드가 C56으로 기재되어 있다고 해서 보험금이 지급되는 것은 아니다"
+  },
+  {
+   "title": "[실손보험 30년⑤] 다섯 세대를 지나 다시 기본으로…국민보험의 과제",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BTUVWX19NLTdTVXZ2Y0VYbFE4bGRnVlhLdGM3aE53TmROLUd0d3lFWGtWLTRfTHdYaDZTRm5ZUk1iZlV5V2NDSFU5dmJzYmpCRmlmbmZPTTdnT3NGWHZrTGtlODJqSG5YcXow0gFvQVVfeXFMUDc4a2FLUldCWnJ4X3VkRXF0Y2J2MEJycFVWeGtaNExYZ2R5M1Y1VVpiMlMwd2FvRUFuak50dk1QX3FuQWxnRXR1RGs0YmtEZDREZ243ejFpMXlKY0FKY0RTMFQtd3VCcTZ6RjBpTHZj?oc=5",
+   "press": "투데이신문",
+   "summary": "",
+   "others": 1,
+   "topics": [
+    "silson"
+   ],
+   "score": 10,
+   "tier": 3,
+   "publishedAt": "2026-12-26T00:38:53.000Z",
+   "firstSeenAt": "2026-12-26T06:50:12.834Z",
+   "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131990",
+   "image": "https://cdn.ntoday.co.kr/news/thumbnail/202612/131990_120486_1037_v150.jpg",
+   "desc": "병원비 걱정을 덜어주기 위해 등장한 실손의료보험은 지난 30년 가까이 국민건강보험의 보장 공백을 메우며 약 4000만명이 가입한 국민보험으로 성장했다. 그러나 의료비 부담을 낮추기 위해 만들어진 보험이 역설적으로 의료비 지출을 늘리고 가입자의 보험료 부담을 키우는 요인으로도 지목되고 있"
+  },
   {
    "title": "20년 뒤 나는 누가 돌보나…간병·건강보험 불안 떠안은 청년들",
    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBreFRDaDMwQ1dmckFVRE13cm42S3owRXQxTUYwbzVpelNMd3A0cWlndDFrUjQ2ZjQ1N3BsYmN2N2ZmdGJpLURJUDRJZ3p5T3pxMDRJYkhDTjU?oc=5",
@@ -52,6 +86,23 @@
    "desc": "초고령사회에 진입하면서 돌봄 수요와 의료비 부담이 늘어나는 가운데, 미래 의료체계를 바라보는 청년층의 불안이 다른 세대보다 큰 것으로 나타났다. 청년 5명 중 1명은 20년 뒤 자신이 아파도 돌봐줄 사람이 없을 것으로 전망했다. 반면 20년 안에 자신이 가족을 돌봐야 할 가능성이 크다는"
   },
   {
+   "title": "1세대 실손보험료 5년 만에 갱신…40% 가까이 오를까?",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1xcE92aGljNUtNR19CV3FwME5ZU3FxMko3SFdGMV9TSVhQMHNCYThQZjVCMUhBNHF0aHVLNjZxeTJZcnZtRzA1Sl84TjBFQnRkUURsU0xDbmx6cFIzaUZ2anAxcGVidW_SAWtBVV95cUxOd2VJNDFGdUxYR1oyZUhpX2ZIbGxOZWhFMUdwdFhXM08zeXJCVThiN1oxY1pSOS1VRFVBbG1Zc3dLOWpoZXFyZXFVQUJLRWNkUU5TM1lHRmxMcTFkZHhlVU5vMG5Ka2FaeG1NMA?oc=5",
+   "press": "창원특례신문",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "silson"
+   ],
+   "score": 10,
+   "tier": 3,
+   "publishedAt": "2026-12-25T10:10:00.000Z",
+   "firstSeenAt": "2026-12-26T06:50:12.834Z",
+   "link": "https://www.cwtr.co.kr/news/articleView.html?idxno=19043",
+   "image": "https://cdn.cwtr.co.kr/news/thumbnail/202612/19043_20475_1036_v150.jpg",
+   "desc": "2027년 갱신을 앞둔 1세대 실손보험료가 일부 5년 갱신형 가입자의 경우 40% 가까이 오를 수 있다는 전망이 나왔다. 지난 5년간 누적된 보험료 조정분이 한꺼번에 반영될 수 있기 때문이다. 다만 40%는 모든 가입자에게 적용되는 확정 인상률이나 인상 한도가 아니므로 개인별 갱신 안내"
+  },
+  {
    "title": "“조직검사 하면 실명한다는데”…암보험금 8000만원 거절한 보험사 [어쩌다 세상이]",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGdDA3SDU2Y1VxUnlWY1dwcDVyM1EyM2RLYlJ4ajhQX3AxZlloQzB6Z3U0dFNzblJjRWxFRkgtVUlBQVRocGlPYXlQZHFFZVJnY1J2Wg?oc=5",
    "press": "매일경제",
@@ -60,7 +111,7 @@
    "topics": [
     "chiryo"
    ],
-   "score": 10,
+   "score": 7,
    "tier": 1,
    "publishedAt": "2026-12-25T05:25:41.000Z",
    "firstSeenAt": "2026-12-25T16:55:15.361Z",
@@ -111,7 +162,7 @@
    "topics": [
     "susul"
    ],
-   "score": 11,
+   "score": 8,
    "tier": 3,
    "publishedAt": "2026-12-24T05:21:15.000Z",
    "firstSeenAt": "2026-12-24T06:52:03.383Z",
@@ -128,7 +179,7 @@
    "topics": [
     "jeongchaek"
    ],
-   "score": 7,
+   "score": 4,
    "tier": 2,
    "publishedAt": "2026-12-24T03:00:45.000Z",
    "firstSeenAt": "2026-12-25T01:44:44.476Z",
@@ -137,8 +188,26 @@
    "desc": "정부의 시행령·고시 개정 중심 비급여 관리 정책이 현장에 안착하기 시작하면서 이제 공은 국회 입법과 근본적인 제도 구조 개편으로 넘어갔다. 개별 항목 중심의 사후 관리만으로는 연간 25조 원 규모로 불어난 비급여 시장의 왜곡을 막기 어렵다는 지적 속 국회도 비급여항목 관리법 제정과 초과"
   },
   {
+   "title": "난소암 1차 유지요법 선택 기준 '장기 생존'…'린파자' 급여화 주목",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFS1V5cXp6emdyR3VnbzRYNlhJLVBzRUIzNDJaajJLa18tbE9nWFZaSmhHR0lseTVadkl5UHBkTFo2Q0JCaFFIWTdJallFWmVHOThZTWFSZE1FUlBrWDRGU0t4TnZRXzBHd1FB?oc=5",
+   "press": "메디파나뉴스",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "chiryo",
+    "jeongchaek"
+   ],
+   "score": 4,
+   "tier": 3,
+   "publishedAt": "2026-12-24T02:50:00.000Z",
+   "firstSeenAt": "2026-12-26T06:50:12.834Z",
+   "link": "https://www.medipana.com/news/articleView.html?idxno=424930",
+   "image": "https://cdn.medipana.com/news/photo/202612/424930_333586_5618.png",
+   "desc": "\"난소암은 초기 항암치료에 반응한 이후 어떤 유지요법을 선택하느냐가 중요하다. 특히 BRCA 변이가 없는 HRD 양성인 환자에서도 치료 혜택을 기대할 수 있는 만큼, 검사 결과와 초기 치료 반응 등을 함께 확인해야 한다.\" 이상훈 울산대학교병원 산부인과 교수는 메디파나뉴스와의 서면질의에"
+  },
+  {
    "title": "‘임핀지’ 제한 병기 소세포폐암 급여 확대 첫 관문 통과 … ‘플루빅토’ 신규 등재 불발",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9PbDhjLVE3MkJiRS1PNzA5Rmp6VTQ1UW81UVZaZ3RwZTRqbDc4MTB0NHNXVnRScnNJajJrRzhRS3RrS0RubUNQNTYzM3NKS2IwM0pLQVFR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ldnhjVzNIWjhoMkNFUzBRS3BxN1YyUGlkSWdLTFFUQWdWd3BzTVBQVWxOOU1GLU1CWjBqUUZBd2NFUnhZbWhzekc4WFdvSzFHNFRtSnk2VzQzUQ?oc=5",
    "press": "헬스오",
    "summary": "",
    "others": 1,
@@ -148,27 +217,10 @@
    "score": 4,
    "tier": 3,
    "publishedAt": "2026-12-23T12:06:59.000Z",
-   "firstSeenAt": "2026-12-24T01:50:51.903Z",
-   "link": "https://healtho.co.kr/m/view.php?idx=152154",
+   "firstSeenAt": "2026-12-26T06:50:12.834Z",
+   "link": "https://healtho.co.kr/news/view.php?idx=152154",
    "image": "http://healtho.co.kr/data/cheditor4/2612/fe2f6e9a0818ae88fa92889ffb7b743c62bbc5f4.jpg",
-   "desc": "한국아스트라제네카의 면역관문억제제 ‘임핀지’가 제한 병기 소세포폐암 치료제로 건강보험 급여 확대의 첫 관문을 통과했다. 반면 한국노바티스의 방사성리간드 치료제 ‘플루빅토’는 전이성 거세저항성 전립선암 치료제로 신규 급여 등재에 실패했다.한국얀센의 다발골수종 치료제‘다잘렉스 피하주사’도 "
-  },
-  {
-   "title": "내년 실손보험료 평균 9.2%↑…1~4세대 모두 오른다",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZlZIaFozUlFsUDA1d1lHN3V2N1lXczN6Qy16UlotcTRwUk1RckJJblVqLVZ4V2QyY3JJbmFkbEFmQ0RDWVRqX01TTWVUMGstUXNJNkhJdGFEMzFYSjNJNVlVTmwwRzlQdThZN2hONEnSAXRBVV95cUxOSDFFTFNnUmx5d3ZfR0lTODBJRTBzZWdNNUdXa0dzdGpfWmF4WHhrUmpZQXBRb1lyc1FneVlWMHZMbm51ZGZtV2w5MnpvSF8tTHIyQTE1NWFraUNNSTZuRTJSb0tnNDBnZTZpUHl1NVRQSU9FMA?oc=5",
-   "press": "주간한국",
-   "summary": "",
-   "others": 16,
-   "topics": [
-    "silson"
-   ],
-   "score": 4,
-   "tier": 3,
-   "publishedAt": "2026-12-23T11:24:44.000Z",
-   "firstSeenAt": "2026-12-24T01:50:51.903Z",
-   "link": "https://weekly.hankooki.com/news/articleView.html?idxno=7200402",
-   "image": "https://cdn.weekly.hankooki.com/news/thumbnail/202612/7200402_260468_2341_v150.jpg",
-   "desc": "[주간한국 강민혜 기자] 내년 실손의료보험(이하 실손보험) 보험료가 평균 9.2% 오른다. 1세대 실손보험은 평균 8%대, 2~4세대는 평균 9%대의 보험료 인상이 예정돼 있다. 개인별 실제 인상률은 상품의 갱신주기와 가입자 연령 등에 따라 달라진다.생명보험협회와 손해보험협회는 23일 "
+   "desc": "한국아스트라제네카의 면역관문억제제 ‘임핀지’가 제한 병기 소세포폐암 치료제로 건강보험 급여 확대의 첫 관문을 통과했다. 반면 한국노바티스의 방사성리간드 치료제 ‘플루빅토’는 전이성 거세저항성 전립선암 치료제로 신규 급여 등재에 실패했다. 한국얀센의 다발골수종 치료제 ‘다잘렉스 피하주사’"
   },
   {
    "title": "표적항암약물치료비 특약 조건 지급 기준과 면책 사유 총정리",
@@ -188,33 +240,16 @@
    "desc": ""
   },
   {
-   "title": "실손보험료 1·2세대 부담 커진다(종합)",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4za1NPeWJTSnVNTjZjMnlmUTBEVjdqbmFyTmdGRFJiaHZwMmtIaWQ4S0dmTzR2VllGZk5Qd0RrTmpmUU9UaFloQ1pnYktMNkp1U3dkQTdCVnYyMWxza19odXhKYVc0cjZO?oc=5",
-   "press": "보험매일",
-   "summary": "",
-   "others": 13,
-   "topics": [
-    "silson"
-   ],
-   "score": 4,
-   "tier": 2,
-   "publishedAt": "2026-12-23T07:45:28.000Z",
-   "firstSeenAt": "2026-12-26T01:42:56.534Z",
-   "link": "https://www.fins.co.kr/news/articleView.html?idxno=111096",
-   "image": "https://cdn.fins.co.kr/news/thumbnail/202612/111096_27503_4113_v150.jpg",
-   "desc": "내년 실손의료보험 보험료 인상의 무게중심이 3·4세대에서 1·2세대로 이동한다.올해 두 자릿수 인상률을 기록했던 3·4세대 실손보험은 내년 인상폭이 크게 축소되는 반면 상대적으로 인상폭이 작았던 1·2세대 실손보험은 보험료 상승세가 가팔라진다.특히 전체 실손보험 계약의 절반 이상을 차지"
-  },
-  {
    "title": "내년 1월 보험료 인상, 담보별 차등 커진다…치료비·간병·수술비 요율 인상 폭 클 듯",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HSjB6cmg3aVBiSHdHVWJ1MVhDZ2V5TElmVGZkQVRWVDVHVWdtV2lGZUR5bFV1dy1INkxnM25UUzdYb3BDaXlmUlh4cjJGWDNscEVpa0RXQmE3bUY3YXVsWG9TWnh3el9zcXhMNmVuaw?oc=5",
    "press": "보험저널",
    "summary": "",
-   "others": 7,
+   "others": 6,
    "topics": [
     "ganbyeong",
     "susul"
    ],
-   "score": 4,
+   "score": 2,
    "tier": 2,
    "publishedAt": "2026-12-23T05:30:31.000Z",
    "firstSeenAt": "2026-12-23T06:41:17.268Z",
@@ -223,25 +258,8 @@
    "desc": "내년 1월 보험료 인상은 담보별로 차등화될 전망이다. 삼성화재·DB손해보험과 흥국생명·삼성생명 등은 비급여 통합치료비와 암·뇌·심 주요치료비, 간병일당·수술비 등 일부 담보의 보험료 인상을 앞두고 있다. 인상 대상은 제한적이지만, 위험률을 다시 산출하는 과정에서 일부 특약의 인상 폭은"
   },
   {
-   "title": "10년간 네 차례 바뀐 생명보험 표준약관…청약철회 기간은 어떻게 달라졌나?",
-   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUdFZ4QTEzWUpQMzFDV0ozMkZaeElFWXB6ajdOOHUyTGk4WTE0TlpwWUtJbXFJSDhEeHhDdnF2S2wtc1k2RnZnVXJsaE9JX1N6eXlIbGxhUWFKdw?oc=5",
-   "press": "로톡뉴스",
-   "summary": "",
-   "others": 1,
-   "topics": [
-    "jeongchaek"
-   ],
-   "score": 4,
-   "tier": 3,
-   "publishedAt": "2026-12-23T04:08:00.000Z",
-   "firstSeenAt": "2026-12-23T14:28:21.342Z",
-   "link": "https://lawtalknews.co.kr/article/R3CJBLAKTA0F",
-   "image": "https://d2ilb6aov9ebgm.cloudfront.net/1797997560274345.png",
-   "desc": "생명보험 표준약관은 10년간 네 차례 개정됐다. 용어 정비, 청약철회 기간 확대, 보험금 지급 내용의 앞 배치 등 개정별 변화를 정리한다."
-  },
-  {
    "title": "고칠수록 망가지는 실손…4세대 인상 폭탄에 5세대 전환도 '빨간불'",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zMGl0RVVNbE9ZcjBnRVVqRk9icVljblRIdGJyeF9WOFBYd3Z4ZGxueHREZ3BkSkR6MmhoalNpeUI3cHNEUXdUTjRnRlBsc3FP?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0VU5MOXVHRDllTlBNWExZdVVjVXNncnVPYWlVb2tjUHY5Q0RZQVJid2pobl83M0hUZzJvNXBDRjYyNkxKXzgwTS05VmR4TGNQcFpCTWFxZDdvcDlSTTR5UC1R?oc=5",
    "press": "톱데일리",
    "summary": "",
    "others": 3,
@@ -251,8 +269,8 @@
    "score": 6,
    "tier": 3,
    "publishedAt": "2026-12-22T07:27:00.000Z",
-   "firstSeenAt": "2026-12-25T16:55:15.361Z",
-   "link": "https://www.topdaily.kr/articles/113571",
+   "firstSeenAt": "2026-12-26T06:50:12.834Z",
+   "link": "https://www.topdaily.kr/articles/113571?ref_sec=a_hl",
    "image": "https://assets.repress.co.kr/photos/d18ba3b7c6aa4e326a2658c5f8cb357e/thumb.png",
    "desc": "3·4세대 손해율 구버전 추월…5년간 누적 적자 10조원 돌파 내년 평균 8~9% 인상 유력…5세대 자발적 전환 7.16% 그쳐 우량 가입자만 이탈 시 ‘역선택’ 심화…제도 개편 악순환 우려"
   },
@@ -308,23 +326,6 @@
    "desc": "[CBC뉴스] 금융감독원이 22일 실손보험료 절감제도 안내사항을 내놨다. 2013년 3월 이전에 가입한 1·2세대 실손보험 계약자가 내년 5월 22일까지 5세대 전환할인을 신청하면 3년간 보험료의 50%를 깎아 준다. 6개 대형 손해보험사 예시(60대 여성)에서 1세대 가입자는 월 17"
   },
   {
-   "title": "\"5% 아니면 100%\" 항암제 급여 이분법 깨질까… 전이성 유방암 '선별급여' 급물살",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWwzbDI0cnlIMmo5Q3QteUV4UkdrYmtmdmt3cGx0STRfSXlYR19HbFVORVFEVG5DYWJBN0Z2NTVSOTg4ZnNTVm9VV0FkMXdpVHVGSUhGLUV1WWJvMjByMVZqck1FMzE4MGROMC1INVVFelNHUnhuVGtHZ01rNUlORXZfQndURHZtaVlwU2FsZkY1SmNtczZTcXFrcw?oc=5",
-   "press": "약업닷컴",
-   "summary": "",
-   "others": 1,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 2,
-   "tier": 3,
-   "publishedAt": "2026-12-22T03:12:00.000Z",
-   "firstSeenAt": "2026-12-26T01:42:56.534Z",
-   "link": "http://m.yakup.com/news/index.html?mode=view&pmode=&cat=all&cat2=&cat3=&nid=336973&num_start=64",
-   "image": "",
-   "desc": ""
-  },
-  {
    "title": "실손보험료 연 186만원 아낀다…5세대 전환·할인특약 활용법",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMlQxNm11MHpqVFEya3FsT2hDVzVEVFBycU9LUUM0bVpmeExBektQMDBVaUwxSTJFaDBJeWpvRUNPUWtiWDY3ZWY0SktZY3pNN3ctb2ZCOVByb3AyTDN2Vjg5aXVnb195ODNUcXEwcnR5cGJBYXhGNWJjWlNJa19NVw?oc=5",
    "press": "이데일리",
@@ -346,7 +347,7 @@
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PNndiLXJHekpXeU41SGRkcTI2OWFKODZMeXBkckFHYnBNcjJoTzdXakRDRFhxMzFDSmYtaUlNcGF3ZzhrNmoyRXYxTWFEeFFEZ2gyS0gzTEl0NEw1ZDZzRktHSzhaRndPcXVYU1JIMzDSAXRBVV95cUxOeS1kM1l0TElxUWtoNXo2NWt4aGZtU2k1UGNMUW1lTG5Qa25Xc1NQci1mVm9EOEphT0N5eDJfX0ZWN0U0eF9QTlBJbGoyaXFET0FoZ29WcFVxRzhzTUVTaUsxTld5dGdFSnY3YnVKVURiUDZpNw?oc=5",
    "press": "연합인포맥스",
    "summary": "",
-   "others": 6,
+   "others": 5,
    "topics": [
     "silson"
    ],
@@ -409,6 +410,24 @@
    "link": "https://www.insweek.co.kr/news/articleView.html?idxno=73465",
    "image": "https://cdn.insweek.co.kr/news/photo/202612/73465_35781_5851.png",
    "desc": "[보험신보 이재호 기자] 손해보험업계가 건강보험심사평가원의 자동차보험 경상환자 입원치료 심사 강화 움직임에 주목하고 있다.8주룰 시행으로 장기치료가 어려워짐에 따"
+  },
+  {
+   "title": "암협회·유한재단, 무형유산 전승자 암 환자 치료비·간병비 지원",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RYVJvWS16ektJSVFzbEVGc2p6Mk1UUmRLNW5LbG9WWmc5ajNNYU5YbkdmeXRTWlhZVU9PQmphcGVUSk9Z?oc=5",
+   "press": "후생신보",
+   "summary": "",
+   "others": 1,
+   "topics": [
+    "ganbyeong",
+    "chiryo"
+   ],
+   "score": 4,
+   "tier": 3,
+   "publishedAt": "2026-12-17T23:51:00.000Z",
+   "firstSeenAt": "2026-12-26T06:50:12.834Z",
+   "link": "http://www.whosaeng.com/176316",
+   "image": "https://www.whosaeng.com/data/whosaeng_com/mainimages/202612/202612185536826.jpg",
+   "desc": "【후생신보】 암협회와 유한재단이 무형유산 전승자의 암 치료비와 간병비 지원에 나선다. 대한암협회(회장 이민혁)는 국가유산청(청장 허민)과"
   },
   {
    "title": "요양병원 간병비 급여 실효성 논란...\"절반이상은 참여 불가\"",
@@ -518,7 +537,7 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBZNWJBS3gtVDRZWm82OThWS0JldEJNTmpzSVBCYjZCMG42YzVZMnE2SUlIUXdNMkw4ajRuQmtSSmZJTzI5MHdxOUk2VzdOV3hsMzRpMzdscVBkYUo1SG5pelllajZrSURGZUw1REpheUIxQQ?oc=5",
    "press": "의협신문",
    "summary": "",
-   "others": 11,
+   "others": 10,
    "topics": [
     "ganbyeong",
     "jeongchaek"
@@ -641,7 +660,7 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tVnNSVmZrZmpKTWNnbjQ0NHhXNDdXR3YtMmpqMU54VlIxS09FVG1Jc05CZl9NN3RUUlhMc2FtMl9FNVU0VkZGNE1ENUdHanREZElwYy15Y3l1cFEzUEJlYzMtWGttRUQxaVE?oc=5",
    "press": "뉴스앤넷",
    "summary": "",
-   "others": 12,
+   "others": 13,
    "topics": [
     "silson"
    ],
@@ -825,23 +844,6 @@
    "link": "https://www.newsthevoice.com/news/articleView.html?idxno=48205",
    "image": "http://www.newsthevoice.com/news/thumbnail/202611/48205_67523_1952_v150.jpg",
    "desc": "암 환자의 치료와 삶의 질 향상을 위한 종양내과 의사들의 노력이 주목된다. 신약 치료제 건강보험 급여 지연에 따른 암 환자들의 불안감과 경제적 부담을 개선해야 한다는 지적이다.대한종양내과학회는 25일 오후 서울성모병원 성의교정에서 '암 치료, 이제 치료와 삶을 함께 말할 때'를 주제로 "
-  },
-  {
-   "title": "보험기간 중 암으로 진단확정 되었으나 계약전 알릴의무 위반으로 보험계약이 해지된 이후 표적항암치료를 받았으나 표적항암치료보험금을 지급받은 사례",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0T1JsT1dNclQ0emhhbTF5YUllVVp2N0lIbXg5TlpoYklXN3hxazBNaVRqdDlfcjZmUGhYOGNVRDZnM2JncERQU3MzNy1uMDBBcEtVY1VucWUySDBENTZJNDB1c0VnRFU5?oc=5",
-   "press": "이즈보험",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 4,
-   "tier": 3,
-   "publishedAt": "2026-11-26T08:00:00.000Z",
-   "firstSeenAt": "2026-12-24T06:52:03.383Z",
-   "link": "https://dazabi.com/insurance_magazine/article.php?id=6532",
-   "image": "https://dazabi.com/img/isinsu_meta.png",
-   "desc": "보험기간 중 암 진단이 확정된 신청인이 계약 해지 뒤 같은 암을 치료하기 위해 표적항암치료를 받았습니다. 금감원 분쟁조정 실무담당자는 해당 약관에서 진단과 후속 치료가 하나의 보험사고에 해당한다고 판단했고, 보험사는 이 의견을 받아들여 지급했습니다."
   }
  ]
 }
