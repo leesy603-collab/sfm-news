@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T14:04:46.697Z",
+ "updatedAt": "2026-12-28T01:39:10.148Z",
  "naver": false,
  "topics": [
   {
@@ -12,7 +12,7 @@
    "id": "susul",
    "label": "수술비",
    "kind": "담보",
-   "count": 8
+   "count": 9
   },
   {
    "id": "chiryo",
@@ -24,7 +24,7 @@
    "id": "silson",
    "label": "실손",
    "kind": "담보",
-   "count": 10
+   "count": 11
   },
   {
    "id": "jeongchaek",
@@ -34,6 +34,91 @@
   }
  ],
  "items": [
+  {
+   "title": "간병보험 365일 보장 경쟁…요양병원 담보는 온도차",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBpYk5DMnJFYm16bk9pU2JWU0cyU3V2MXNhR004NjF1SGtFaGl3dHRwU290UUo4a2JqN1Jub0NFZXBCVGpiY0ZpUmdGMFBlUktNaExUanNmUXRLQXNwX2lRaU1RdDNSR0tGRU1xeWttcko?oc=5",
+   "press": "신아일보",
+   "summary": "",
+   "others": 1,
+   "topics": [
+    "ganbyeong"
+   ],
+   "score": 12,
+   "tier": 3,
+   "publishedAt": "2026-12-28T00:51:59.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z",
+   "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099712",
+   "image": "https://cdn.shinailbo.co.kr/news/photo/202612/5099712_2096683_4616.png",
+   "desc": "간병보험의 보장기간이 최장 365일까지 늘어난 가운데 보험사별 보장 범위와 지급 조건은 엇갈리고 있다. 요양병원 간병비에 대한 공적 보장 확대를 앞두고 민영보험의"
+  },
+  {
+   "title": "[돈슐랭 가이드] 부모님 간병비부터 은퇴 후 생활비까지…'돈슐랭', 노후 자산관리 전략 집중 조명",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PTzVoc0JrWU5SVFRzN0hDM05yS2Etdl9aRHNBSG9heVlJNnQyUGFHbmJJV1I5b3ZpN2J4anJEV3Bsemk5eEpFOFY5VGRDbjFHLUxUTEFtQThMbEEyam1B?oc=5",
+   "press": "MTN 머니투데이방송",
+   "summary": "",
+   "others": 1,
+   "topics": [
+    "ganbyeong"
+   ],
+   "score": 12,
+   "tier": 1,
+   "publishedAt": "2026-12-27T21:26:39.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z",
+   "link": "https://news.mtn.co.kr/article/2026122610222352472",
+   "image": "https://assets.mtn.co.kr/mtn/2026/12/NqKbBTfDsGy4G8k0/image/20261227_232341//202612272322WYkJKVQA_04.jpg",
+   "desc": "초고령사회 진입으로 부모님 간병비와 은퇴 이후 생활비에 대한 부담이 커지고 있다. 특히 간병이 장기화되면 가족 전체의 경제적 부담으로 이어질 수 있고, 은퇴 후에는 근로소득이 줄어드는 만큼 안정적인 노후자금 관리가 중요해지고 있다. '돈슐랭 가이드' 이번 방송에서는 2…"
+  },
+  {
+   "title": "실손 반값 보험료에 5세대로 갈아타기 늘어",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBJbUJlYU9lV1p2QUwxTVg5VXVmMDMwZXRvcjhlLUdteS1ra05VcFl5elZNTnZ0dHZnb3oxMHBlWWF6X29hU0Y1TUpLWm1mNGFiTHpNa0FqYTU2WlhFR1piY1lzUnFxbXFZUk5CdEpqOGJLYkkyZkHSAWZBVV95cUxOZVlCd21TQVFGR0FYckZqMWVrdWtDY2FLT1ZJZzA2ZlE0bGdQQUNLV1J3endWUVpHZ2VTeTBNTERLZk82YklHWjk3QWRpejRBTEppRExBdEFMNk5KeXI3ZHhWanM0YlE?oc=5",
+   "press": "동아일보",
+   "summary": "",
+   "others": 2,
+   "topics": [
+    "silson"
+   ],
+   "score": 12,
+   "tier": 1,
+   "publishedAt": "2026-12-27T15:30:00.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z",
+   "link": "https://www.donga.com/news/Economy/article/all/20261227/135272742/2",
+   "image": "https://dimg.donga.com/wps/NEWS/IMAGE/2026/11/19/135057891.1.jpg",
+   "desc": "1·2세대 실손보험 가입자가 5세대로 갈아타면 3년간 보험료를 절반으로 깎아주는 할인제도가 시행되면서 계약 전환이 늘고 있다. 27일 손해보험 업계에 따르면 지난달 삼성화재, 현대해상 등 9개 손해보험사에서 1세대 실손보험 가입자가 5세대로 계약을 전환한 건수는 34…"
+  },
+  {
+   "title": "[올해의 금융권 주요 뉴스 ⑤] 5세대 실손보험 출범으로 소비자 선택권 변화",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZWlA2NEttTktzLUZEV2dQa0NsaWk2VGRyYUJZQ1JXTG5TRmJmLUtyTG1TY2ZnaHpPYk85aEVkZ3FXblVkSjlzTEJ2eFFTLWM5OUlqM1pPdHBDRzhpMkJGZmJseE9pUkl0RG5R0gFvQVVfeXFMUGhCc2I3UVFpTDhzTFVKV2pYbV9fWTk4WGhSWl9KMWRHY09yMnFmTHNlTEhZaTNENVBhY05NR2J3ZXhNZjBYUUpId1dkQWlWV2JERFljak54by1kYWg0YkNRbVFETTJTVnJxYVp2ejB3?oc=5",
+   "press": "한국보험신문",
+   "summary": "",
+   "others": 3,
+   "topics": [
+    "silson"
+   ],
+   "score": 12,
+   "tier": 2,
+   "publishedAt": "2026-12-27T15:00:00.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z",
+   "link": "https://www.insnews.co.kr/news/articleView.html?idxno=94583",
+   "image": "https://cdn.insnews.co.kr/news/photo/202612/94583_60079_116.jpg",
+   "desc": "한국보험신문 선정 올해의 금융권 뉴스2026년 금융권은 급변하는 대내외 경제환경과 불확실성 속에서 다양한 위험과 새로운 도전에 직면했다. 금융시장 변동성과 지정학"
+  },
+  {
+   "title": "실손보험 개편... 미청구금 조회 도입·5세대 전환 50% 할인",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE8xYmdYRUREUmNRVk5PQU1xUGFCYjlqUG42TXJ4WlgwdURfVnF1WkRsWV8yQzhrWXR0bmkxYnRsZGZ6eFZrQjVDeHRvTXFfaElvY3FVaHRmNjBBSFpwWnhNemZaSE1zN2tFZFlv0gFvQVVfeXFMTmxzZ1FOVl8wUWtWelM5SEpOdEpsZ1hWYnpvOFMwaE5oaXU5bnR1NVdMMHVIalBJQ3REU1JYbUI2RU1PZ3VIWURKb29aLWNkNkdITmZUa2ZueXZBaDktcnE5R1U2N0RWMGFXRlRfcE5R?oc=5",
+   "press": "한스경제",
+   "summary": "",
+   "others": 19,
+   "topics": [
+    "silson"
+   ],
+   "score": 14,
+   "tier": 3,
+   "publishedAt": "2026-12-27T14:46:42.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z",
+   "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898592",
+   "image": "https://cdn.hansbiz.co.kr/news/thumbnail/202612/898592_926286_3537_v150.jpg",
+   "desc": "| 서울=한스경제 김근현 기자 | 금융당국이 오는 2027년부터 실손의료보험 제도를 개편한다고 27일 밝혔다. 금융위원회는 내년 1분기 '실손24' 앱에 미청구 보험금 찾기 기능을 도입한다.금융 마이데이터 조회에 동의하면 카드 결제정보와 한국신용정보원 보험금 청구·지급정보를 대조해 최근"
+  },
   {
    "title": "치료비보다 두려운 간병…국민이 바라본 20년 후 의료",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DU1FxNG9QWml0ZTljOXpIeUdjemczOWhvUVNqai1tZXc1Q1JwNVBVZDBhOHZDT09sa1pyX3dCNjctajBHbVFRRHF2S1NTd3hySE9KZk1wclM2aDhpVkR4U0JkWl9vN1k0?oc=5",
@@ -52,21 +137,72 @@
    "desc": "국민들이 미래 의료와 관련해 가장 우려하는 문제는 간병으로 인해 일과 일상생활을 잃는 것으로 나타났다.치료비 부담뿐만 아니라 가족을 돌보는 과정에서 발생하는 소득 감소와 돌봄 공백이 고령사회의 주요 위험으로 부상하고 있는 것이다.정부가 요양병원 간병비 급여화와 지역사회 통합돌봄, 비급여"
   },
   {
-   "title": "‘3년간 보험료 반값’에…5세대 실손 갈아탄 1·2세대 가입자 한 달 새 23% 늘어",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPRjJKRUt3aU1mNG0wRml6cDVuOWZzQ0N3c2ljZ2RhSE9aWTZFNENYLUl6NVZreGRvdjVrWFFOVlRzcllqYlI1RVFfODc2VmlDZTZxV3VzMktoR1NTeVZ4bXdIaHBuSkdlRzNqbGNKNHBKRUpNV0VSZ05pMHdVeWxmQUNrMUk4cWJ6WGlFa25B?oc=5",
-   "press": "조선일보",
+   "title": "1세대 실손 가입자 전환 42.9% 급증…보험료 50% 할인 효과",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBDZExLeDUwZ0JGaXRkVXdQN2VXN2tHVU5tMmc0aEtZWVdWeHEwMmN1akloU2poWEhURU83VVU1bUJpSWRPZUhLQWI5MA?oc=5",
+   "press": "재경일보",
    "summary": "",
-   "others": 19,
+   "others": 0,
    "topics": [
     "silson"
    ],
    "score": 12,
+   "tier": 3,
+   "publishedAt": "2026-12-27T02:42:00.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z",
+   "link": "https://news.jkn.co.kr/post/1199904",
+   "image": "",
+   "desc": ""
+  },
+  {
+   "title": "5세대 실손 전환 16.4% 늘었지만…할인제도 가입 하루 300명대",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zX2xUWS1WT1dqLWZtZnY1UXVUc3lkUHFiaHZnVnkzaTR1RFlONmN3dzI1X29HNEFHSnFnbzF0dk1oM2ZPU1lpRFJvYjBUOHdSX2laVFU2Vm9DRUlvODVOQU9SV2E?oc=5",
+   "press": "서울경제TV",
+   "summary": "",
+   "others": 5,
+   "topics": [
+    "silson"
+   ],
+   "score": 11,
    "tier": 1,
-   "publishedAt": "2026-12-27T00:31:54.000Z",
-   "firstSeenAt": "2026-12-27T14:04:46.697Z",
-   "link": "https://www.chosun.com/economy/economy_general/2026/12/27/WHAQM4F7RZDXDIS2KQRWBX2NZA/",
-   "image": "https://www.chosun.com/resizer/v2/7UFNPXG3PVOXXMA6ZLMQAFP3OU.jpg?auth=62ae1803661a4e6b29b8058301e9abbb3f4f5cadcab02c4914126b8da79e2139&width=1200&height=630&smart=true",
-   "desc": "5세대 실손보험 전환 시 3년간 보험료를 50% 할인하는 제도가 시행되면서 1·2세대 가입자의 전환 사례가 전월 대비 23.1% 증가함. 다만 비급여 진료 보장 축소 및 할인 기간 종료 후의 보험료 상승 가능성 등은 가입자가 유의해야 할 사항으로 지적됨."
+   "publishedAt": "2026-12-27T01:22:47.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z",
+   "link": "https://www.sentv.co.kr/article/view/sentv202612270013",
+   "image": "https://www.sentv.co.kr/data/sentv/image/news/2019/04/29/1556521187.png",
+   "desc": "초기 실손의료보험 가입자가 5세대 상품으로 갈아타면 3년간 보험료를 절반으로 깎아주는 제도가 시행되면서 지난달 실손보험 전환 건수가 16% 이상 늘"
+  },
+  {
+   "title": "초기 실손 5세대 전환 반등했지만…가입자 선택 여전히 '신중'",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1KNDRHUmdobWMxNU4tQ29OaldQaWF6cHBmOEJUX0J4UTRHaGg5MFQwUmY0MjNvNXhoNXUwQnQzaUJZSHo5VTBaVHRGWjAybm9jb3hsb0NPQTc3RUNoZFNqWNIBeEFVX3lxTE55X2dlTlBlOFJDbFJ4VXdDWk5UaTVMcm04RWhNYmJmLTZZMU5BY0NnMUlTbVA0aWY1Ry01RFVwUVpxNFBpZVlKeUhxcU54aXdsMGlqd1hBQ2JPRlFGRlo0MXRfV21pS2tGZWYtczNNaGdxdEpOVEIzdw?oc=5",
+   "press": "뉴시스",
+   "summary": "",
+   "others": 1,
+   "topics": [
+    "silson"
+   ],
+   "score": 11,
+   "tier": 1,
+   "publishedAt": "2026-12-27T01:01:23.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z",
+   "link": "https://www.newsis.com/view/NISX20261227_0003924600",
+   "image": "https://img1.newsis.com/2025/02/17/NISI20250217_0001772025_web.jpg",
+   "desc": "[서울=뉴시스]권안나 기자 = 초기 실손의료보험의 세대 전환 시 3년간 보험료를 50% 할인해주는 제도가 시행된 가운데, 5세대 상품으로의 전환 비중이 지난달 반등한 것으로 나타났다. 다만 할인제도 가입 규모가 아직 하루 300명대 수준에 머물고 있어 본격적인 전환 확산으로 이어질지는 "
+  },
+  {
+   "title": "’3년간 보험료 반값’에 5세대 실손 전환 증가…당국 기대엔 못 미쳐",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mNEZyeXBGZV9VWUJOV0N0NnJfTWF2Y1VyV3B6ZEhQSFk3eFBiMnF4MENUWmVZNDRXQ2wySU1ZSG1EV0gxdWRLcUViY1RXSjZTZ0pDQW1vbnE3d2NadHZtOVhxUDJHY3c?oc=5",
+   "press": "연합뉴스TV",
+   "summary": "",
+   "others": 35,
+   "topics": [
+    "silson"
+   ],
+   "score": 11,
+   "tier": 1,
+   "publishedAt": "2026-12-27T00:24:00.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z",
+   "link": "https://www.yonhapnewstv.co.kr/news/AKR20261227092411uD5",
+   "image": "https://media.yonhapnewstv.co.kr/article/AKR/20261227/AKR20261227092411uD5_01_i.jpg",
+   "desc": "5세대 실손의료보험으로 갈아타면 3년간 보험료를 절반으로 깎아주는 제도가 시행되면서 1·2세대 실손보험 가입자들의 계약 전환이 증가세로 돌아섰습니다. 다만 가입 실적이 금융당국의 기대에 미치지 못하면서 내년부터 맞춤형 홍보가 강화될 전망입니다. 오늘(27일) 국내 손해"
   },
   {
    "title": "오늘의뉴스 - 5세대 실손보험료 50% 할인에서 연말정산 공제 확대까지",
@@ -77,13 +213,30 @@
    "topics": [
     "silson"
    ],
-   "score": 12,
+   "score": 9,
    "tier": 3,
    "publishedAt": "2026-12-26T22:16:00.000Z",
    "firstSeenAt": "2026-12-27T01:00:21.476Z",
    "link": "https://www.topstarnews.net/news/articleView.html?idxno=16310865",
    "image": "https://cdn.topstarnews.net/news/photo/202612/16310865_2128610_1534_crop.jpg",
    "desc": "5세대 실손보험 전환 할인과 연말정산 공제 확대가 연말 가계경제의 관심사다. 자영업자 대출 부담과 자동차 가격 변화, 김영희 KBS 연예대상 수상 등 주요 소식을 종합했다."
+  },
+  {
+   "title": "[과제 남긴 보험사 2026③] 보험료 낮춘 5세대 실손…1·2세대 가입자 붙잡는 보장 격차",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QeFBERFV6MnM0T0p6dVJBczlzbGNsdExKdkpFZE1mRFlQUWxRblRCSnhNY0JxeF9McHdKbG5yZnpFM01PX09Db2xmaWZvZXVEc2pXUUtNZ1d1OFNoNmxPV09KMzVwXzNUek5J?oc=5",
+   "press": "뉴스저널리즘",
+   "summary": "",
+   "others": 1,
+   "topics": [
+    "silson"
+   ],
+   "score": 9,
+   "tier": 3,
+   "publishedAt": "2026-12-26T21:15:00.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z",
+   "link": "https://www.ngetnews.com/news/articleView.html?idxno=557395",
+   "image": "https://cdn.ngetnews.com/news/thumbnail/202612/557395_125040_2023_v150.jpg",
+   "desc": "올해 보험업계는 비급여 보험금 지급 부담을 줄이기 위해 3년간 보험료를 50% 추가로 할인하는 방식으로 초기 가입자의 5세대 실손보험 계약전환을 유도했다. 기존 상품과의 보장 격차는 여전하다. 가입자의 자발적인 전환에 의존해야 하는 보험사에는 기존 계약의 손해율 관리가 내년 과제로 남"
   },
   {
    "title": "[전문가 칼럼] 난소암 진단에도 CI보험금 지급 유예한 이유는?",
@@ -101,23 +254,6 @@
    "link": "https://www.tfmedia.co.kr/mobile/article.html?no=210117",
    "image": "https://www.tfmedia.co.kr/data/design/logo/default_image_share_20250318142437.jpg",
    "desc": "(조세금융신문=한규홍 손해사정사) 난소의 악성 신생물은 흔히 난소암이라 부르며, 진단서에는 C56 코드가 부여된다. 난소암을 별도로 제외하는 보험이 아니라면 일반적인 암보험의 보상 범위에 포함되는 질병이다. 그러나 질병코드가 C56으로 기재되어 있다고 해서 보험금이 지급되는 것은 아니다"
-  },
-  {
-   "title": "[실손보험 30년⑤] 다섯 세대를 지나 다시 기본으로…국민보험의 과제",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9BTUVWX19NLTdTVXZ2Y0VYbFE4bGRnVlhLdGM3aE53TmROLUd0d3lFWGtWLTRfTHdYaDZTRm5ZUk1iZlV5V2NDSFU5dmJzYmpCRmlmbmZPTTdnT3NGWHZrTGtlODJqSG5YcXow0gFvQVVfeXFMUDc4a2FLUldCWnJ4X3VkRXF0Y2J2MEJycFVWeGtaNExYZ2R5M1Y1VVpiMlMwd2FvRUFuak50dk1QX3FuQWxnRXR1RGs0YmtEZDREZ243ejFpMXlKY0FKY0RTMFQtd3VCcTZ6RjBpTHZj?oc=5",
-   "press": "투데이신문",
-   "summary": "",
-   "others": 2,
-   "topics": [
-    "silson"
-   ],
-   "score": 7,
-   "tier": 3,
-   "publishedAt": "2026-12-26T00:38:53.000Z",
-   "firstSeenAt": "2026-12-26T06:50:12.834Z",
-   "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131990",
-   "image": "https://cdn.ntoday.co.kr/news/thumbnail/202612/131990_120486_1037_v150.jpg",
-   "desc": "병원비 걱정을 덜어주기 위해 등장한 실손의료보험은 지난 30년 가까이 국민건강보험의 보장 공백을 메우며 약 4000만명이 가입한 국민보험으로 성장했다. 그러나 의료비 부담을 낮추기 위해 만들어진 보험이 역설적으로 의료비 지출을 늘리고 가입자의 보험료 부담을 키우는 요인으로도 지목되고 있"
   },
   {
    "title": "“조직검사 하면 실명한다는데”…암보험금 8000만원 거절한 보험사 [어쩌다 세상이]",
@@ -145,13 +281,42 @@
    "topics": [
     "jeongchaek"
    ],
-   "score": 4,
+   "score": 2,
    "tier": 3,
    "publishedAt": "2026-12-25T01:26:07.000Z",
    "firstSeenAt": "2026-12-25T01:44:44.476Z",
    "link": "https://www.i-boss.co.kr/ab-74668-6243",
    "image": "",
    "desc": ""
+  },
+  {
+   "title": "제5세대 실손보험 개편 환영, 발달장애 아동 치료의 급여화는 국가적 의무",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zS2YzYVlDd0pHMHBkMnNLRnl0Zy1FUGh1eDRaakRQamFLRkJTTWlqTGdsaWVXS183UkNzQUJreU51OGxJdm9NbXVRZTFTTmFzT05aV1pUVTlPc2tmbWVNbFZkd3hMUjB4aExfTzZ30gFyQVVfeXFMUDNZQ18zUUQxVnBQYTUtc2NoMmtHaXpNbkw4OTZ5NEFVRjdQSl9BSXZSVUlGcUg2SEdialZjNTYtSVBnOWp5OG4yRnRpYnJzQnVuejNkV2tJR21FLWhCajhfNWxkMHpLeWZnUjl2N3dCc0t3?oc=5",
+   "press": "에이블뉴스",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "silson",
+    "jeongchaek"
+   ],
+   "score": 4,
+   "tier": 3,
+   "publishedAt": "2026-12-24T08:44:00.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z"
+  },
+  {
+   "title": "[5세대 실손, 반년 성적표①]신규 가입은 늘었지만…구세대 전환은 '제자리'",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WMGJHN3FqN0hKa2o1SDN4MEw4NlFIVnpXeUR1ZEhrQUpRZHhfWkpENkVTTXRXRnJaRUhpMkZYdzB2N3dLZHpQOXlmSXhQQnMtR3pHYW05Rm4?oc=5",
+   "press": "뉴스투데이",
+   "summary": "",
+   "others": 1,
+   "topics": [
+    "silson"
+   ],
+   "score": 6,
+   "tier": 3,
+   "publishedAt": "2026-12-24T08:00:00.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z"
   },
   {
    "title": "수술용 블레이드 카트리지 시장 전망: 수술 건수 증가로 2035년까지 수요 확대 - 뉴스 및 통계",
@@ -257,11 +422,25 @@
    "desc": ""
   },
   {
+   "title": "\"5% 아니면 100%\" 항암제 급여 이분법 깨질까… 전이성 유방암 '선별급여' 급물살",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBpSi0zUFVOQ2ZlSHp1Z2VhVFJPaXBpYVBWNmh1bU9TYmVUdlUyMmc4bzZtVnhiUnJVaUdOSFN5U1lVbVRfaG5mOUU4RzFlMndJYkhQUnBUMTBKOC10b1oyNi1nck1qUEk2VldBRERWUQ?oc=5",
+   "press": "약업닷컴",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "chiryo"
+   ],
+   "score": 2,
+   "tier": 3,
+   "publishedAt": "2026-12-23T08:00:00.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z"
+  },
+  {
    "title": "내년 1월 보험료 인상, 담보별 차등 커진다…치료비·간병·수술비 요율 인상 폭 클 듯",
    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1HSjB6cmg3aVBiSHdHVWJ1MVhDZ2V5TElmVGZkQVRWVDVHVWdtV2lGZUR5bFV1dy1INkxnM25UUzdYb3BDaXlmUlh4cjJGWDNscEVpa0RXQmE3bUY3YXVsWG9TWnh3el9zcXhMNmVuaw?oc=5",
    "press": "보험저널",
    "summary": "",
-   "others": 5,
+   "others": 4,
    "topics": [
     "ganbyeong",
     "susul"
@@ -273,142 +452,6 @@
    "link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34646",
    "image": "https://cdn.insjournal.co.kr/news/thumbnail/202612/34646_37515_2857_v150.jpg",
    "desc": "내년 1월 보험료 인상은 담보별로 차등화될 전망이다. 삼성화재·DB손해보험과 흥국생명·삼성생명 등은 비급여 통합치료비와 암·뇌·심 주요치료비, 간병일당·수술비 등 일부 담보의 보험료 인상을 앞두고 있다. 인상 대상은 제한적이지만, 위험률을 다시 산출하는 과정에서 일부 특약의 인상 폭은"
-  },
-  {
-   "title": "고칠수록 망가지는 실손…4세대 인상 폭탄에 5세대 전환도 '빨간불'",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zMGl0RVVNbE9ZcjBnRVVqRk9icVljblRIdGJyeF9WOFBYd3Z4ZGxueHREZ3BkSkR6MmhoalNpeUI3cHNEUXdUTjRnRlBsc3FP?oc=5",
-   "press": "톱데일리",
-   "summary": "",
-   "others": 3,
-   "topics": [
-    "silson"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-12-22T07:27:00.000Z",
-   "firstSeenAt": "2026-12-26T13:51:06.948Z",
-   "link": "https://www.topdaily.kr/articles/113571",
-   "image": "https://assets.repress.co.kr/photos/d18ba3b7c6aa4e326a2658c5f8cb357e/thumb.png",
-   "desc": "3·4세대 손해율 구버전 추월…5년간 누적 적자 10조원 돌파 내년 평균 8~9% 인상 유력…5세대 자발적 전환 7.16% 그쳐 우량 가입자만 이탈 시 ‘역선택’ 심화…제도 개편 악순환 우려"
-  },
-  {
-   "title": "1세대 실손보험을 5세대로 전환하면 3년간 보험료 절반 할인",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBmS0hUR1lLdEY0UlpWWnVNTElxTWxRVlYxYUMyZUs1VkxsLXFGNTBkWUNOSl9nOUVkVFpHdFloTnB6Q19OM1VJYnQwSTF5cVZ5dUJFSXJXdktlT2kyV19UNFhxaV8yN29TV3FlUDBR0gFyQVVfeXFMUElFcUxtWnRfYWlGLXkzVm03YzVGVkFNTko5a1lCdXJ6aG8yU212ZklQMEd4MFhuOFh6NmIzYjlhVzJHdmU4cjJsbUZWMGdaVi05WF9HcHJ2OGlUWU1OYks4NndmS19MYlRsa2JXeXBtaHJR?oc=5",
-   "press": "딜라이트닷넷",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "silson"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-12-22T06:36:40.000Z",
-   "firstSeenAt": "2026-12-27T06:41:53.139Z",
-   "link": "https://www.delighti.co.kr/news/articleView.html?idxno=127235",
-   "image": "https://cdn.delighti.co.kr/news/thumbnail/202612/127235_106868_2616_v150.jpg",
-   "desc": "[딜라이트닷넷=이남석 기자] 금융감독원은 22일 실손의료보험 가입자의 보험료 부담을 줄이기 위해 5세대 실손보험 계약전환과 선택형 할인특약 등 보험료 절감 방안을 안내했다.우선 2013년 3월 이전 재가입 조건이 없는 1·2세대 실손보험에 가입한 소비자가 내년 5월 22일까지 5세대 실"
-  },
-  {
-   "title": "실손보험 5세대로 전환시 연간 보험료 186만원 절약",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94Vlc5alJTcVJpMXh5MVRLXzBIalA2eDloaFJ1bFYzTWZpY2VHQ2lGNGU1TzRmaFhzcHRYbkRzeFlSNkI2NXJXUFUycE5WR0VzVnI3Vnp2dnRJU3hHRkhTX0dabFNHcFo3OGpsT3dKMTg4QTTSAXNBVV95cUxPeFZXOWpSU3FSaTF4eTFUS18wSGpQNng5aGhSdWxWM01maWNlR0NpRjRlNU80ZmhYc3B0WG5Ec3hZUjZCNjVyV1BVMnBOVkdFc1ZyN1Z6dnZ0SVN4R0ZIU19HWmxTR3BaNzhqbE93SjE4OEE0?oc=5",
-   "press": "화이트페이퍼",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "silson"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-12-22T05:48:28.000Z",
-   "firstSeenAt": "2026-12-25T16:55:15.361Z",
-   "link": "https://www.whitepaper.co.kr/news/articleView.html?idxno=269978",
-   "image": "http://www.whitepaper.co.kr/news/thumbnail/202612/269978_203091_3050_v150.jpg",
-   "desc": "[화이트페이퍼=김성지 기자] 1세대 실손보험에 가입한 60대 여성이 5세대 상품으로 전환하면 매달 내는 보험료를 17만6982원에서 2만1620원까지 낮출 수 있다. 연간 약 186만 원의 보험료를 절약하는 셈이다.내년 1월부터는 해외 장기체류자의 보험료 부담을 줄이는 '사전 중지제도'"
-  },
-  {
-   "title": "월 17만 7,000원 실손보험료가 2만 1,620원으로…'5세대 전환할인' 내년 5월 22일까지",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MMVdDNng0UXVOdnJITzBBXzVwN2p4YkVOWXJPaFZrQ1VSUkJyZzlSdVV5V1NsTnZLV1JVVmZPRlFBX29BRGdLUFNSQXY5djBrUWtlWFJxYTRKWjA4azE0clNNekMtWkJl?oc=5",
-   "press": "CBC뉴스",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "silson"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-12-22T05:03:15.000Z",
-   "firstSeenAt": "2026-12-22T07:07:49.670Z",
-   "link": "https://www.cbci.co.kr/news/articleView.html?idxno=638353",
-   "image": "https://www.cbci.co.kr/news/thumbnail/202612/638353_438985_3724_v150.jpg",
-   "desc": "[CBC뉴스] 금융감독원이 22일 실손보험료 절감제도 안내사항을 내놨다. 2013년 3월 이전에 가입한 1·2세대 실손보험 계약자가 내년 5월 22일까지 5세대 전환할인을 신청하면 3년간 보험료의 50%를 깎아 준다. 6개 대형 손해보험사 예시(60대 여성)에서 1세대 가입자는 월 17"
-  },
-  {
-   "title": "해외 40개국 급여 적용에도 국내선 ‘비급여’…“전이성 유방암 환자 치료 접근성 개선 시급”",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5JMkRQbFBkU0h0V0VCWjUzTlpWMHMwT0xwMU12Z2RpVnJrcmRZZThBaGNZQUotZE5zT0NodG1mQVl0eFVKU1N5T1JNZS1lVHVGbElrWVNHX2dUeTAtc3A1UW1xT180MkJfSG9EOQ?oc=5",
-   "press": "메디컬투데이",
-   "summary": "",
-   "others": 2,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 2,
-   "tier": 3,
-   "publishedAt": "2026-12-22T03:18:04.000Z",
-   "firstSeenAt": "2026-12-26T13:51:06.948Z",
-   "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633101",
-   "image": "https://cdn.mdtoday.co.kr/news/photo/202612/633101_344606_117.jpg",
-   "desc": "[mdtoday = 김미경 기자] 전이성 유방암 환자의 생존 연장과 삶의 질 유지를 위해 맞춤형 치료제의 건강보험 급여를 확대해야 한다는 목소리가 나왔다. 해외"
-  },
-  {
-   "title": "\"5% 아니면 100%\" 항암제 급여 이분법 깨질까… 전이성 유방암 '선별급여' 급물살",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYWwzbDI0cnlIMmo5Q3QteUV4UkdrYmtmdmt3cGx0STRfSXlYR19HbFVORVFEVG5DYWJBN0Z2NTVSOTg4ZnNTVm9VV0FkMXdpVHVGSUhGLUV1WWJvMjByMVZqck1FMzE4MGROMC1INVVFelNHUnhuVGtHZ01rNUlORXZfQndURHZtaVlwU2FsZkY1SmNtczZTcXFrcw?oc=5",
-   "press": "약업닷컴",
-   "summary": "",
-   "others": 1,
-   "topics": [
-    "chiryo"
-   ],
-   "score": 2,
-   "tier": 3,
-   "publishedAt": "2026-12-22T03:12:00.000Z",
-   "firstSeenAt": "2026-12-27T01:00:21.476Z",
-   "link": "http://m.yakup.com/news/index.html?mode=view&pmode=&cat=all&cat2=&cat3=&nid=336973&num_start=64",
-   "image": "",
-   "desc": ""
-  },
-  {
-   "title": "실손보험료 연 186만원 아낀다…5세대 전환·할인특약 활용법",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPMlQxNm11MHpqVFEya3FsT2hDVzVEVFBycU9LUUM0bVpmeExBektQMDBVaUwxSTJFaDBJeWpvRUNPUWtiWDY3ZWY0SktZY3pNN3ctb2ZCOVByb3AyTDN2Vjg5aXVnb195ODNUcXEwcnR5cGJBYXhGNWJjWlNJa19NVw?oc=5",
-   "press": "이데일리",
-   "summary": "",
-   "others": 3,
-   "topics": [
-    "silson"
-   ],
-   "score": 6,
-   "tier": 1,
-   "publishedAt": "2026-12-22T03:00:28.000Z",
-   "firstSeenAt": "2026-12-25T16:55:15.361Z",
-   "link": "https://www.edaily.co.kr/News/Read?newsId=03732646645681144&mediaCodeNo=257",
-   "image": "https://image.edaily.co.kr/images/Photo/files/NP/S/2026/12/PS26122201002644700277471.jpg",
-   "desc": "1세대 실손보험에 가입한 60대 여성이 5세대 상품으로 갈아타면 매달 내는 보험료를 17만6982만원에서 2만1620원까지 낮출 수 있다. 1년이면 186만원을 아끼는 것이다. 기존 보험을 유지하면서 일부 보장만 제외해도 연간 최대 79만원을 절감할 수 있다. 금감..."
-  },
-  {
-   "title": "5세대 실손 전환시 보험료 80% 이상↓…해외체류시 사전중지 가능",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PNndiLXJHekpXeU41SGRkcTI2OWFKODZMeXBkckFHYnBNcjJoTzdXakRDRFhxMzFDSmYtaUlNcGF3ZzhrNmoyRXYxTWFEeFFEZ2gyS0gzTEl0NEw1ZDZzRktHSzhaRndPcXVYU1JIMzDSAXRBVV95cUxOeS1kM1l0TElxUWtoNXo2NWt4aGZtU2k1UGNMUW1lTG5Qa25Xc1NQci1mVm9EOEphT0N5eDJfX0ZWN0U0eF9QTlBJbGoyaXFET0FoZ29WcFVxRzhzTUVTaUsxTld5dGdFSnY3YnVKVURiUDZpNw?oc=5",
-   "press": "연합인포맥스",
-   "summary": "",
-   "others": 5,
-   "topics": [
-    "silson"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-12-22T03:00:00.000Z",
-   "firstSeenAt": "2026-12-27T14:04:46.697Z",
-   "link": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450813",
-   "image": "https://cdn.news.einfomax.co.kr/news/thumbnail/202612/4450813_365212_110_v150.jpg",
-   "desc": "높은 보험료가 부담되는 초기 실손의료보험 가입자라면 5세대 계약전환 할인과 선택형 할인특약 등을 활용해 보험료를 크게 아낄 수 있다.내년 1월부터는 해외 장기체류자의 보험료 부담을 덜어주는 '사전 중지제도'도 시행된다.22일 금융감독원에 따르면 2013년 3월 이전 가입한 초기 1·2세"
   },
   {
    "title": "中, 2억원짜리 '꿈의 항암주사' 치료비 부담 낮춘다",
@@ -480,6 +523,21 @@
    "desc": "[팍스메디컬뉴스] 대한도수의학회가 도수치료 관리급여 시행 6개월을 맞아 제도 운영에 따른 환자 치료 접근성 저하와 의료현장 위축을 우려하며 정부에 관리급여 고시"
   },
   {
+   "title": "암협회·유한재단, 무형유산 전승자 암 환자 치료비·간병비 지원",
+   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1RYVJvWS16ektJSVFzbEVGc2p6Mk1UUmRLNW5LbG9WWmc5ajNNYU5YbkdmeXRTWlhZVU9PQmphcGVUSk9Z?oc=5",
+   "press": "후생신보",
+   "summary": "",
+   "others": 1,
+   "topics": [
+    "ganbyeong",
+    "chiryo"
+   ],
+   "score": 4,
+   "tier": 3,
+   "publishedAt": "2026-12-17T23:51:00.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z"
+  },
+  {
    "title": "요양병원 간병비 급여 실효성 논란...\"절반이상은 참여 불가\"",
    "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1PaGpPR2I2Nm95dVB4UHRHNXNfRmNORDdjUWZ3X1F1M1ZKUUE1eVFDZVlWODB0UFg1SWtCcGk5QTF6eFFMSXVNSC1LOTJ6UkFiQ2l6cXRaeGlmcmNWeUFOcTRxbnM2UUNobC03X194cjI?oc=5",
    "press": "메디칼타임즈",
@@ -495,23 +553,6 @@
    "link": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172606",
    "image": "https://pds.medicaltimes.com/Thumnail/20261217/1797507490.jpg",
    "desc": "대한요양병원협회가 정부의 요양병원 간병서비스 제도화 시범사업에 대한 실효성을 문제를 제기하고, 현실적인 대안을 마련해달라고 촉구하고 나섰다.[메디칼타임즈=박상준 기자]대한요양병원협회가 정부의 요양병원 간병서비스 제도화 시범사업(간병급여화)과 관련해 간병수가 본인부담률을 20%로 낮춰 환"
-  },
-  {
-   "title": "[기획] 간병의 무게, 가족에서 사회로 - 가족 간병과 요양병원 간병비 건강보험 적용에 대한 인식 조사",
-   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFAzZHRFaHNDTGhoUTE3WU5jTmYtSlNWNV9fVURPQUNGQnp5b21QWFYzNGRDQmNibnl2Mk5pSVRPV3pBYlF1ZVNzbjJfckhzaHlq?oc=5",
-   "press": "한국리서치 정기조사 여론속의 여론",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "ganbyeong"
-   ],
-   "score": 6,
-   "tier": 3,
-   "publishedAt": "2026-12-15T17:30:14.000Z",
-   "firstSeenAt": "2026-12-27T06:41:53.139Z",
-   "link": "https://hrcopinion.co.kr/archives/38547",
-   "image": "https://i0.wp.com/hrcopinion.co.kr/wp-content/uploads/2026/12/iStock-2237491122.jpg?fit=680%2C382&ssl=1",
-   "desc": "[기획] 간병의 무게, 가족에서 사회로 - 가족 간병과 요양병원 간병비 건강보험 적용에 대한 인식 조사"
   },
   {
    "title": "문턱 더 높아진 간병비, 요양병원들 '진퇴양난'",
@@ -535,7 +576,7 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wbFlzbVVJdWY1dTBMaFFwVEI5SFNMdmd1SVFKdzRVMHFacGRORUdOeFcweXFySUVlcHN3RXl3bkRteU1KQ0o5bFNGZHh6RFU1ak9YQ1MyajJkZ0ZfVXotYXhmOEw4dWp6YW1VMDMyNWtQZw?oc=5",
    "press": "디멘시아뉴스",
    "summary": "",
-   "others": 2,
+   "others": 3,
    "topics": [
     "ganbyeong"
    ],
@@ -546,24 +587,6 @@
    "link": "https://www.dementianews.co.kr/news/articleView.html?idxno=11313",
    "image": "https://cdn.dementianews.co.kr/news/photo/202612/11313_23614_4129.png",
    "desc": "정부가 요양병원에 입원한 환자와 가족이 전액 부담해 온 간병비에 내년 상반기부터 건강보험을 적용하는 시범사업을 추진한다. 간병비 본인부담률은 지난 7월 제시한 3"
-  },
-  {
-   "title": "간병비 급여화의 복병 … 요양보호사 297만명 중 장기요양기관 종사자 21%",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SbWdRMDZIOHdvMXZkY2djYlNCNEJhcDFRZ2ZBbml5STdCTmVadXFRdHdMcDg5OTlTSk8tQ1ZVR2VveVdodFRmSFlEQVQzaFpHNm55bE9PZW12Nk4wbmY1cW9nTTJRZnRMeF9sYXVZZmMzN2t1bWI0OWp4TdIBgAFBVV95cUxNZ2ZOOHFtb2ItWlNVelVkbWVCeGlrY1FWbjNscHNGUUwyVXE0aG04bTdtOExwU3JlbWlwLUJ5dmVPT3l0OGxxTHVScTNjUjJlRU9ZclNUbm1aRlhGeGxEZm56R0VDUktaRXB0dm8tVnBCa2RoNE9oV01aZGpWa0c5dw?oc=5",
-   "press": "뉴데일리 경제",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "ganbyeong",
-    "jeongchaek"
-   ],
-   "score": 8,
-   "tier": 3,
-   "publishedAt": "2026-12-10T08:00:00.000Z",
-   "firstSeenAt": "2026-12-23T14:28:21.342Z",
-   "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050230.html",
-   "image": "https://image.newdaily.co.kr/site/data/img/2026/12/10/2026121050230_0.jpg?u=20261210161105",
-   "desc": "정부가 내년 상반기 요양병원 간병비의 건강보험 적용을 앞두고 간병인력 1만명 교육 목표를 제시했다. 정부가 2030년까지 최대 5만4000명의 추가 인력이 필요할 것으로 추산한 가운데 교육 대상에는 기존 간병인도 포함돼 있다. 신규 인력을 얼마나 확보할 수 있을지는 미지수다.정부가 인력"
   },
   {
    "title": "\"간병비 급여화 안착하려면…간병인 확보부터\"",
@@ -623,7 +646,7 @@
    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnRVdaTmpXQW0wSDZQUzZmU3o1ZlkyUVNqR1BBc2d2VUowbFpnYXBCQXlySVFYWF93TzdkUVRWdS01ZkY0bk4xRWRaUW5qdncxVF9ydWtwSFZpd9IBX0FVX3lxTE1IbndPM19EaXpYVEd2bGZZUnN3X18xejhuQ3pOaS1teV84eWVHSUlSMmlqTmdwbXEwczU5d19RR3VLT2dkT3JQbjdPZVlfeFEtUmhPaUpKcHFXN202NFc0?oc=5",
    "press": "경향신문",
    "summary": "",
-   "others": 10,
+   "others": 12,
    "topics": [
     "ganbyeong"
    ],
@@ -671,24 +694,6 @@
    "desc": "[의학신문·일간보사=이재원 기자] 정부의 요양병원 간병급여화 시범사업 추진계획을 놓고 요양병원계가 장기입원에 따른 간병료 감산과 환자 본인부담률 인상, 의료고도"
   },
   {
-   "title": "기존 보험 그대로, 보장은 더 얹는다…건강보험시장 ‘추가 보장’ 경쟁, 수술비 최대 2배·간병 365일(영상+)",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfempMU3ZSeU1LNWlrQ0E3WjVOOWU0U0ZBZVRhanJmMHFzdGlfaE1nUUw5bnNoTHIxOEtqbldFZllyc1VvMjd0RWhWOGdGQlk0d2FuLXNVdWs5b3pIZ3laUzBCUVZ2WFhZUnBiWWYxTQ?oc=5",
-   "press": "보험저널",
-   "summary": "",
-   "others": 1,
-   "topics": [
-    "ganbyeong",
-    "susul"
-   ],
-   "score": 4,
-   "tier": 2,
-   "publishedAt": "2026-12-08T08:00:00.000Z",
-   "firstSeenAt": "2026-12-04T10:47:51.734Z",
-   "link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34258",
-   "image": "https://cdn.insjournal.co.kr/news/thumbnail/202612/34258_37050_5233_v150.jpg",
-   "desc": "건강보험 시장에서 기존 계약을 유지하면서 필요한 보장을 추가하는 방식이 다양해지고 있다. 반복수술 시 보험금을 최대 2배까지 늘리거나, 요양병원 간병인사용일당을 연간 최대 365일까지 보장하고, 뇌·심장질환 병력이 있는 가입자의 암보장을 별도로 심사하는 상품들이 대표적이다.보험사마다"
-  },
-  {
    "title": "백내장 수술시 렌즈 종류보다 눈 상태·동반질환 먼저 확인해야",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5tM2FweEoyNW9xcDFpV3QyLXJMOFl4REVNZ1d2QUZEQmJhYV9HOGdzYkswd2FxblNyWGltdkFRX3JjeFVUV0tDLUxkczI1TkRyMk41WjR1VW1MZ0Z4YWUtVWhBaw?oc=5",
    "press": "보건신문",
@@ -706,21 +711,46 @@
    "desc": "강남아이플러스안과 최용석 대표원장 /사진 제공=강남아이플러스안과 백내장 수술은 혼탁해진 수정체를 제거하고 인공수정체를 넣는 방식으로, 국민건강보험공단 '2025년 주요 수술 통계연.."
   },
   {
-   "title": "자발적 전환 더딘 5세대 실손…재가입 대상은 급증",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5pR1pyRkppOEJlQTFUQnp3b09IWV9kUkczV3dvTWlyM0d3VHFCYlZVazFFQWNkb2tuamgxdExfV21lTXZQV2VBUFZwVGxJNUpocldVV1JuYmJScjBRZDc3eUlIYTQ4cVlj?oc=5",
-   "press": "보험매일",
+   "title": "메리츠화재, 2·3종 수술비 한도 ‘추가 상향’… 체증형 최대 2배·순환계 치료비 연 1억3000만원(영상+)",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9HRG53T191VmNwenZuVzJjZUZEZ1dVdlhuSGgxWG41LXZYX1hYMlVUU1dRenRQVFNmbEFNbUZVNDhIY2xiSjFtaHIxOWdmVWE1aTVKVW9sZy15a0M2NHRPa3B5UHNiNmpoczRQSnB2QQ?oc=5",
+   "press": "보험저널",
    "summary": "",
-   "others": 19,
+   "others": 0,
    "topics": [
-    "silson"
+    "susul"
    ],
-   "score": 8,
+   "score": 4,
    "tier": 2,
+   "publishedAt": "2026-12-03T08:00:00.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z"
+  },
+  {
+   "title": "수술비보다 7배 비싼 보조 주사…도수 막았더니 이번엔",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBFU2RUUF8zSGdwVTQyclB4aW55RUZGU0lOdWhocUpLQXpRYlZXMDhBQ2Q4bHRPNGxxWDRMT3dGSXZWb1NqVE14RjZ1VFQ0d3hSRFVmc0ttMVBrSnB5bXNZMVIybExRSllaak1r?oc=5",
+   "press": "비즈워치",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "susul"
+   ],
+   "score": 2,
+   "tier": 3,
+   "publishedAt": "2026-12-03T08:00:00.000Z",
+   "firstSeenAt": "2026-12-28T01:39:10.148Z"
+  },
+  {
+   "title": "백내장 수술 수가 인하 추진에…'비싼 비급여 렌즈' 부메랑 우려",
+   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE04QXBlRmJnZ1N4NXpHb044Y3ByYzFoN0pINjAta05SNHB6UWczSmozcVNLcHdkSGdvMVhxTUxGb2dqZ0FwZjNxQUlYTFJ6dw?oc=5",
+   "press": "매일경제",
+   "summary": "",
+   "others": 0,
+   "topics": [
+    "susul"
+   ],
+   "score": 4,
+   "tier": 1,
    "publishedAt": "2026-12-01T08:00:00.000Z",
-   "firstSeenAt": "2026-12-24T14:29:08.871Z",
-   "link": "https://www.fins.co.kr/news/articleView.html?idxno=110747",
-   "image": "https://cdn.fins.co.kr/news/thumbnail/202611/110747_27188_3828_v150.jpg",
-   "desc": "소비자들의 5세대 실손의료보험 자발적 계약전환이 더디게 이뤄지는 가운데, 재가입 주기 도래에 따른 5세대 실손보험 가입 규모는 점진적으로 확대될 전망이다.올해 7월부터 4세대 실손보험 가입자의 재가입 주기가 순차적으로 도래하고 있는 데다, 내년에는 재가입 대상 계약 규모가 더욱 늘어날 "
+   "firstSeenAt": "2026-12-28T01:39:10.148Z"
   },
   {
    "title": "DB손보, '5만원 PASS'로 수술·간병 연계 완화…암 1억6000만원·순환계 6000만원까지 보장 확대(영상+)",
@@ -774,23 +804,6 @@
    "link": "https://www.insjournal.co.kr/news/articleView.html?idxno=34177",
    "image": "https://cdn.insjournal.co.kr/news/thumbnail/202611/34177_36955_940_v150.jpg",
    "desc": "KB손해보험이 비급여 암통합치료비와 순환계질환 반복치료비, 간병인사용일당을 중심으로 진단부터 치료·간병·생활비까지 보장하는 상품으로 시장 공략에 나선다. 고액 비급여 치료비에 더해 반복되는 주요치료에 따른 생활비와 장기 입원 시 발생하는 간병비 부담까지 보장한다.비급여 암통합치료비 P"
-  },
-  {
-   "title": "[분석] 백내장 수술 4건 중 3건은 의원…포괄수가 개편, 환자 부담은 왜 따로 봐야 하나",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hbDJOVllzX0txa3c3UW13REEzN3JibWtpcFExUDJRRHhUVXVFdXA2TmFPVXFsdjR5aXF2NkZvVjB0dDl6TTVlMmNzZUNPbC00c3RYM3I0YnRDUkQybEtZZU02RC0?oc=5",
-   "press": "메디포뉴스",
-   "summary": "",
-   "others": 0,
-   "topics": [
-    "susul"
-   ],
-   "score": 2,
-   "tier": 3,
-   "publishedAt": "2026-11-28T08:00:00.000Z",
-   "firstSeenAt": "2026-12-27T14:04:46.697Z",
-   "link": "https://www.medifonews.com/news/article.html?no=219488",
-   "image": "https://www.medifonews.com/data/photos/20261148/art_17958134503521_a85dcf.jpg",
-   "desc": "내년 1월 시행될 7개 질병군 포괄수가 개편에는 백내장 수술이 속한 수정체 수술도 포함된다. 국민건강보험공단 통계에서 백내장 수술 4건 중 3건은 의원에서 이뤄졌다. 다만 포괄수가가 조정된다고 해서 환자가 내는 총액이 같은 비율로 바뀌는 것은 아니다. 수술이 어떻게 청구되는지, 어떤 비"
   },
   {
    "title": "제왕절개 수술 재료 부담 줄인다…환자 부담률 80%→20%",
